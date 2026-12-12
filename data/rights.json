@@ -12,32 +12,32 @@
  {
   "m": "(NFCRM",
   "c": "gov",
-  "st": "وثيقة حكومية عامة الإتاحة",
-  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز تبادلها ونشرها في القنوات العامة، وصفحة «مبادئ الاستخدام» في موقع الهيئة خالية من قيد على إعادة النشر.",
-  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة كما تنص الوثيقة.",
-  "st_en": "Public government document",
-  "b_en": "Classified “Public” with TLP: Clear, which allows exchange and publication on public channels; the NCA “Principles of Use” page sets no restriction on republication.",
-  "a_en": "Full attribution and a pointer to the latest version on the NCA site, as the document requires."
+  "st": "وثيقة حكومية عامة الإتاحة، وحق إعادة الإنتاج غير مصرح به",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز تبادلها ونشرها في القنوات العامة، وصفحة «مبادئ الاستخدام» في موقع الهيئة خالية من قيد على إعادة النشر. وإشارة المشاركة تبيح تداول الوثيقة، ولا تمنح بذاتها حق إعادة إنتاج محتواها أو الاشتقاق منه أو ترخيصه من جديد، فهذه تحكمها حقوق المؤلف.",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة كما تنص الوثيقة. ويُطلب من الهيئة تأكيد كتابي لإعادة النشر ضمن المبادرة احتياطًا.",
+  "st_en": "Public government document; reproduction right not explicitly granted",
+  "b_en": "Classified “Public” with TLP: Clear, which allows exchange and publication on public channels; the NCA “Principles of Use” page sets no restriction on republication. The sharing label permits circulating the document; it does not by itself grant the right to reproduce its content, derive from it or relicense it, which remain governed by copyright.",
+  "a_en": "Full attribution and a pointer to the latest version on the NCA site, as the document requires. A written confirmation of republication within the initiative is to be requested from the NCA as a precaution."
  },
  {
   "m": "SCyWF، الإصدار",
   "c": "gov",
-  "st": "وثيقة حكومية عامة الإتاحة",
-  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز نشرها في القنوات العامة.",
-  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة.",
-  "st_en": "Public government document",
-  "b_en": "Classified “Public” with TLP: Clear, which allows publication on public channels.",
-  "a_en": "Full attribution and a pointer to the latest version on the NCA site."
+  "st": "وثيقة حكومية عامة الإتاحة، وحق إعادة الإنتاج غير مصرح به",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز نشرها في القنوات العامة. وإشارة المشاركة تبيح تداول الوثيقة، ولا تمنح بذاتها حق إعادة إنتاج محتواها أو الاشتقاق منه أو ترخيصه من جديد، فهذه تحكمها حقوق المؤلف.",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة. ويُطلب من الهيئة تأكيد كتابي لإعادة النشر ضمن المبادرة احتياطًا.",
+  "st_en": "Public government document; reproduction right not explicitly granted",
+  "b_en": "Classified “Public” with TLP: Clear, which allows publication on public channels. The sharing label permits circulating the document; it does not by itself grant the right to reproduce its content, derive from it or relicense it, which remain governed by copyright.",
+  "a_en": "Full attribution and a pointer to the latest version on the NCA site. A written confirmation of republication within the initiative is to be requested from the NCA as a precaution."
  },
  {
   "m": "(SCyWF-CP)",
   "c": "gov",
-  "st": "وثيقة حكومية عامة الإتاحة",
-  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear).",
-  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار.",
-  "st_en": "Public government document",
-  "b_en": "Classified “Public” with TLP: Clear.",
-  "a_en": "Full attribution and a pointer to the latest version."
+  "st": "وثيقة حكومية عامة الإتاحة، وحق إعادة الإنتاج غير مصرح به",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear). وإشارة المشاركة تبيح تداول الوثيقة، ولا تمنح بذاتها حق إعادة إنتاج محتواها أو الاشتقاق منه أو ترخيصه من جديد، فهذه تحكمها حقوق المؤلف.",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار. ويُطلب من الهيئة تأكيد كتابي لإعادة النشر ضمن المبادرة احتياطًا.",
+  "st_en": "Public government document; reproduction right not explicitly granted",
+  "b_en": "Classified “Public” with TLP: Clear. The sharing label permits circulating the document; it does not by itself grant the right to reproduce its content, derive from it or relicense it, which remain governed by copyright.",
+  "a_en": "Full attribution and a pointer to the latest version. A written confirmation of republication within the initiative is to be requested from the NCA as a precaution."
  },
  {
   "m": "جامعة الملك خالد",

@@ -8,21 +8,21 @@
  "levels": [
   {
    "n": "قائد فريق",
-   "d": "المستوى الإشرافي الأول: يوجّه فريقًا ويتابع التنفيذ ضمن خطة معتمدة، وتغلب عليه المهارات المعرفية والتفاعلية.",
+   "d": "مستوى المسؤولية الإشرافي: يوجّه فريقًا ويتابع التنفيذ ضمن خطة معتمدة، وتغلب عليه المهارات المعرفية والتفاعلية.",
    "n_en": "Team Leader",
-   "d_en": "The first supervisory level: directs a team and follows up execution within an approved plan; cognitive and interpersonal skills predominate."
+   "d_en": "The supervisory level of responsibility: directs a team and follows up execution within an approved plan; cognitive and interpersonal skills predominate."
   },
   {
    "n": "قائد إدارة",
-   "d": "المستوى التنفيذي الأوسط: يدير وحدة أو إدارة باستقلال، ويحوّل الأهداف إلى خطط تشغيلية، وتزداد فيه مهارات الأعمال.",
+   "d": "مستوى المسؤولية الإداري: يدير وحدة أو إدارة باستقلال، ويحوّل الأهداف إلى خطط تشغيلية، وتزداد فيه مهارات الأعمال.",
    "n_en": "Department Leader",
-   "d_en": "The middle executive level: manages a unit or department independently and turns objectives into operational plans; business skills increase."
+   "d_en": "The managerial level of responsibility: manages a unit or department independently and turns objectives into operational plans; business skills increase."
   },
   {
    "n": "قائد مؤسسة",
-   "d": "المستوى الاستراتيجي الأعلى: يحدد وجهة المنظمة ويتخذ قراراتها الكبرى ويمثلها خارجيًا، وتبلغ فيه المهارات الاستراتيجية ذروة أهميتها.",
+   "d": "مستوى المسؤولية الاستراتيجي: يحدد وجهة المنظمة ويتخذ قراراتها الكبرى ويمثلها خارجيًا، وتبلغ فيه المهارات الاستراتيجية ذروة أهميتها.",
    "n_en": "Organisational Leader",
-   "d_en": "The highest strategic level: sets the organisation’s direction, takes its major decisions and represents it externally; strategic skills reach their peak importance."
+   "d_en": "The strategic level of responsibility: sets the organisation’s direction, takes its major decisions and represents it externally; strategic skills reach their peak importance."
   }
  ],
  "studies": [
@@ -1220,18 +1220,22 @@
   }
  ],
  "coverage": "mixed",
- "coverageNote": "كفايات فروع OPM هي جمل الوصف الرسمي لكل كفاية فرعية بنصها (دليل أغسطس 2025)، مع ترجمتها. وفروع Samimi كفاياتها جمل المراجعة بنصها، مع ترجمتها. وفروع القدرات الجوهرية الثلاث كفاياتها صياغة مبنية على Boal وHooijberg (2000)، لأن النص الكامل للدراسة لم يتح.",
+ "coverageNote": "كفايات فروع OPM هي جمل الوصف الرسمي لكل كفاية فرعية بنصها (دليل أغسطس 2025)، مع ترجمتها. وفروع Samimi بنودها جمل المراجعة بنصها مع ترجمتها، واشتُق من اثنتي عشرة جملة منها كفايات بصياغة المبادرة مع بقاء الجملة شاهدًا تحتها. وفروع القدرات الجوهرية الثلاث كفاياتها صياغة مبنية على Boal وHooijberg (2000)، لتعذر الوصول إلى نصها الكامل، فاقتصرت الاستفادة منها على تحديد القدرات الثلاث، ولم يُنسب إليها نص حرفي.",
  "tab_en": "Strategic and Executive Leadership",
  "t_en": "Strategic and Executive Leadership Competency Framework",
  "c_en": "Strategic|and Executive|Leadership",
  "about_en": "This framework describes the competencies of leaders at senior and middle levels: strategic leadership, which sets the organisation’s direction and takes decisions with lasting effects, and executive leadership, which turns strategy into results by leading people and managing resources and operations. Samimi and colleagues define strategic leadership as the functions performed by individuals at the top of the organisation with the intention of producing strategic effects on it.",
  "method_en": "The framework draws on three sources. The first is the eight functions of the strategic leader in the peer-reviewed review by Samimi and colleagues (2022) in The Leadership Quarterly, distributed across the first three domains and the fifth. The second is the three capacities that Boal and Hooijberg (2000) regarded as the essence of strategic leadership, forming a separate domain. The third is the Executive Core Qualifications of the US Senior Executive Service (OPM, 2025) with their sub-competencies; each branch’s items are the sentences of the official description verbatim with translation, and the first qualification was excluded because it is tied to the US constitutional context. The three levels build on the finding by Mumford and colleagues (2007) that leadership skill requirements differ across organisational levels, and on the leadership competency in Saudi guides. Under each function taken from Samimi and colleagues’ review appears the text by which the researchers defined it, and its items are the sentences in which they described what the strategic leader does in that function, reproduced in English with a faithful Arabic translation. Twelve of the review’s sentences describe what leaders do in research terms, and some describe undesirable behaviour; competencies were therefore derived from them in the initiative’s own wording, observing integrity, responsibility and compliance, and the original sentence is shown under each as “Source evidence”.",
- "coverageNote_en": "Items in the OPM branches are the sentences of the official description of each sub-competency verbatim (August 2025 guide) with their translation. Items in the Samimi branches are the review’s sentences verbatim with their translation. Items in the three core-capacity branches are editorial wording based on Boal and Hooijberg (2000), because the full text of the study was not available.",
+ "coverageNote_en": "Items in the OPM branches are the sentences of the official description of each sub-competency verbatim (August 2025 guide) with their translation. Items in the Samimi branches are the review’s sentences verbatim with their translation; twelve of them were turned into competencies in the initiative’s wording, with the sentence kept beneath as evidence. Items in the three core-capacity branches are editorial wording based on Boal and Hooijberg (2000), because its full text could not be accessed; its use is limited to identifying the three capacities, and no verbatim text is attributed to it.",
  "src_en": [
   "U.S. Office of Personnel Management (2025). Guide to Senior Executive Service Qualifications and the Qualifications Review Board: the Executive Core Qualifications and their sub-competencies",
   "Samimi, M., Cortes, A. F., Anderson, M. H., & Herrmann, P. (2022). What is strategic leadership? Developing a framework for future research. The Leadership Quarterly, 33(3), 101353: the section on the eight functions of the strategic leader",
   "King Khalid University (2026). Unified Job Competency Guide: the leadership competency for supervisory roles with its five levels",
   "Boal, K. B., & Hooijberg, R. (2000). Strategic leadership research: Moving on. The Leadership Quarterly, 11(4), 515–549: basis of the core capacities domain (labelled editorial wording)",
   "Mumford, T. V., Campion, M. A., & Morgeson, F. P. (2007). The leadership skills strataplex. The Leadership Quarterly, 18(2), 154–166: basis of the proficiency levels"
- ]
+ ],
+ "levelsTitle": "مستويات المسؤولية القيادية",
+ "levelsTitle_en": "Levels of leadership responsibility",
+ "levelNote": "تصف هذه المستويات نطاق المسؤولية القيادية وموقعها التنظيمي، وهي مستويات مسؤولية تختلف عن مستويات الإتقان: تتدرج ممارسة كل قدرة بحسب نطاق المسؤولية، دون افتراض أن صاحب المستوى الأعلى أكثر إتقانًا لكل بند.",
+ "levelNote_en": "These levels describe the scope of leadership responsibility and its organisational position. They are levels of responsibility, distinct from proficiency levels: the practice of each capability scales with the scope of responsibility, without assuming that a holder of a higher level is more proficient in every item."
 }
