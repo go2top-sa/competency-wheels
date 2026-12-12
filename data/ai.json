@@ -1,0 +1,1746 @@
+{
+ "id": "ai",
+ "tab": "الذكاء الاصطناعي",
+ "t": "إطار كفايات الذكاء الاصطناعي",
+ "c": "كفايات|الذكاء الاصطناعي",
+ "about": "يجمع هذا الإطار طبقتين متكاملتين. الأولى من مرجعيات اليونسكو، وتحدد ما يحتاجه كل مهني ليستخدم الذكاء الاصطناعي بوعي ومسؤولية: عقلية تُبقي الإنسان مسؤولًا عن قرارات التقنية، وأخلاقيات راسخة، وفهم لأسس التقنية وتطبيقاتها، وتوظيفها في التعلم والتطوير المهني، والمشاركة في تصميم أنظمتها. والثانية من الإطار الوطني للمعايير المهنية الصادر عن سدايا، وتحدد مهام مهن الذكاء الاصطناعي: قيادته وتقديم الاستشارة فيه، وضبط أخلاقياته وإدارة مخاطره، وهندسة حلوله والبحث فيه. فالطبقة الأولى أساس عام لكل مهني، والثانية تخصص مهني في سوق العمل السعودي.",
+ "method": "المجالات الخمسة الأولى وفروعها الخمسة عشر منقولة من إطار اليونسكو لكفايات المعلمين (2024)، ولكل بُعد فيه ثلاث كفايات متدرجة: الاكتساب، فالتعميق، فالابتكار. والكفايات داخل كل فرع هي نواتج التعلم الكاملة المنصوص عليها في الإطار لتلك الكفاية (مرقمة LO)، وهي ما يُتوقع من المعلم أن يقدر عليه، منقولة بنصها الإنجليزي مع ترجمة أمينة. أما الأهداف المنهجية (CG) في الإطار فهي أهداف لمصممي برامج التدريب، فلا تُعد كفايات للمتعلم. المجال السادس منقول من إطار اليونسكو لكفايات الطلاب (2024): الكفايات فيه هي مواصفات جانب «تصميم أنظمة الذكاء الاصطناعي» بنصها، مجزأة إلى توقعاتها. وأضيفت أربع كفايات من دراسة Long وMagerko المحكّمة بنصها، وهي موسومة باسمها. ومستويات الإتقان في هذه الدائرة هي مستويات التدرج الثلاثة في الإطارين نفسها: كل فرع يمثل كفاية في مستوى واحد منها، فلا يتكرر التدرج داخل الفرع. والمجالات السابع والثامن والتاسع منقولة من الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي الصادر عن سدايا (إصدار 2025، النسخة العربية الرسمية): مهن الذكاء الاصطناعي الست في الإطار، وكفايات كل مهنة هي مهامها الرئيسة بنصها ورمزها، ولا يحدد الإطار لها مستويات إتقان. وتُصنَّف هذه المهن وحدها بمستوياتها، أما مجالات اليونسكو فكفايات عامة لكل مهني تظهر في الطبقتين. وصُنّفت الأدوار في هذه الدائرة ثلاث فئات: «قيادي» يضع الاستراتيجية ويقود الوظيفة ومواردها أو يستشيره القائد، و«حوكمي» يضع السياسات والمعايير ويراقب المخاطر والامتثال ويدقق، و«تنفيذي» يبني الأنظمة ويشغّلها ويحللها. والعرض الافتراضي هو الطبقة القيادية (القيادي والحوكمي)، وتُعرض الأدوار التنفيذية في خيار «الطبقتان» لأن القائد يحتاج إلى فهم عمل فريقه. ومسوّغ الجمع بين المرجعيتين أن المملكة تبنّت مبكرًا توصية اليونسكو بشأن أخلاقيات الذكاء الاصطناعي، وأن المركز الدولي لأبحاث وأخلاقيات الذكاء الاصطناعي في الرياض مصنّف مركزًا من الفئة الثانية تحت رعاية اليونسكو، فالمرجعيتان متسقتان في القيم، وتختلفان في الغرض: اليونسكو تصف ما يتعلمه الفرد، والإطار الوطني يصف ما تؤديه المهنة.",
+ "levels": [
+  {
+   "n": "اكتساب",
+   "d": "المستوى الأول في إطار المعلمين (Acquire)، ويقابله «الفهم» (Understand) في إطار الطلاب: إدراك المفاهيم والمبادئ واستخدام الأدوات الأساسية بوعي.",
+   "n_en": "Acquire",
+   "d_en": "The first level in the teachers’ framework (Acquire), matched by “Understand” in the students’ framework: grasping concepts and principles and using basic tools knowingly."
+  },
+  {
+   "n": "تعميق",
+   "d": "المستوى الثاني في إطار المعلمين (Deepen)، ويقابله «التطبيق» (Apply) في إطار الطلاب: التوظيف المستقل والمتعمق في الممارسة، وتحليل الملاءمة والمخاطر.",
+   "n_en": "Deepen",
+   "d_en": "The second level in the teachers’ framework (Deepen), matched by “Apply” in the students’ framework: independent, in-depth use in practice, and analysis of suitability and risk."
+  },
+  {
+   "n": "ابتكار",
+   "d": "المستوى الثالث في إطار المعلمين (Create)، ويقابله «الإبداع» (Create) في إطار الطلاب: بناء الحلول والممارسات الجديدة، والإسهام في السياسات وفي مجتمع الذكاء الاصطناعي.",
+   "n_en": "Create",
+   "d_en": "The third level in the teachers’ framework (Create), matched by “Create” in the students’ framework: building new solutions and practices, and contributing to policy and to the AI community."
+  }
+ ],
+ "src": [
+  "UNESCO (2024). AI Competency Framework for Teachers: خمسة أبعاد × ثلاثة مستويات = 15 كفاية",
+  "UNESCO (2024). AI Competency Framework for Students: أربعة أبعاد × ثلاثة مستويات = 12 كفاية",
+  "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) (2025). الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي، مهن الذكاء الاصطناعي الست"
+ ],
+ "d": [
+  {
+   "n": "العقلية المتمحورة حول الإنسان",
+   "s": "العقلية|الإنسانية",
+   "def": "يؤسس هذا المجال للقناعة بأن الذكاء الاصطناعي صنعة بشرية، وأن الإنسان يحتفظ بالقرار والمسؤولية في كل مراحل استخدامه. مراحله ثلاث: إدراك الوكالة البشرية، فتحمل المساءلة عن القرارات المدعومة آليًا، فالإسهام في بناء مجتمع يخدم فيه الذكاء الاصطناعي العدالة والشمول.",
+   "sub": [
+    {
+     "n": "الوكالة البشرية",
+     "s": "الوكالة البشرية",
+     "tag": "اكتساب",
+     "def": "إدراك أن البشر يصممون أنظمة الذكاء الاصطناعي ويوجهونها، وأن على المعلم والمتعلم والموظف الاحتفاظ بقدرتهم على اتخاذ القرار حين يستخدمون هذه الأدوات، فلا يسلّمون حكمهم المهني للآلة.",
+     "k": [
+      "التأمل الناقد في منافع أدوات ذكاء اصطناعي محددة وحدودها ومخاطرها في بيئاتهم التعليمية المحلية، وفي المواد والمراحل الدراسية التي يدرّسونها.",
+      "إظهار الوعي بأن الذكاء الاصطناعي يقوده الإنسان، وأن قرارات صانعيه من الشركات والأفراد تحدد آثاره في حقوق الإنسان ووكالته وحياة الأفراد والمجتمعات.",
+      "بيان دور الإنسان في الخطوات الأساسية لتطوير الذكاء الاصطناعي، بدءًا بجمع البيانات ومعالجتها، مرورًا بتصميم الخوارزميات ووظائف النظام، وانتهاءً بنشر الأدوات واستخدامها.",
+      "فهم الحاجة إلى تدابير أساسية لحماية الوكالة البشرية في الخطوات الرئيسة لتصميم أنظمة الذكاء الاصطناعي واستخدامها، بضمان احترام ملكية البيانات، وجمعها بالموافقة، ووسمها وتنقيتها بما يمنع التحيز، وخلو الخوارزميات من التمييز، وسهولة الوظائف والواجهات على المستخدم.",
+      "إدراك أن للإنسان دورًا مهمًا في برمجة أنظمة الذكاء الاصطناعي واختيار نماذجها وضبطها الدقيق"
+     ],
+     "kt": [
+      "LO1.1.1",
+      "LO1.1.2",
+      "LO1.1.3",
+      "LO1.1.4",
+      "Long & Magerko 2020"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Critically reflect on the benefits, limitations and risks of specific AI tools in their local educational settings and the subject areas and grade levels they teach.",
+      "Demonstrate an awareness that AI is human-led and the corporate and individual decisions of AI creators affect the impacts on human rights, human agency, individual lives, and societies.",
+      "Outline the role of humans in the basic steps involved in AI development, from the collection and processing of data to the design of algorithms and functionalities of an AI system, to the deployment and use of AI tools.",
+      "Understand the need to use basic measures to protect human agency in key steps regarding the design and use of AI systems by ensuring respect for data ownership, collection of data with consent, anti-bias data labelling and cleaning, discrimination-free AI algorithms, and user-friendly functions and interfaces.",
+      "Recognize that humans play an important role in programming, choosing models, and fine-tuning AI systems."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "كفاية"
+     ],
+     "n_en": "Human Agency",
+     "s_en": "Human Agency",
+     "tag_en": "Acquire",
+     "def_en": "Recognising that humans design and direct AI systems, and that teachers, learners and employees must retain their capacity to decide when using these tools rather than surrendering their professional judgement to the machine."
+    },
+    {
+     "n": "المساءلة البشرية",
+     "s": "المساءلة",
+     "tag": "تعميق",
+     "def": "فهم أن الأفراد والمؤسسات مسؤولون عن القرارات التي يدعمها الذكاء الاصطناعي، وأن مطوري الأنظمة ومزوديها يتحملون التزامات قانونية، مع رفض الادعاء بأن الآلة تحل محل الإنسان في القرارات عالية الأثر.",
+     "k": [
+      "فهم أن المساءلة البشرية في حلقات القرار المشتركة بين الإنسان والذكاء الاصطناعي التزام قانوني.",
+      "تطبيق الأطر التنظيمية المحلية أو الدولية لفحص ما إذا كان تصميم أداة ذكاء اصطناعي محددة أو استخدامها يُضعف المساءلة البشرية.",
+      "الاستناد إلى السياسات الدولية أو المحلية في الدفاع عن مساءلة المعلم عند استخدام الذكاء الاصطناعي في التعليم، وإظهار الممانعة لاستخدام مخرجاته وتنبؤاته في انتزاع قرارات المعلمين وعمليات تفكير الطلاب وبنائهم للمعرفة وتعبيرهم عن أنفسهم.",
+      "إظهار مساءلة المعلم في حلقات القرار، ومنها الحكم على ملاءمة أدوات الذكاء الاصطناعي للتدريس، وتصميم منهجيات تربوية ملائمة للعمر، وتوفير التفاعل البشري اللازم لتشجيع التعلم الذاتي، مع دعم خاص لذوي الاحتياجات الخاصة."
+     ],
+     "kt": [
+      "LO1.2.1",
+      "LO1.2.2",
+      "LO1.2.3",
+      "LO1.2.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Understand that human accountability in human–AI decision loops is a legal obligation.",
+      "Apply local and/ or international regulatory frameworks to examine whether the design or use of a specific AI tool diminishes human accountability.",
+      "Make reference to international or local policies to defend teachers' accountability in using AI in education and demonstrate resistance to the use of AI outputs and predictions to usurp human teachers' decisions and students' thinking processes, knowledge construction and self-expression.",
+      "Demonstrate teachers' accountability in the decision loops including when determining the appropriateness of AI tools in teaching, designing age-appropriate pedagogical methodologies and providing necessary human interaction to encourage autonomous learning processes with specific support for those with special needs."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Human Accountability",
+     "s_en": "Accountability",
+     "tag_en": "Deepen",
+     "def_en": "Understanding that individuals and institutions are accountable for decisions supported by AI, and that system developers and providers bear legal obligations, while rejecting the claim that the machine replaces humans in high-impact decisions."
+    },
+    {
+     "n": "المسؤولية الاجتماعية",
+     "s": "المسؤولية الاجتماعية",
+     "tag": "ابتكار",
+     "def": "الإسهام في بناء مجتمعات يخدم فيها الذكاء الاصطناعي رفاه الإنسان والشمول والعدالة الاجتماعية، ويقابلها في إطار الطلاب «المواطنة في عصر الذكاء الاصطناعي»: التقييم النقدي لأثر التقنية في المجتمع وتحمل المسؤولية المدنية تجاهها.",
+     "k": [
+      "التقييم الناقد لآثار الذكاء الاصطناعي في المجتمع عامة والتأمل فيها، ولا سيما أثره في التعليم والعمل والتفاعل بين الأفراد وصلات البشر بعضهم ببعض وبالبيئة.",
+      "الإسهام الفاعل في صياغة سياسات الذكاء الاصطناعي في التعليم على مستوى المؤسسة أو المستوى المحلي أو الوطني، ومنها كيفية الإفادة من منافعه والحد من مخاطره الاجتماعية والتعليمية.",
+      "تمثّل المسؤوليات الاجتماعية والمدنية في عصر الذكاء الاصطناعي وتحقيقها في السلوك الشخصي، وتعزيز تنمية صفات المواطنة هذه عبر التعليم."
+     ],
+     "kt": [
+      "LO1.3.1",
+      "LO1.3.2",
+      "LO1.3.3"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Critically evaluate and reflect on the implications of AI for society at large, particularly how it might affect education, work, interpersonal interaction and human connections with each other and with the environment.",
+      "Actively contribute to the formation of policies related to AI in education at the institutional, local and/or national level including how to leverage the benefits of AI and mitigate its social and educational risks.",
+      "Personalize and actualize social and civic responsibilities in the era of AI and promote the development of such citizenship qualities through education."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Social Responsibility",
+     "s_en": "Social Responsibility",
+     "tag_en": "Create",
+     "def_en": "Contributing to societies in which AI serves human well-being, inclusion and social justice; matched in the students’ framework by “Citizenship in the era of AI”: critically assessing the technology’s impact on society and taking civic responsibility for it."
+    }
+   ],
+   "n_en": "Human-centred Mindset",
+   "s_en": "Human-centred|Mindset",
+   "def_en": "This domain establishes the conviction that AI is a human creation and that humans retain decision and responsibility at every stage of its use. It has three stages: recognising human agency, then bearing accountability for machine-supported decisions, then contributing to a society in which AI serves justice and inclusion."
+  },
+  {
+   "n": "أخلاقيات الذكاء الاصطناعي",
+   "s": "الأخلاقيات",
+   "def": "يغطي هذا المجال المبادئ والقواعد التي تحكم التعامل الأخلاقي مع الذكاء الاصطناعي: عدم الإضرار، والتناسب، وعدم التمييز، والشفافية، والخصوصية. مراحله ثلاث: فهم المبادئ، فتطبيقها في الاستخدام الآمن اليومي، فالمشاركة في صياغة القواعد والسياسات.",
+   "sub": [
+    {
+     "n": "المبادئ الأخلاقية",
+     "s": "المبادئ الأخلاقية",
+     "tag": "اكتساب",
+     "def": "فهم القضايا الأخلاقية الأساسية التي يثيرها الذكاء الاصطناعي، والمبادئ الجوهرية التي توجه التفاعل الأخلاقي بين الإنسان والآلة، ومنها عدم الإضرار والتناسب وعدم التمييز والاستدامة والشفافية.",
+     "k": [
+      "التمثيل للخلافات الأخلاقية الجوهرية في استخدام أدوات ذكاء اصطناعي محددة، من منظور الوكالة البشرية والأمن والخصوصية والملاءمة اللغوية والثقافية.",
+      "شرح المبادئ الأخلاقية الجوهرية (الواردة في الهدف CG2.1.2) وتمثّلها في اختيارهم الشخصي لأدوات الذكاء الاصطناعي واستخدامها.",
+      "مطابقة المواد الرئيسة في الأنظمة مع المبادئ الأخلاقية، وفهم آثارها في التعليم.",
+      "ترتيب أولويات الإجراءات التي تقلل الأثر السلبي للذكاء الاصطناعي في الإنصاف والشمول عند استخدام أدواته في التعليم، مع عناية خاصة بالطلاب ذوي الإعاقة أو المنتمين إلى فئات مهمشة."
+     ],
+     "kt": [
+      "LO2.1.1",
+      "LO2.1.2",
+      "LO2.1.3",
+      "LO2.1.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Exemplify fundamental ethical controversies in the use of concrete AI tools, and do so from the perspectives of human agency, security, privacy, and linguistic and cultural relevance.",
+      "Explain the core ethical principles (as listed in CG2.1.2) and internalize them through their personal selection and use of AI.",
+      "Match key articles of regulations with ethical principles and understand their implications for education.",
+      "Prioritize actions to minimize the negative impact of AI on equity and inclusion when using AI tools in education, with particular attention to students who have disabilities and/or are from marginalized groups."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Ethical Principles",
+     "s_en": "Ethical Principles",
+     "tag_en": "Acquire",
+     "def_en": "Understanding the core ethical issues raised by AI and the essential principles that guide ethical human–machine interaction, including do no harm, proportionality, non-discrimination, sustainability and transparency."
+    },
+    {
+     "n": "الاستخدام الآمن والمسؤول",
+     "s": "الاستخدام الآمن",
+     "tag": "تعميق",
+     "def": "تطبيق ضوابط الخصوصية والملكية الفكرية والأنظمة القانونية بصورة مستمرة عند تقييم أدوات الذكاء الاصطناعي واستخدامها، وعند التعامل مع البيانات والمحتوى المولد.",
+     "k": [
+      "شرح القضايا المعتادة في أمان الذكاء الاصطناعي على مستوى المؤسسة والفرد، وإظهار فهم عميق لأسبابه المختلفة، ومنها: الأمان بالتصميم، والأمان بالاستخدام، وملكية البيانات، وسيادتها، وخصوصيتها، وحق الامتناع عن التنازل عن الخصوصية الشخصية لمزودي الخدمة، وتجنب الإفصاح عن بيانات شخصية تفصيلية للحصول على المخرجات، ومنع تحيز البيانات والخوارزميات.",
+      "إظهار الإلمام بالأنظمة المحلية السارية لحماية خصوصية البيانات وضمان أمان الذكاء الاصطناعي، ومراجعة المخاطر الأخلاقية المحتملة لأدوات محددة في التعليم واقتراح استراتيجيات الحد منها.",
+      "تطبيق تدابير يحمي بها المعلم خصوصية بياناته وبيانات طلابه، بضمان جمعها واستخدامها ومشاركتها وأرشفتها وحذفها بموافقتهم، والتنبه للمخاطر الخفية، ولا سيما على الطلاب ذوي الاحتياجات الخاصة.",
+      "تطبيق الإرشادات التي تضمن استخدام المعلمين والطلاب للذكاء الاصطناعي استخدامًا مسؤولًا وفق المبادئ الأخلاقية، ومنها: احترام حقوق النشر للآخرين وحماية حقوقهم، والحد من التحيز، ومكافحة التزييف العميق وخطاب الكراهية المضخم بالذكاء الاصطناعي، وحماية أنفسهم وطلابهم، ولا سيما ذوو الإعاقة، من التنمر والتمييز الموجه بالذكاء الاصطناعي."
+     ],
+     "kt": [
+      "LO2.2.1",
+      "LO2.2.2",
+      "LO2.2.3",
+      "LO2.2.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain typical issues related to AI safety both at institutional and personal levels and demonstrate a deep understanding of the various reasons behind AI safety, including: 'safety by design', 'safety by use', data ownership, data sovereignty, data privacy, rights to decline to forgoing personal privacy to AI service providers, avoiding the disclosure of detailed personal data to prompt AI outputs, and preventing data biases and algorithmic biases.",
+      "Demonstrate familiarity with locally applicable regulations to protect data privacy and ensure AI safety; review the potential ethical risks of specific AI tools in education and suggest mitigation strategies.",
+      "Implement measures for teachers to safeguard their own and their students' data privacy, ensuring their data is collected, used, shared, archived and deleted with their consent; become aware of hidden risks, particularly for students with special needs.",
+      "Apply guidelines to ensure responsible use of AI by teachers and students in compliance with ethical principles such as: respecting others' copyright and protecting their own, mitigating biases, combating deepfakes and AI-amplified hate speech, and protecting themselves and their students, especially those with disabilities, from AI-manipulated bullying and discrimination."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Safe and Responsible Use",
+     "s_en": "Safe Use",
+     "tag_en": "Deepen",
+     "def_en": "Consistently applying privacy, intellectual property and legal controls when evaluating and using AI tools and when handling data and generated content."
+    },
+    {
+     "n": "المشاركة في صياغة القواعد الأخلاقية",
+     "s": "صياغة القواعد",
+     "tag": "ابتكار",
+     "def": "الإسهام في كتابة المعايير والسياسات الأخلاقية لاستخدام الذكاء الاصطناعي والدفاع عنها، ويقابلها في إطار الطلاب «الأخلاق بالتصميم»: دمج الاعتبارات الأخلاقية في بناء الأدوات وتقييمها منذ البداية.",
+     "k": [
+      "التحليل الناقد للأثر الاجتماعي للذكاء الاصطناعي من المنظورين العالمي والمحلي، واستبصار الأثر المحتمل لتقنياته الناشئة في الإنصاف الاجتماعي والشمول والتنوع اللغوي والثقافي وسلامة المؤسسات والأفراد وأمنهم والنمو الفكري والاجتماعي للأطفال ورفاه الكوكب.",
+      "تقييم ملاءمة إرشادات المستخدمين لأداة ذكاء اصطناعي محددة وكفايتها في مقابل المخاطر الأخلاقية الكامنة في تصميمها والخلافات الاجتماعية المحتملة لاستخدامها، وصياغة توصيات لمعالجة هذه الإرشادات أو تحسينها.",
+      "ترسيخ الرأي بأن أنظمة أخلاقيات الذكاء الاصطناعي يضعها أصحاب المصلحة من البشر ولأجلهم، والدعوة إلى الحوارات حول الأطر التنظيمية والإرشادات المحلية أو المؤسسية والمشاركة فيها وفي تطويرها وتحديثها، بما يعزز الأخلاقيات في تصميم الذكاء الاصطناعي والتحقق منه واعتماده ونشره وتطبيقه."
+     ],
+     "kt": [
+      "LO2.3.1",
+      "LO2.3.2",
+      "LO2.3.3"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Critically analyse the social impact of AI from both the global and local perspectives and gain insights into the potential impact of emerging AI technologies on social equity, inclusion, linguistic and cultural diversity, institutional and individual safety and security, and the intellectual and social development of children as well as on planetary well-being.",
+      "Assess the appropriateness and sufficiency of guidance for users of a specific AI tool against the ethical risks rooted in its design and the potential social controversies caused by its use, and frame recommendations for remedying or improving the guidance accordingly.",
+      "Solidify the view that regulations on AI ethics must be designed by and for human stakeholders; advocate for and participate in the dialogues, development or further iteration of local or institutional regulatory frameworks or guidelines that promote ethics in the design, validation, adoption, deployment and application of AI."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Co-creating Ethical Rules",
+     "s_en": "Drafting Rules",
+     "tag_en": "Create",
+     "def_en": "Contributing to writing and defending ethical standards and policies for the use of AI; matched in the students’ framework by “Ethics by design”: building ethical considerations into the creation and evaluation of tools from the start."
+    }
+   ],
+   "n_en": "Ethics of AI",
+   "s_en": "Ethics",
+   "def_en": "This domain covers the principles and rules governing the ethical use of AI: do no harm, proportionality, non-discrimination, transparency and privacy. It has three stages: understanding the principles, applying them in safe daily use, and taking part in drafting rules and policies."
+  },
+  {
+   "n": "أسس الذكاء الاصطناعي وتطبيقاته",
+   "s": "الأسس|والتطبيقات",
+   "def": "يجمع هذا المجال المعرفة المفاهيمية والمهارات العملية: كيف تُدرَّب النماذج، وما أنواع الذكاء الاصطناعي، وكيف تُستخدم أدواته وتُكيَّف. مراحله ثلاث: فهم التقنيات الأساسية، فإتقان التطبيق، فالإبداع بتكييف الأدوات وتخصيصها.",
+   "sub": [
+    {
+     "n": "التقنيات والتطبيقات الأساسية",
+     "s": "التقنيات الأساسية",
+     "tag": "اكتساب",
+     "def": "فهم المفاهيم الجوهرية للذكاء الاصطناعي، مثل طريقة تدريب النماذج وفئات الذكاء الاصطناعي الرئيسة، والحكم على مدى ملاءمة أداة ما للسياق التعليمي أو المهني.",
+     "k": [
+      "إظهار معرفة مفاهيمية تناسب كفاياتهم ومسؤولياتهم بكيفية تطوير أنظمة الذكاء الاصطناعي بالبيانات والخوارزميات والمعمارية الحاسوبية، واكتساب الفهم والمهارات ذات الصلة بالبيانات والخوارزميات والبرمجة، والتمثيل للخطوات الرئيسة: تحديد المشكلة، والتصميم، والتدريب، والاختبار، والنشر، والتغذية الراجعة، والتكرار.",
+      "التمثيل لما يعد ذكاءً اصطناعيًا وما لا يعد، وللفئات الرئيسة لأساليبه وتقنياته، وللقدرات الجديدة التي يمكن أن يحققها مقارنة بالأجيال السابقة من أدوات تقنية المعلومات والاتصالات، وللوظائف الجوهرية لفئات أدواته المختلفة.",
+      "العثور على أدوات الذكاء الاصطناعي اللازمة لعملهم اليومي في السياقات المحلية وتشغيلها.",
+      "شرح أهمية تقييم أدوات الذكاء الاصطناعي لضمان إتاحتها وشمولها وموثوقيتها، وإجراء تحليلات أساسية لملاءمة أدوات محددة للتعليم في السياقات المحلية، مع عناية خاصة بأثرها في الطلاب ذوي الاحتياجات الخاصة.",
+      "البدء في تكوين مجموعة شخصية من أدوات الذكاء الاصطناعي الموثوقة اللازمة للحياة والعمل والملائمة للغة والثقافة المحلية، وتقصّي مدى توافر أدوات مفتوحة المصدر ملائمة للسياق المحلي.",
+      "التمييز بين المنتجات التقنية التي تستخدم الذكاء الاصطناعي والتي لا تستخدمه",
+      "التحليل الناقد للخصائص التي تجعل الكيان «ذكيًا» ومناقشتها، ومنها الفروق بين ذكاء الإنسان والحيوان والآلة"
+     ],
+     "kt": [
+      "LO3.1.1",
+      "LO3.1.2",
+      "LO3.1.3",
+      "LO3.1.4",
+      "LO3.1.5",
+      "Long & Magerko 2020",
+      "Long & Magerko 2020"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate conceptual knowledge appropriate to their competencies and responsibilities on how AI systems are developed using data, algorithms and computing architecture; acquire relevant understanding and skills on data, algorithms and programming; and exemplify key steps including problem-scoping, design, training, testing, deployment, feedback and iteration.",
+      "Exemplify what AI is and is not, the main categories of AI techniques and AI technologies, the novel capabilities that AI could actualize compared to previous generations of ICT tools, and the core functions of various categories of AI tools.",
+      "Locate and operate AI tools that are necessary for their daily work in local contexts.",
+      "Explain the importance of evaluating AI tools to ensure their accessibility, inclusivity, and reliability; undertake basic analyses of the appropriateness of specific AI tools for education in local contexts with particular attention to the impact on students with special needs.",
+      "Start consolidating a personal collection of trustable AI tools that are necessary for life and work and relevant to the local language and culture. Investigate the extent to which locally relevant open-source AI tools are available or not.",
+      "Distinguish between technological artifacts that use and do not use AI.",
+      "Critically analyze and discuss features that make an entity \"intelligent\", including discussing differences between human, animal, and machine intelligence."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Basic AI Techniques and Applications",
+     "s_en": "Basic Techniques",
+     "tag_en": "Acquire",
+     "def_en": "Understanding the core concepts of AI, such as how models are trained and the main categories of AI, and judging whether a tool suits the educational or professional context."
+    },
+    {
+     "n": "مهارات التطبيق",
+     "s": "مهارات التطبيق",
+     "tag": "تعميق",
+     "def": "تشغيل أدوات الذكاء الاصطناعي المستخدمة في المؤسسة بثقة، مدعومًا بفهم البيانات والخوارزميات التي تقوم عليها، ومنها صياغة الأوامر والتحقق من المخرجات.",
+     "k": [
+      "تشغيل أدوات الذكاء الاصطناعي الشائعة في الحياة اليومية والتعليم بإتقان، والتمثيل للأساليب المعتادة التي تستخدمها، وشرح آثارها في التعليم.",
+      "التمثيل البصري لطريقة عمل أنظمة ذكاء اصطناعي مختارة، ومنها كيفية تدريبها واختبارها، والنماذج والخوارزميات ومجموعات البيانات المعتادة فيها.",
+      "إظهار معرفة قابلة للنقل بالبيانات والخوارزميات والترميز، وتطبيقها في حل مشكلات تناسب قدراتهم ونطاق دورهم.",
+      "فهم المفاهيم الأساسية لمحو الأمية البيانية"
+     ],
+     "kt": [
+      "LO3.2.1",
+      "LO3.2.2",
+      "LO3.2.3",
+      "Long & Magerko 2020"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Proficiently operate commonly used AI tools in daily life and in education; exemplify the typical techniques used by these tools and explain their implications for education.",
+      "Visually represent how selected AI systems work, including how they are trained and tested, as well as the typical models, algorithms, and datasets used.",
+      "Demonstrate transferable knowledge on data, algorithms and coding and apply it to solve problems that are appropriate to their abilities and the remit of their role.",
+      "Understand basic data literacy concepts."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "كفاية"
+     ],
+     "n_en": "Application Skills",
+     "s_en": "Application Skills",
+     "tag_en": "Deepen",
+     "def_en": "Operating the AI tools used in the organisation with confidence, supported by an understanding of the data and algorithms behind them, including writing prompts and verifying outputs."
+    },
+    {
+     "n": "الإبداع بالذكاء الاصطناعي",
+     "s": "الإبداع بالذكاء الاصطناعي",
+     "tag": "ابتكار",
+     "def": "تكييف أدوات الذكاء الاصطناعي أو تخصيصها لبناء بيئات تعلم وعمل شاملة ومعالجة تحديات أوسع، ويقابلها في إطار الطلاب «بناء أدوات الذكاء الاصطناعي»: تخصيص الأدوات القائمة لإنتاج حلول لمهام محددة.",
+     "k": [
+      "إظهار المعرفة والمهارة في تصميم أنظمة الذكاء الاصطناعي بمستوى المعلمين الخبراء، وكفايات شاملة لتحليل حدود أنظمة مختارة في حل مشكلات واقعية في السياقات التعليمية المحلية.",
+      "تطبيق المعرفة والمهارات الملائمة في البيانات والخوارزميات والبرمجة والنماذج لتخصيص أدوات قائمة أو تجميعها أو تجميع نماذج شبه جاهزة لبناء أدوات جديدة، أو ضبط أنظمة مفتوحة المصدر ضبطًا دقيقًا، لبناء حلول ملائمة وميسورة التكلفة للبيئات المحلية وحالات الاستخدام المحددة.",
+      "مراجعة معايير الاختبار الشامل لأداة ذكاء اصطناعي من بنائهم أو تحديدها، لغرض تحسين الأداة وتطويرها في إصدارات لاحقة.",
+      "الإسهام في مستودع جديد أو قائم لأدوات ذكاء اصطناعي بناها المستخدمون أو خصصوها بحسب الاحتياجات الشخصية والمؤسسية، وتعزيز الاقتصار على أنسب الأدوات للتعليم."
+     ],
+     "kt": [
+      "LO3.3.1",
+      "LO3.3.2",
+      "LO3.3.3",
+      "LO3.3.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate knowledge and skills on AI system design at the level of expert teachers as well as comprehensive competencies to analyse the limitations of selected AI systems in solving real-world problems in local educational contexts.",
+      "Apply appropriate knowledge and skills on data, algorithms, programming and AI models to customize and/ or assemble existing AI tools or semi-finished AI models to create AI tools or fine-tune open-source AI systems to create solutions that are both relevant and affordable for local settings and specific use cases.",
+      "Revise or define criteria for the comprehensive testing of a self-created AI tool and for the purpose of optimization and further iteration of the tool.",
+      "Contribute to a new or existing repository of user-created or tailored AI tools based on personal and institutional needs and promote a focus on only utilizing the most appropriate tools for education."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Creating with AI",
+     "s_en": "Creating with AI",
+     "tag_en": "Create",
+     "def_en": "Adapting or customising AI tools to build inclusive learning and work environments and address wider challenges; matched in the students’ framework by “Building AI tools”: customising existing tools to produce solutions for specific tasks."
+    }
+   ],
+   "n_en": "AI Foundations and Applications",
+   "s_en": "Foundations|and Applications",
+   "def_en": "This domain brings together conceptual knowledge and practical skills: how models are trained, the types of AI, and how its tools are used and adapted. It has three stages: understanding the basic techniques, mastering application, and creating by adapting and customising tools."
+  },
+  {
+   "n": "التربية بالذكاء الاصطناعي",
+   "s": "التربية|والتعليم",
+   "def": "يتناول هذا المجال توظيف الذكاء الاصطناعي في التخطيط للتعليم وتنفيذه وتقويمه، مع الحفاظ على التفكير الناقد والنزاهة الأكاديمية. ينطبق على المعلم والمدرب ومصمم البرامج التدريبية في المؤسسات.",
+   "sub": [
+    {
+     "n": "التعليم بمساعدة الذكاء الاصطناعي",
+     "s": "التعليم بالمساعدة",
+     "tag": "اكتساب",
+     "def": "استخدام الذكاء الاصطناعي لدعم تخطيط الدروس وتنفيذها وتقويمها في مادة التخصص، مع إدارة المخاطر المصاحبة مثل المعلومات الخاطئة والاعتماد المفرط.",
+     "k": [
+      "إظهار الإلمام بالعقلية المتمحورة حول الإنسان والمبادئ الأخلاقية والمنهجيات التربوية الملائمة للمادة والمعرفة المفاهيمية بالذكاء الاصطناعي، لتحليل دروس نموذجية وتعليل قراراتهم في استخدام الذكاء الاصطناعي من عدمه، والأدوات التي تستخدم وسبب اختيارها.",
+      "التمثيل للفئات الرئيسة لأنظمة الذكاء الاصطناعي وتطبيقاته المصممة لدعم التعليم والتعلم والتقويم، مع إظهار الإلمام بإمكاناتها وحدودها.",
+      "إظهار الإلمام بأساليب التصميم التعليمي الأساسية لتوجيه قرارات استخدام الذكاء الاصطناعي وتوقيته والأدوات الملائمة له، وإعداد التعليم والتقويم المدعومين بالذكاء الاصطناعي ودعم الطلاب ذوي الاحتياجات الخاصة وتنفيذها بثقة.",
+      "العثور على أدوات الذكاء الاصطناعي التعليمية الأساسية واستخدامها، أو تشغيل الأنظمة التي تنشرها المؤسسة."
+     ],
+     "kt": [
+      "LO4.1.1",
+      "LO4.1.2",
+      "LO4.1.3",
+      "LO4.1.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate familiarity with a human-centred mindset, ethical principles, domain-appropriate pedagogical methodologies and conceptual knowledge on AI to analyse sample lessons and explain their decisions on whether AI should be used, what tools should be used and why.",
+      "Exemplify the main categories of AI systems and applications designed to assist teaching, learning and assessment demonstrating familiarity with their potential and limitations.",
+      "Demonstrate familiarity with the use of basic instructional design methods to guide decisions on whether and when to use AI, and which tools might be appropriate; confidently prepare and implement AI-assisted teaching and assessment, and support for students with special needs.",
+      "Find and use basic educational AI tools and/ or operate institutionally deployed AI systems."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI-assisted Teaching",
+     "s_en": "Assisted Teaching",
+     "tag_en": "Acquire",
+     "def_en": "Using AI to support lesson planning, delivery and assessment in the subject area while managing associated risks such as misinformation and over-reliance."
+    },
+    {
+     "n": "دمج الذكاء الاصطناعي في طرائق التدريس",
+     "s": "الدمج التربوي",
+     "tag": "تعميق",
+     "def": "الجمع بين الذكاء الاصطناعي وطرائق التدريس المتمركزة حول المتعلم لزيادة التفاعل، ودعم التعلم المتمايز، وتقوية التفكير الناقد لدى المتعلمين.",
+     "k": [
+      "الدمج الماهر للمبادئ الأخلاقية والمنهجيات التربوية المتمحورة حول الطالب والمنظورات البينية لأهداف التعلم في ممارسات تصميم التعلم، ويشمل ذلك تقييم أدوات الذكاء الاصطناعي ومزجها، وتصميم التعليم والتعلم والتقويم، وتخطيط التفاعل بين المعلم والطالب، وتيسير التعلم.",
+      "التقييم الناقد لما إذا كانت فئات الذكاء الاصطناعي أو أدوات محددة منه تقدم مزايا في المشاركة في تصميم المناهج المصغرة أو المقررات، وتعزيز التعليم المتمحور حول الطالب، ودعم التقويم التكويني، ورصد عمليات التعلم، والإرشاد إلى إشراك الطالب بصورة شخصية، وتيسير التفاعل البشري المعزز؛ ومزج أدوات الذكاء الاصطناعي وموارده في الممارسات التربوية المتمحورة حول الطالب حيثما ثبتت مزاياها، لتعزيز التفكير العالي والفهم وتطبيق المعرفة والمهارات والتفاعل الاجتماعي الملائم والتوجه القيمي.",
+      "الفحص الناقد لملاءمة استخدام تطبيق ذكاء اصطناعي محدد أو نظام تعلم متكامل مدعوم به (مثل نظام إدارة التعلم) في التقويم التكويني والاختبارات عالية المخاطر، ومزج الأدوات الملائمة بمهارة حين تتضح مزاياها، لتيسير تصميم التقويمات التكوينية المدعومة بالذكاء الاصطناعي وإدارتها، وحلقات قرار خاضعة للمساءلة البشرية، تعزيزًا لنواتج تعلم الطلاب ونموهم الفكري وتقدمهم القياسي."
+     ],
+     "kt": [
+      "LO4.2.1",
+      "LO4.2.2",
+      "LO4.2.3"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Adeptly integrate ethical principles, student-centred pedagogical methodologies and interdisciplinary perspectives on learning objectives into their learning design practices; this can range from their evaluation and blending of AI tools and their design of teaching, learning and assessment, to their planning of teacher–student interactions and facilitation of learning.",
+      "Critically evaluate whether various categories of AI or specific tools present advantages in assisting the co-design of micro-curricula or courses, enhancing student-centric teaching, assisting formative assessment, monitoring learning processes, advising on personalized student engagement and facilitating augmented human interaction; where AI advantages can be validated, blend AI tools and resources into student-centred pedagogical practices to enhance students' higher-order thinking, understanding, application of knowledge and skills, appropriate social interactions and value orientation.",
+      "Critically examine the appropriateness of the use of a specific AI application or an integrated AI-assisted learning system (e.g. LMS) in formative learning assessment and high-stake examinations; when it has clear advantages, adeptly blend appropriate tools in facilitating the design and administration of AI-assisted formative assessments and human-accountable decision loops to bolster students' learning outcomes, intellectual development and psychometric progress."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI-pedagogy Integration",
+     "s_en": "Pedagogical Integration",
+     "tag_en": "Deepen",
+     "def_en": "Combining AI with learner-centred teaching methods to increase engagement, support differentiated learning and strengthen learners’ critical thinking."
+    },
+    {
+     "n": "التحول التربوي المعزز بالذكاء الاصطناعي",
+     "s": "التحول التربوي",
+     "tag": "ابتكار",
+     "def": "تصميم خبرات تعلم غنية بالذكاء الاصطناعي، واستخدام البيانات والتغذية الراجعة لتحسين التدريس والتقويم باستمرار.",
+     "k": [
+      "الفحص الناقد للتفاعل المتبادل بين تقدم الذكاء الاصطناعي وتطور المنهجيات التربوية، وتوظيف المنافع الحقيقية لتقنياته في تحقيق الأهداف التعليمية، وتحديد قصور المنهجيات القائمة عن استثمار إمكانات الذكاء الاصطناعي الناشئ استثمارًا كاملًا، وتصميم اختبارات مبنية على الأدلة لخيارات التعلم المفتوح وإجرائها، لتسخير الذكاء الاصطناعي في دعم التعلم بالاستقصاء الملائم للعمر، وبناء المعرفة، والتعلم التعاوني بالمشاريع، والإبداع المرن.",
+      "تجميع أدوات ذكاء اصطناعي أو المشاركة في بناء تطبيقات جديدة تلبي احتياجات الإتاحة الشاملة، والملاءمة اللغوية والثقافية، والتعلم الشخصي الملائم للقدرات، والدعم الاجتماعي، والتعلم بالاستقصاء أو المشاريع.",
+      "التصميم الماهر لسيناريوهات تعلم معززة بالذكاء الاصطناعي تنمّي الاستقصاء العالي لدى الطلاب، والاستكشاف المفتوح، والتعلم بالمشاريع، والتفكير الناقد، والإبداع المشترك، مع ضمان التفاعل البشري؛ وهندسة استخدام الطلاب للذكاء الاصطناعي وتيسيره بحيث يتحكمون في مسارات تعلمهم، ويختارون أدواته، ويتحملون مسؤولية القرارات المدعومة به، مع تخصيص وقت ومساحة للتفاعل البشري والتأمل.",
+      "تصميم استخدام الذكاء الاصطناعي ودمجه دمجًا ملائمًا في جمع البيانات واستخدامها لدعم تحليلات التعلم وتعديل استراتيجيات التدريس.",
+      "الاستخدام الماهر للذكاء الاصطناعي في توليد المحتوى النصي والصوتي والمرئي، لدعم المشاركة في إعداد الكتب الدراسية الوطنية أو المدرسية والموارد المنهجية والمواد الرقمية التي يعتمدها مطورو المناهج.",
+      "تبسيط استخدام الذكاء الاصطناعي في المهام الإدارية للمعلم، ومهام التعليم والتعلم، والتواصل مع أولياء الأمور والمجتمعات المحلية."
+     ],
+     "kt": [
+      "LO4.3.1",
+      "LO4.3.2",
+      "LO4.3.3",
+      "LO4.3.4",
+      "LO4.3.5",
+      "LO4.3.6"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Critically examine the dynamic interaction between the advancement of AI and the evolution of pedagogical methodologies; utilize the genuine benefits of AI technologies for the achievement of educational aims and identify possible limitations of existing pedagogies for fully leveraging the potentials of emerging AI for education; design and conduct evidence-based tests of open learning options to harness the potential of AI in supporting age-appropriate inquiry based learning, knowledge creation, collaborative project-based learning and agile creativity.",
+      "Assemble AI tools or co-create new AI applications to address needs for inclusive accessibility, linguistic and cultural relevance, ability-appropriate personalized learning needs, social support, inquiry or project-based learning.",
+      "Adeptly design AI augmented learning scenarios that promote students' higher-order inquiry, open exploration, project-based learning, critical thinking and co-creations while ensuring human interactions; engineer and facilitate students' uses of AI in which students have control over their learning paths, make choices on AI tools, and take accountability in making AI-assisted decisions, ensuring embedded time and space for human interactions and reflections.",
+      "Design and appropriately integrate the use of AI to support the collection and use of data to support learning analytics and adjustment of teaching strategies.",
+      "Adeptly use AI to generate content across text, audio and video to support the co-creation of national or school-based textbooks, curricular resources or digital materials which are to be validated by curriculum developers.",
+      "Streamline the use of AI for teachers' administrative tasks, teaching and learning tasks, engagement with parents and local communities."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI-enhanced Pedagogical Transformation",
+     "s_en": "Pedagogical Transformation",
+     "tag_en": "Create",
+     "def_en": "Designing AI-rich learning experiences and using data and feedback to improve teaching and assessment continuously."
+    }
+   ],
+   "n_en": "AI Pedagogy",
+   "s_en": "Pedagogy|and Teaching",
+   "def_en": "This domain covers the use of AI in planning, delivering and assessing teaching while preserving critical thinking and academic integrity. It applies to teachers, trainers and designers of training programmes in organisations."
+  },
+  {
+   "n": "الذكاء الاصطناعي للتطوير المهني",
+   "s": "التطوير|المهني",
+   "def": "يتناول هذا المجال استخدام الذكاء الاصطناعي أداة للتعلم المهني المستمر، فردًا وجماعة ومؤسسة. مراحله ثلاث: التطوير الذاتي، فالتعلم المؤسسي المشترك، فقيادة التحول المهني.",
+   "sub": [
+    {
+     "n": "التعلم المهني مدى الحياة",
+     "s": "التعلم مدى الحياة",
+     "tag": "اكتساب",
+     "def": "استخدام الذكاء الاصطناعي في التأمل في الممارسة، وتحديد الاحتياجات التدريبية، وتخصيص مسار التطوير المهني الشخصي.",
+     "k": [
+      "وصف تطور حقوق المعلمين وظروف عملهم ومؤهلاتهم والكفايات المطلوبة منهم في عصر الذكاء الاصطناعي وفي السياقات المحلية، وشرح أهمية التعلم مدى الحياة في الذكاء الاصطناعي واستخدامه في التعليم.",
+      "التمثيل للمعارف والمهارات والقيم الجديدة التي تتطلبها مهنة التعليم في السياقات المحلية في عصر الذكاء الاصطناعي، وتقييم الفجوة بين معرفتهم وخبرتهم فيه والكفايات المطلوبة.",
+      "سرد أدوات ذكاء اصطناعي متنوعة، منها أدوات مفتوحة المصدر ملائمة للسياق المحلي، يمكن استخدامها أو إعادة توظيفها لدعم التقييم الذاتي والممارسات التأملية والتعلم المهني، مع عناية خاصة بإتاحتها للمعلمين ذوي الإعاقة.",
+      "العثور على أدوات ذكاء اصطناعي موجهة للمعلمين، ميسورة التكلفة وملائمة، وتطبيقها لتلبية احتياجات التقييم الذاتي والتعلم المهني الشخصي في معرفة المادة والمهارات التربوية والتعلم من الأقران."
+     ],
+     "kt": [
+      "LO5.1.1",
+      "LO5.1.2",
+      "LO5.1.3",
+      "LO5.1.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Describe the evolution of teachers' rights, working conditions, qualifications and required competencies in the AI era and in local contexts; explain why it is important to be a lifelong learner on AI and its use in education.",
+      "Exemplify the new knowledge, skills and values required by the teaching profession in local contexts in the AI era and assess the gap between their own knowledge and experience on AI and the required AI competencies.",
+      "List various AI tools including locally relevant open-source tools that can be used or repurposed to support self-assessment, reflective practices and professional learning with special attention to enabling accessibility for teachers with disabilities.",
+      "Locate and apply teacher-facing AI tools that are affordable and relevant to respond to the needs of self-assessment and personal professional learning on subject-matter knowledge, pedagogical skills and peer-learning."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI Enabling Lifelong Professional Learning",
+     "s_en": "Lifelong Learning",
+     "tag_en": "Acquire",
+     "def_en": "Using AI to reflect on practice, identify training needs and personalise one’s professional development path."
+    },
+    {
+     "n": "تعزيز التعلم المؤسسي",
+     "s": "التعلم المؤسسي",
+     "tag": "تعميق",
+     "def": "استخدام الذكاء الاصطناعي للتعاون مع الزملاء، وتبادل الموارد، والتعلم من الأقران داخل مجتمعات الممارسة المهنية.",
+     "k": [
+      "التحليل الناقد لأدوارهم في تصميم استخدام الطلاب للذكاء الاصطناعي وتيسيره في ممارساتهم التربوية، وتعميق فهمهم للتوازن بين دورهم الإنساني الأصيل وواجب التطوير المستمر لكفاياتهم في الذكاء الاصطناعي.",
+      "تطبيق المعرفة والمهارات الأساسية في البيانات باستخدام أدوات الذكاء الاصطناعي لتتبع نموهم المهني وتحليله في معرفة المادة والمعرفة التربوية والقدرات العملية، تيسيرًا للتشخيص الذاتي المستند إلى البيانات والتخطيط المستقل لمسارهم المهني.",
+      "توسيع المعرفة والمهارة في استخدام الذكاء الاصطناعي، ولا سيما الأدوات الناشئة، لنموهم المهني، وتعزيز استخدام الأدوات الداعمة للمعلمين ذوي الإعاقة أو العاملين مع طلاب ذوي إعاقة، ومنها أدوات مفتوحة المصدر ملائمة محليًا يعاد توظيفها لدعم النمو المهني.",
+      "تقييم المخاطر الأخلاقية لخوارزميات الذكاء الاصطناعي في منصات التواصل الاجتماعي والأدوات المتخصصة من حيث صلتها بحقوق المعلمين الإنسانية وخصوصية بياناتهم وتعلمهم المهني، ووضع إرشادات للاستخدام الفعال لمنصات الذكاء الاصطناعي وتطبيقها، للوصول إلى الموارد ومجتمعات الممارسة الملائمة وتيسير التعلم من الأقران."
+     ],
+     "kt": [
+      "LO5.2.1",
+      "LO5.2.2",
+      "LO5.2.3",
+      "LO5.2.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Critically analyse their roles in designing and facilitating students' use of AI in their own pedagogical practices, deepening their understanding of the balance between their fundamentally human role and the obligations of continuously developing AI competencies.",
+      "Apply foundational knowledge and skills on data using AI tools to track and analyse their own professional development including in terms of subject knowledge, pedagogical knowledge and practical abilities to facilitate data-informed self-diagnoses and autonomous planning of their professional trajectory.",
+      "Expand knowledge and skills on the use of AI, especially emerging tools, for their own professional development; promote the use of AI tools that support teachers who have disabilities or work with students who do, including using locally relevant open-source tools that can be repurposed to support teachers' professional development.",
+      "Evaluate the ethical risks of AI algorithms behind social media platforms and specialized tools as they relate to teachers' human rights, data privacy and professional learning; develop and implement guidelines for the effective use of AI platforms to find relevant resources and communities of practice to facilitate peer learning."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI to Enhance Organisational Learning",
+     "s_en": "Organisational Learning",
+     "tag_en": "Deepen",
+     "def_en": "Using AI to collaborate with colleagues, share resources and learn from peers within professional communities of practice."
+    },
+    {
+     "n": "دعم التحول المهني",
+     "s": "التحول المهني",
+     "tag": "ابتكار",
+     "def": "تكييف أدوات الذكاء الاصطناعي واختبارها لدفع نمو مهني مستمر وتحويلي للفرد ومجتمعه المهني، مع استشراف أثر التقنية على الأدوار والوظائف.",
+     "k": [
+      "إظهار الالتزام والمثابرة في المشاركة في بناء أدوات الذكاء الاصطناعي وأساليبه واستخدامها، للوفاء بمسؤولياتهم المهنية والاجتماعية في مجتمعات الذكاء الاصطناعي، سعيًا إلى إصدارات جديدة من القواعد الأخلاقية، وحلول مخصصة، ومداخل تربوية تحويلية.",
+      "مزج أدوات الذكاء الاصطناعي بالتوجيه البشري لتيسير التأمل والتقييم الذاتيين المستنيرين، ووضع الأهداف، وحشد المعرفة والمرشدين من البشر، دعمًا للتحول الشخصي والجماعي.",
+      "تهيئة حلول ذكاء اصطناعي أو بناؤها حيثما أمكن، لرصد مسارات التعلم المهني على مستوى المؤسسة وتقييمها تقييمًا ناقدًا، ومزج الذكاء الاصطناعي بأساليب أخرى لجمع التغذية الراجعة البناءة والتوصيات القابلة للتنفيذ وتوليفها.",
+      "فهم أدوار الذكاء الاصطناعي في دعم تحقيق الذات وتمثّل المواطنة في عصره من منظور المعلم، والإسهام في مشاركة المجتمعات التعليمية في بناء أدوات تدعم تحقيق الذات والتحول المهني للمعلمين في عصر الذكاء الاصطناعي."
+     ],
+     "kt": [
+      "LO5.3.1",
+      "LO5.3.2",
+      "LO5.3.3",
+      "LO5.3.4"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Show commitment and persistence in the co-creation and usage of AI tools and methods to fulfil their professional and social responsibilities in AI societies, aiming at new iterations of ethical rules, customized AI solutions and transformative pedagogical approaches.",
+      "Blend AI tools and human coaching to facilitate well-informed self-reflection and assessment, goal setting and the mobilization of knowledge and human mentors to support personal and collaborative transformation.",
+      "Where possible, configure or create AI solutions to monitor and critically assess organization-wide professional learning trajectories, and blend AI and other methods to collect and synthesize constructive feedback and actionable recommendations.",
+      "Understand the roles of AI to support self-actualization and to personalize citizenship in the AI era from the perspective of being a teacher; contribute to educational communities' co-creation of AI tools to support the self-actualization and professional transformation of teachers in the era of AI."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "AI to Support Professional Transformation",
+     "s_en": "Professional Transformation",
+     "tag_en": "Create",
+     "def_en": "Adapting and testing AI tools to drive continuous, transformative professional growth for the individual and their professional community, while anticipating the technology’s effect on roles and jobs."
+    }
+   ],
+   "n_en": "AI for Professional Development",
+   "s_en": "Professional|Development",
+   "def_en": "This domain covers the use of AI as a tool for continuous professional learning at individual, collective and organisational levels. It has three stages: self-development, shared organisational learning, and leading professional transformation."
+  },
+  {
+   "n": "تصميم أنظمة الذكاء الاصطناعي",
+   "s": "تصميم|الأنظمة",
+   "def": "مجال منقول من إطار اليونسكو للطلاب، يغطي الجانب الهندسي: تحديد المشكلة قبل تدريب أي نموذج، وتصميم بنية النظام، ثم التحسين المستمر بالاختبار والتغذية الراجعة. يحتاجه من يشارك في مشاريع بناء حلول ذكية أو يشرف عليها.",
+   "sub": [
+    {
+     "n": "تحديد نطاق المشكلة",
+     "s": "تحديد المشكلة",
+     "tag": "فهم",
+     "def": "إدراك أن تحديد المشكلة يسبق تدريب أي نموذج، والحكم على ما إذا كان الذكاء الاصطناعي مناسبًا أصلًا، وتقدير الاحتياج من البيانات والخوارزميات وموارد الحوسبة.",
+     "k": [
+      "فهم أهمية تحديد نطاق المشكلة بوصفه نقطة البدء في ابتكار الذكاء الاصطناعي.",
+      "فحص ما إذا كان ينبغي استخدام الذكاء الاصطناعي في مواقف بعينها، من منظور قانوني وأخلاقي ومنطقي.",
+      "تحديد حدود المشكلة وأهدافها وقيودها قبل الشروع في تدريب نموذج لحلها.",
+      "اكتساب المعرفة ومهارات تخطيط المشاريع اللازمة لتصور نظام ذكاء اصطناعي وبنائه، ومنها القدرة على تقييم ملاءمة أساليبه المختلفة، وتحديد الحاجة إلى البيانات، ووضع مقاييس الاختبار والتغذية الراجعة."
+     ],
+     "kt": [
+      "اليونسكو للطلاب 4.1",
+      "اليونسكو للطلاب 4.1",
+      "اليونسكو للطلاب 4.1",
+      "اليونسكو للطلاب 4.1"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Understand the importance of 'AI problem scoping' as the starting point for AI innovation.",
+      "Examine whether AI should be used in particular situations, from a legal, ethical and logical perspective.",
+      "Define the boundaries, goals and constraints of a problem before attempting to train an AI model to solve it.",
+      "Acquire the knowledge and project-planning skills needed in order to conceptualize and construct an AI system, including the ability to assess the appropriateness of different AI techniques, define the need for data, and devise test and feedback metrics."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Problem Scoping",
+     "s_en": "Problem Definition",
+     "tag_en": "Understand",
+     "def_en": "Recognising that defining the problem precedes training any model, judging whether AI is appropriate at all, and estimating the need for data, algorithms and computing resources."
+    },
+    {
+     "n": "تصميم البنية",
+     "s": "تصميم البنية",
+     "tag": "تطبيق",
+     "def": "إعداد بنى أنظمة ذكاء اصطناعي قابلة للتوسع والصيانة وإعادة الاستخدام، تشمل البيانات والخوارزميات والنماذج والواجهات.",
+     "k": [
+      "تنمية المعرفة المنهجية الأساسية والمهارات التقنية لتهيئة معمارية لنظام ذكاء اصطناعي قابلة للتوسع والصيانة وإعادة الاستخدام، تغطي طبقات البيانات والخوارزميات والنماذج وواجهات التطبيقات.",
+      "تطوير المهارات البينية اللازمة لتوظيف مجموعات البيانات وأدوات البرمجة والموارد الحاسوبية في بناء نموذج أولي لنظام ذكاء اصطناعي.",
+      "تطبيق القيم المتمحورة حول الإنسان والمبادئ الأخلاقية تطبيقًا معمقًا في تهيئة النظام وبنائه وتحسينه."
+     ],
+     "kt": [
+      "اليونسكو للطلاب 4.2",
+      "اليونسكو للطلاب 4.2",
+      "اليونسكو للطلاب 4.2"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Cultivate basic methodological knowledge and technical skills to configure a scalable, maintainable and reusable architecture for an AI system covering layers of data, algorithms, models and application interfaces.",
+      "Develop the interdisciplinary skills necessary to leverage datasets, programming tools and computational resources to construct a prototype AI system.",
+      "Apply deepened human-centred values and ethical principles in their configuration, construction and optimization."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Architecture Design",
+     "s_en": "Architecture Design",
+     "tag_en": "Apply",
+     "def_en": "Preparing scalable, maintainable and reusable AI system architectures covering data, algorithms, models and interfaces."
+    },
+    {
+     "n": "التكرار وحلقات التغذية الراجعة",
+     "s": "التحسين المستمر",
+     "tag": "إبداع",
+     "def": "تقييم متانة النموذج وأثره، ثم تحسين البيانات والخوارزميات والبنية بناء على الاختبارات والتغذية الراجعة من المستخدمين.",
+     "k": [
+      "تعزيز المعرفة البينية والأساليب العملية وتطبيقها لتقييم ملاءمة نموذج الذكاء الاصطناعي ومتانته المنهجية وأثره في المستخدمين والمجتمعات والبيئة.",
+      "اكتساب مهارات تقنية ملائمة للعمر لتحسين جودة مجموعات البيانات، وإعادة تهيئة الخوارزميات، وتعزيز المعماريات استجابةً لنتائج الاختبار والتغذية الراجعة.",
+      "تطبيق العقلية المتمحورة حول الإنسان والمبادئ الأخلاقية في محاكاة قرار إيقاف نظام الذكاء الاصطناعي وتوقيته، وكيفية الحد من أثره السلبي.",
+      "تنمية هويتهم بوصفهم شركاء في الإبداع داخل مجتمع الذكاء الاصطناعي الأوسع."
+     ],
+     "kt": [
+      "اليونسكو للطلاب 4.3",
+      "اليونسكو للطلاب 4.3",
+      "اليونسكو للطلاب 4.3",
+      "اليونسكو للطلاب 4.3"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Enhance and apply their interdisciplinary knowledge and practical methods to evaluate the appropriateness and methodological robustness of an AI model and its impact on individual users, societies and the environment.",
+      "Acquire age-appropriate technical skills to improve the quality of datasets, reconfigure algorithms and enhance architectures in response to results of tests and feedback.",
+      "Apply a human-centred mindset and ethical principles in simulating decision-making on when an AI system should be shut down and how its negative impact can be mitigated.",
+      "Cultivate their identities as co-creators within the wider AI community."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Iteration and Feedback Loops",
+     "s_en": "Continuous Improvement",
+     "tag_en": "Create",
+     "def_en": "Evaluating the model’s robustness and impact, then improving data, algorithms and architecture based on testing and user feedback."
+    }
+   ],
+   "n_en": "AI System Design",
+   "s_en": "System|Design",
+   "def_en": "A domain taken from the UNESCO framework for students, covering the engineering side: defining the problem before training any model, designing the system architecture, then continuous improvement through testing and feedback. It is needed by those who take part in or oversee projects building intelligent solutions."
+  },
+  {
+   "n": "قيادة الذكاء الاصطناعي",
+   "s": "قيادة|الذكاء",
+   "sub": [
+    {
+     "n": "رئيس تنفيذي الذكاء الاصطناعي",
+     "s": "رئيس الذكاء الاصطناعي",
+     "tag": "مهنة في الإطار الوطني",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-CO، ومجال تخصصها «قيادة البيانات والذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: الرئيس التنفيذي للذكاء الاصطناعي (CAIO) هو المسؤول عن قيادة استراتيجية وحوكمة وعمليات الذكاء الاصطناعي لتمكين التحول لمنتجات وخدمات المنظمة، ويتضمن دوره الإشراف على أتمتة المهام، وتحسين العمليات، وتعزيز عملية صنع القرار لأصحاب المصلحة، وتحقيق الأهداف الاستراتيجية للمنظمة.",
+     "k": [
+      "الحصول على الموارد اللازمة وإدارتها، بما في ذلك دعم القيادة والموارد المالية وموظفي الذكاء الاصطناعي الرئيسيين، من أجل دعم أهداف الذكاء الاصطناعي وتقليل المخاطر العامة التي تحيط بالمنظمة",
+      "التواصل بصورة فعالة لنقل الجوانب المالية للأنشطة المتعلقة بالذكاء الاصطناعي إلى الإدارة العليا",
+      "إدارة ميزانية قطاع الذكاء الاصطناعي وموظفيه وتعاقداته والإشراف عليها",
+      "الإشراف على العمل وإسناده بصورة فعالة للموظفين المكلفين بأداء المهام المتعلقة بالذكاء الاصطناعي",
+      "تخصيص الموارد اللازمة لإدارات الذكاء الاصطناعي",
+      "وضع الخطط الاستراتيجية ومتابعة تنفيذها",
+      "مواءمة متطلبات الذكاء الاصطناعي مع استراتيجية الذكاء الاصطناعي للمنظمة",
+      "تطوير وتحسين استراتيجية للذكاء الاصطناعي متوائمة مع استراتيجية عمل المنظمة",
+      "الحصول على الموارد اللازمة لتنفيذ وتحسين حلول الذكاء الاصطناعي",
+      "تعزيز التوعية بسياسة واستراتيجية الذكاء الاصطناعي حسب الحاجة بين قيادات المنظمة",
+      "التعاون مع أصحاب المصلحة داخل المنظمة وخارجها عند تحديد متطلبات استراتيجية الذكاء الاصطناعي المستقبلية",
+      "مواءمة استراتيجية الذكاء اصطناعي للمنظمة مع استراتيجية الأعمال",
+      "التعاون مع الآخرين للعمل على السياسات والعمليات والإجراءات المتعلقة بالذكاء الاصطناعي والخصوصية",
+      "التأكد من تضمين مبادئ استخدام الذكاء الاصطناعي في رسالة ورؤية وأهداف المنظمة",
+      "التعاون مع الآخرين لتنفيذ وتحسين برنامج إدارة مخاطر الذكاء الاصطناعي",
+      "إجراء تقييم لمخاطر الذكاء الاصطناعي",
+      "توفير الموارد اللازمة لتطوير وتنفيذ العمليات الفاعلة بغرض تحقيق الأهداف الاستراتيجية للذكاء الاصطناعي",
+      "تعزيز قيمة الذكاء الاصطناعي وتوضيحها للأطراف المعنية داخل المنظمة",
+      "التواصل بصورة فعالة مع الغير في حال وقوع حادث يتعلق بالذكاء الاصطناعي",
+      "مراجعة مدى فعالية ضوابط الذكاء الاصطناعي في المنظمة مقابل أهدافها الاستراتيجية",
+      "إدارة المراجعة المنتظمة وصيانة سياسات الذكاء الاصطناعي للمنظمة والوثائق المرتبطة بها",
+      "التأكد من اتخاذ الإجراءات المناسبة للتخفيف من المخاطر في حالة وقوع حادث يتعلق بالذكاء الاصطناعي",
+      "الدفاع عن المواضيع المتعلقة بالذكاء الاصطناعي مع الإدارة العليا، للتأكد من أن الأهداف الاستراتيجية للمنظمة تشمل الذكاء الاصطناعي",
+      "التأكد من أن استراتيجية الذكاء الاصطناعي التنظيمي تُعالج بشكل فعال من خلال سياسات الذكاء الاصطناعي والوثائق ذات الصلة",
+      "التأكد من تحديد متطلبات الذكاء الاصطناعي لجميع أنظمة تقنية المعلومات",
+      "التعاون مع أصحاب المصلحة في المنظمة وخارجها عند تحديد متطلبات استراتيجية الذكاء الاصطناعي المستقبلية",
+      "اختيار موارد بشرية تتمتع بالمهارات المطلوبة وتوظيفهم للتعامل مع أنشطة الذكاء الاصطناعي داخل المنظمة",
+      "حضور وتمثيل المنظمة في الفعاليات الدولية في مجال الذكاء الاصطناعي",
+      "تطوير برامج التدريب والمشاركة التي تعزز استخدام التقنية القائمة على الذكاء الاصطناعي داخل المنظمة",
+      "البقاء على اطلاع بأفضل الممارسات وأحدث التطورات في الذكاء الاصطناعي والأبحاث والتنافس الذكي وتحسين العمليات وتحليلات الأعمال"
+     ],
+     "kt": [
+      "AI-CO-T01",
+      "AI-CO-T02",
+      "AI-CO-T03",
+      "AI-CO-T04",
+      "AI-CO-T05",
+      "AI-CO-T06",
+      "AI-CO-T07",
+      "AI-CO-T08",
+      "AI-CO-T09",
+      "AI-CO-T10",
+      "AI-CO-T11",
+      "AI-CO-T12",
+      "AI-CO-T13",
+      "AI-CO-T14",
+      "AI-CO-T15",
+      "AI-CO-T16",
+      "AI-CO-T17",
+      "AI-CO-T18",
+      "AI-CO-T19",
+      "AI-CO-T20",
+      "AI-CO-T21",
+      "AI-CO-T22",
+      "AI-CO-T23",
+      "AI-CO-T24",
+      "AI-CO-T25",
+      "AI-CO-T26",
+      "AI-CO-T27",
+      "AI-CO-T28",
+      "AI-CO-T29",
+      "AI-CO-T30"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "lv": "قيادي",
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "Chief AI Officer",
+     "s_en": "Chief AI Officer",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-CO, specialisation “Data and AI Leadership”.",
+     "qen": "Occupation description in the framework: the Chief AI Officer (CAIO) is responsible for leading AI strategy, governance and operations to enable the transformation of the organisation’s products and services; the role includes overseeing task automation, improving processes, enhancing stakeholders’ decision-making and achieving the organisation’s strategic objectives.",
+     "en": [
+      "Obtaining and managing the necessary resources, including leadership support, financial resources and key AI staff, to support AI objectives and reduce the overall risks facing the organisation",
+      "Communicating effectively to convey the financial aspects of AI-related activities to senior management",
+      "Managing and overseeing the budget, staff and contracts of the AI function",
+      "Overseeing and effectively assigning work to staff responsible for AI-related tasks",
+      "Allocating the necessary resources to AI departments",
+      "Setting strategic plans and following up their implementation",
+      "Aligning AI requirements with the organisation’s AI strategy",
+      "Developing and improving an AI strategy aligned with the organisation’s business strategy",
+      "Obtaining the resources needed to implement and improve AI solutions",
+      "Raising awareness of AI policy and strategy among the organisation’s leaders as needed",
+      "Collaborating with stakeholders inside and outside the organisation when defining future AI strategy requirements",
+      "Aligning the organisation’s AI strategy with the business strategy",
+      "Collaborating with others on AI and privacy policies, processes and procedures",
+      "Ensuring that principles for the use of AI are included in the organisation’s mission, vision and objectives",
+      "Collaborating with others to implement and improve the AI risk management programme",
+      "Conducting an AI risk assessment",
+      "Providing the resources needed to develop and implement effective processes to achieve AI strategic objectives",
+      "Promoting and clarifying the value of AI to stakeholders within the organisation",
+      "Communicating effectively with third parties in the event of an AI-related incident",
+      "Reviewing the effectiveness of the organisation’s AI controls against its strategic objectives",
+      "Managing the regular review and maintenance of the organisation’s AI policies and related documents",
+      "Ensuring that appropriate risk mitigation measures are taken in the event of an AI-related incident",
+      "Advocating AI topics with senior management to ensure that the organisation’s strategic objectives include AI",
+      "Ensuring that the organisational AI strategy is effectively addressed through AI policies and related documents",
+      "Ensuring that AI requirements are defined for all information technology systems",
+      "Collaborating with stakeholders in the organisation and outside it when defining future AI strategy requirements",
+      "Selecting and recruiting human resources with the required skills to handle AI activities within the organisation",
+      "Attending and representing the organisation at international AI events",
+      "Developing training and engagement programmes that promote the use of AI-based technology within the organisation",
+      "Keeping up to date with best practice and the latest developments in AI, research, competitive intelligence, process improvement and business analytics"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "مستشار الذكاء الاصطناعي",
+     "s": "الاستشارات",
+     "tag": "مهنة في الإطار الوطني",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-C، ومجال تخصصها «استشارات الذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: يستخدم مستشار الذكاء الاصطناعي تقنيات البرمجة والتحليلات المتقدمة، بما في ذلك التعلم الآلي والنمذجة التنبؤية، لدعم تحديد الاتجاهات، واستخراج المعلومات من مصادر البيانات غير المنظمة وتقديم توصيات لاستخدامات الأتمتة، يتم توظيفه من قبل إدارات تقنية المعلومات للتعامل مع البيانات الناشئة الكبيرة وخوارزميات وأدوات الذكاء الاصطناعي الجديدة التي تهدف إلى توليد وتقديم رؤى جديدة ومفيدة وقابلة للتنفيذ.",
+     "k": [
+      "تحديد الاحتياجات والمشكلات الخاصة للعملاء وفهمها",
+      "وضع استراتيجيات ذكاء اصطناعي تتماشى مع أهداف العمل",
+      "تحليل تأثير الحلول وتقديم التوجيهات من أجل التحسين",
+      "البحث والمعرفة بالتقنيات والأدوات الحديثة في مجال البيانات والذكاء الاصطناعي",
+      "التعاون مع خبراء في مجال الذكاء الاصطناعي لتعزيز أهداف العمل وتحقيقها",
+      "تقييم وتشجيع التطوير في كل من الأهداف والاستراتيجيات والخطط التي تهدف إلى تحقيق رضا العملاء والاستخدام الفعال لموارد المنظمات",
+      "تحليل هياكل البيانات وجودتها وأنماطها من أجل تطوير نموذج ذكاء اصطناعي",
+      "إنشاء نماذج تعلم الآلة وتنفيذها",
+      "تقييم أداء النماذج، واختبار الدقة، والتثبت من النتائج",
+      "العمل مع العملاء لتطوير سياسات ذكاء اصطناعي ووثائق ذات صلة بما يتماشى مع استراتيجية الذكاء الاصطناعي التي تنتهجها المنظمة",
+      "مراجعة الإجراءات التشغيلية للذكاء الاصطناعي وتقديم المشورة بشأن توافقها مع إجراءات المنظمة ومعاييرها",
+      "مشاورة العملاء لتحديد المتطلبات المتعلقة بمشاريع الذكاء الاصطناعي وتوثيقها",
+      "إجراء دراسات تقنية ودراسات الأعمال",
+      "تصميم حلول الذكاء الاصطناعي وتطويرها وتنفيذها",
+      "تقديم المشورة بشأن استراتيجية أنظمة الذكاء الاصطناعي وسياستها وإدارتها وتقديم خدماتها",
+      "دمج حلول الذكاء الاصطناعي في أنظمة أو عمليات قائمة",
+      "تقييم مخاطر الذكاء الاصطناعي التي قد تتعرض لها بيانات المنظمة وتطبيقاتها",
+      "تطوير سياسات وإجراءات وخطط طوارئ لتقليل آثار مخاطر الذكاء الاصطناعي",
+      "إجراء استعراضات لتقييم ممارسات ضمان الجودة ومنتجات البرمجيات وأنظمة الذكاء الاصطناعي",
+      "تحليل أنظمة الذكاء الاصطناعي الحالية وهياكلها، وكذلك تقييمها",
+      "مناقشة الموظفين بشأن أنظمة الذكاء الاصطناعي الحالية، ومراقبة أنظمة المنظمة على كافة الأصعدة",
+      "توجيه العملاء إلى منظمة أكفأ وتطوير الحلول باستخدام الذكاء الاصطناعي لحل المشكلات التنظيمية",
+      "توجيه العملاء إلى الحصول على الموارد اللازمة لتطوير عمليات فعالة وتنفيذها لتحقيق أهداف الذكاء الاصطناعي الاستراتيجية",
+      "مواكبة أفضل ممارسات الصناعة والتطورات الجديدة في الذكاء الاصطناعي والبحث والذكاء التنافسي وتحسين العمليات وتحليلات الأعمال",
+      "مراقبة أنظمة الذكاء الاصطناعي وتحديث النماذج والحفاظ على الأداء باستمرار",
+      "تثقيف العملاء بشأن تقنيات الذكاء الاصطناعي ومنافعها، وتقديم الدعم المستمر"
+     ],
+     "kt": [
+      "AI-C-T01",
+      "AI-C-T02",
+      "AI-C-T03",
+      "AI-C-T04",
+      "AI-C-T05",
+      "AI-C-T06",
+      "AI-C-T07",
+      "AI-C-T08",
+      "AI-C-T09",
+      "AI-C-T10",
+      "AI-C-T11",
+      "AI-C-T12",
+      "AI-C-T13",
+      "AI-C-T14",
+      "AI-C-T15",
+      "AI-C-T16",
+      "AI-C-T17",
+      "AI-C-T18",
+      "AI-C-T19",
+      "AI-C-T20",
+      "AI-C-T21",
+      "AI-C-T22",
+      "AI-C-T23",
+      "AI-C-T24",
+      "AI-C-T25",
+      "AI-C-T26"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "lv": "قيادي",
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "AI Consultant",
+     "s_en": "Consulting",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-C, specialisation “AI Consulting”.",
+     "qen": "Occupation description in the framework: the AI consultant uses programming and advanced analytics techniques, including machine learning and predictive modelling, to support trend identification, extract information from unstructured data sources and recommend uses for automation; employed by IT departments to handle large emerging data and new AI algorithms and tools that aim to generate and deliver new, useful and actionable insights.",
+     "en": [
+      "Identifying and understanding clients’ specific needs and problems",
+      "Developing AI strategies aligned with business objectives",
+      "Analysing the impact of solutions and providing guidance for improvement",
+      "Researching and keeping informed about modern technologies and tools in data and AI",
+      "Collaborating with AI experts to advance and achieve business objectives",
+      "Evaluating and encouraging development of objectives, strategies and plans aimed at client satisfaction and effective use of organisational resources",
+      "Analysing data structures, quality and patterns to develop an AI model",
+      "Creating and implementing machine learning models",
+      "Evaluating model performance, testing accuracy and validating results",
+      "Working with clients to develop AI policies and related documents in line with the organisation’s AI strategy",
+      "Reviewing AI operating procedures and advising on their alignment with the organisation’s procedures and standards",
+      "Consulting clients to identify and document requirements for AI projects",
+      "Conducting technical and business studies",
+      "Designing, developing and implementing AI solutions",
+      "Advising on AI systems strategy, policy, management and service delivery",
+      "Integrating AI solutions into existing systems or processes",
+      "Assessing AI risks to which the organisation’s data and applications may be exposed",
+      "Developing policies, procedures and contingency plans to reduce the effects of AI risks",
+      "Conducting reviews to assess quality assurance practices, software products and AI systems",
+      "Analysing and evaluating current AI systems and their structures",
+      "Discussing current AI systems with staff and monitoring the organisation’s systems at all levels",
+      "Guiding clients towards a more capable organisation and developing AI solutions to solve organisational problems",
+      "Guiding clients in obtaining the resources needed to develop and implement effective processes to achieve strategic AI objectives",
+      "Keeping up with industry best practice and new developments in AI, research, competitive intelligence, process improvement and business analytics",
+      "Monitoring AI systems, updating models and maintaining performance continuously",
+      "Educating clients about AI technologies and their benefits, and providing ongoing support"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "def": "تصنيف «الأعمال والقيادة» في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي، وتعريفه: قيادة استراتيجية وأعمال وتوجهات المنظمة ورسم رؤيتها لتحقيق الأهداف الاستراتيجية. ويضم مجالي «قيادة البيانات والذكاء الاصطناعي» و«استشارات الذكاء الاصطناعي».",
+   "n_en": "AI Leadership",
+   "s_en": "AI|Leadership",
+   "def_en": "The “Business and Leadership” category in the National Occupational Standards Framework for Data and AI, defined as leading the organisation’s strategy, business and direction and charting its vision to achieve strategic objectives. It comprises the specialisations “Data and AI Leadership” and “AI Consulting”."
+  },
+  {
+   "n": "حوكمة الذكاء الاصطناعي ومخاطره",
+   "s": "الحوكمة|والمخاطر",
+   "sub": [
+    {
+     "n": "أخصائي أخلاقيات الذكاء الاصطناعي",
+     "s": "الأخلاقيات",
+     "tag": "مهنة في الإطار الوطني",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-Eth، ومجال تخصصها «إدارة حوكمة ومخاطر الذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: يتولى أخصائي أخلاقيات الذكاء الاصطناعي مسؤولية تحليل وتقييم الآثار الأخلاقية لأنظمة الذكاء الاصطناعي وتقديم توصيات لضمان تصميم حلول الذكاء الاصطناعي بطريقة مسؤولة وعادلة وشفافة؛ لذا يتضمن هذا الدور فهمًا عميقًا للاعتبارات الأخلاقية في الذكاء الاصطناعي.",
+     "k": [
+      "وضع سياسات لضمان أن تطوير الذكاء الاصطناعي يمتثل للمبادئ الأخلاقية والأعراف الاجتماعية",
+      "إجراء استعراضات لتحديد المشكلات الأخلاقية المحتملة واقتراح حلول لها قبل الشروع في تنفيذ مشروع ذكاء اصطناعي",
+      "إجراء تقييمات التأثير الأخلاقي على أنظمة الذكاء الاصطناعي، بما في ذلك تحديد التحيزات والتمييزات والتأثيرات السلبية في الأفراد والمجتمع",
+      "تقييم المخاطر المحتملة المرتبطة بمشاريع الذكاء الاصطناعي، وضمان امتثال هذه المشروعات للتوجيهات واللوائح الأخلاقية القائمة",
+      "مراجعة خوارزميات الذكاء الاصطناعي للتأكد من أنها تتماشى مع المبادئ الأخلاقية والممارسات المُثلى",
+      "تقديم النصح والمشورة لصناع القرار بشأن الآثار الأخلاقية التي تسفر عنها القرارات المرتبطة بالذكاء الاصطناعي",
+      "وضع إرشادات وسياسات أخلاقية من أجل تطوير أنظمة الذكاء الاصطناعي ونشرها واستخدامها",
+      "وضع إرشادات وسياسات أخلاقية من أجل تطوير الذكاء الاصطناعي ونشره",
+      "دوام الاطلاع على أحدث الأبحاث والتطورات واللوائح والممارسات المُثلى في أخلاقيات الذكاء الاصطناعي، والمساهمة في مجتمع أوسع من أخلاقيات الذكاء الاصطناعي",
+      "العمل مع فرق قانونية ورقابية لضمان الامتثال للقوانين واللوائح ذات الصلة فيما يتعلق بالذكاء الاصطناعي والأخلاقيات",
+      "وضع مناهج تدريبية ومواد تعليمية بشأن أخلاقيات الذكاء الاصطناعي للجماهير الداخلية والخارجية وتدريسها",
+      "التفاعل مع أصحاب المصلحة، بما في ذلك العملاء والشركاء والجمهور، لضمان تماشي أنظمة الذكاء الاصطناعي مع قيمهم وتوقعاتهم",
+      "ضمان الاستخدام المسؤول والأخلاقي للبيانات في أنظمة الذكاء الاصطناعي، من بين ذلك حماية خصوصية البيانات الحساسة وسريتها",
+      "الاستفادة من الأدوات لتحسين أداء الذكاء الاصطناعي ومصداقيته من خلال مراحل دورة الذكاء الاصطناعي",
+      "التعاون مع فرق متعددة الوظائف لتحديد الشواغل الأخلاقية واقتراح حلول للتقليل منها",
+      "المشاركة في الفرق متعددة التخصصات لابتكار حلول للتحديات الأخلاقية المعقدة المرتبطة بالذكاء الاصطناعي",
+      "العمل مع أصحاب المصلحة التجاريين والتقنيين لتحديد المخاطر والتأثيرات المحتملة وتقييمها، ومن ثم التوصية بعوامل ملائمة تنقص هذه المخاطر وتمنع وقوع الضرر",
+      "التعاون مع فرق متعددة الوظائف لدمج اعتبارات أخلاقية في تصميم أنظمة الذكاء الاصطناعي وتطويرها"
+     ],
+     "kt": [
+      "AI-Eth-T01",
+      "AI-Eth-T02",
+      "AI-Eth-T03",
+      "AI-Eth-T04",
+      "AI-Eth-T05",
+      "AI-Eth-T06",
+      "AI-Eth-T07",
+      "AI-Eth-T08",
+      "AI-Eth-T09",
+      "AI-Eth-T10",
+      "AI-Eth-T11",
+      "AI-Eth-T12",
+      "AI-Eth-T13",
+      "AI-Eth-T14",
+      "AI-Eth-T15",
+      "AI-Eth-T16",
+      "AI-Eth-T17",
+      "AI-Eth-T18"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "lv": "حوكمي",
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "AI Ethics Specialist",
+     "s_en": "Ethics",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-Eth, specialisation “AI Governance and Risk Management”.",
+     "qen": "Occupation description in the framework: the AI ethics specialist is responsible for analysing and evaluating the ethical implications of AI systems and making recommendations to ensure AI solutions are designed responsibly, fairly and transparently; the role therefore involves a deep understanding of ethical considerations in AI.",
+     "en": [
+      "Setting policies to ensure that AI development complies with ethical principles and social norms",
+      "Conducting reviews to identify potential ethical problems and propose solutions before an AI project begins",
+      "Conducting ethical impact assessments of AI systems, including identifying biases, discrimination and negative effects on individuals and society",
+      "Assessing potential risks associated with AI projects and ensuring that these projects comply with existing ethical guidelines and regulations",
+      "Reviewing AI algorithms to ensure they align with ethical principles and best practice",
+      "Advising decision-makers on the ethical implications of AI-related decisions",
+      "Developing ethical guidelines and policies for the development, deployment and use of AI systems",
+      "Developing ethical guidelines and policies for the development and deployment of AI",
+      "Keeping up to date with the latest research, developments, regulations and best practice in AI ethics, and contributing to the wider AI ethics community",
+      "Working with legal and regulatory teams to ensure compliance with relevant laws and regulations on AI and ethics",
+      "Developing and delivering training curricula and educational materials on AI ethics for internal and external audiences",
+      "Engaging with stakeholders, including clients, partners and the public, to ensure AI systems align with their values and expectations",
+      "Ensuring the responsible and ethical use of data in AI systems, including protecting the privacy and confidentiality of sensitive data",
+      "Using tools to improve the performance and trustworthiness of AI across the stages of the AI life cycle",
+      "Collaborating with cross-functional teams to identify ethical concerns and propose solutions to reduce them",
+      "Taking part in multidisciplinary teams to devise solutions to complex ethical challenges related to AI",
+      "Working with business and technical stakeholders to identify and assess potential risks and impacts, then recommending suitable measures that reduce these risks and prevent harm",
+      "Collaborating with cross-functional teams to integrate ethical considerations into the design and development of AI systems"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "محلل مخاطر الذكاء الاصطناعي",
+     "s": "المخاطر",
+     "tag": "مهنة في الإطار الوطني",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-RA، ومجال تخصصها «إدارة حوكمة ومخاطر الذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: تركز مهنة محلل مخاطر الذكاء الاصطناعي على تحديد وتقييم وتخفيف المخاطر المحتملة المرتبطة بأنظمة الذكاء الاصطناعي، والدور الوظيفي الأساسي هو ضمان التطوير المسؤول والأخلاقي والآمن لاستخدامات تقنيات الذكاء الاصطناعي.",
+     "k": [
+      "ضمان تحديد مخاطر الذكاء الاصطناعي وإدارتها بشكل مناسب من خلال عملية إدارة المخاطر في المنظمة",
+      "دعم عملية حوكمة الذكاء الاصطناعي من خلال الجرد باستخدام الذكاء الاصطناعي وتتبع المشكلات واجتماعات الحوكمة وتقديم التقارير الإدارية",
+      "إجراء تقييم بشأن مخاطر الذكاء الاصطناعي",
+      "استخدام أدوات المراقبة المستمرة لتقييم المخاطر بشكل مستمر",
+      "العمل مع المسؤولين التنظيميين لضمان أن توفر بيانات أداة الرصد المستمر الوعي بالحالة فيما يتعلق بمستويات المخاطر",
+      "مراقبة أنظمة الذكاء الاصطناعي بانتظام في الإنتاج لاكتشاف أي مخاطر أو مشكلات ناشئة ومعالجتها",
+      "إجراء تحليل للمخاطر كلما حدث تغيير كبير في الطلب أو النظام",
+      "إجراء تقييم أولي بالمخاطر لأصول الجهات المعنية وتحديث تقييم المخاطر باستمرار",
+      "تقديم مدخلات في إطار إدارة المخاطر والوثائق ذات الصلة",
+      "ضمان استناد القرارات ذوات الصلة بالذكاء الاصطناعي إلى مبادئ سليمة لإدارة المخاطر",
+      "وضع أساليب لرصد وقياس المخاطر والامتثال وجهود الضمان بفعالية",
+      "وضع استراتيجيات للتخفيف من حدة المخاطر لإدارة المخاطر بفعالية وفقًا للرغبة في المخاطرة التنظيمية",
+      "وضع استراتيجيات وبروتوكولات لتقليل المخاطر ذات الصلة بالذكاء الاصطناعي بما في ذلك تطوير أساليب فحص قوية",
+      "المساهمة في تطوير برنامج إدارة مخاطر الذكاء الاصطناعي من خلال التعلم المستقل والخبرة المهنية والتعاون مع الفريق ومالكي تطبيقات الذكاء الاصطناعي والمجالات الأخرى",
+      "البقاء على اطلاع دائم باللوائح والمعايير ذات الصلة بأخلاقيات الذكاء الاصطناعي وضمان امتثال أنظمة الذكاء الاصطناعي لتلك الإرشادات",
+      "التعاون مع الآخرين لتنفيذ برنامج إدارة مخاطر الذكاء الاصطناعي والحفاظ عليه",
+      "تنمية العلاقات وطرق التواصل عبر جميع الفرق وبناء ثقافة المخاطر وتعزيز إدارة مخاطر الذكاء الاصطناعي وتبادل أفضل الممارسات وتقديم رؤية مستقلة حول المبادرات والمسائل المتعلقة بتطبيقات الذكاء الاصطناعي",
+      "توعية الجهات المعنية والجمهور بشأن مخاطر الذكاء الاصطناعي والدعوة إلى ممارسات الذكاء الاصطناعي المسؤولة والمساهمة في تطوير أطر حوكمة الذكاء الاصطناعي"
+     ],
+     "kt": [
+      "AI-RA-T01",
+      "AI-RA-T02",
+      "AI-RA-T03",
+      "AI-RA-T04",
+      "AI-RA-T05",
+      "AI-RA-T06",
+      "AI-RA-T07",
+      "AI-RA-T08",
+      "AI-RA-T09",
+      "AI-RA-T10",
+      "AI-RA-T11",
+      "AI-RA-T12",
+      "AI-RA-T13",
+      "AI-RA-T14",
+      "AI-RA-T15",
+      "AI-RA-T16",
+      "AI-RA-T17",
+      "AI-RA-T18"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "lv": "حوكمي",
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "AI Risk Analyst",
+     "s_en": "Risk",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-RA, specialisation “AI Governance and Risk Management”.",
+     "qen": "Occupation description in the framework: the AI risk analyst focuses on identifying, assessing and mitigating potential risks associated with AI systems; the core role is to ensure the responsible, ethical and safe development of uses of AI technologies.",
+     "en": [
+      "Ensuring that AI risks are identified and managed appropriately through the organisation’s risk management process",
+      "Supporting the AI governance process through AI inventory, issue tracking, governance meetings and management reporting",
+      "Conducting an assessment of AI risks",
+      "Using continuous monitoring tools to assess risk on an ongoing basis",
+      "Working with organisational officials to ensure that continuous monitoring tool data provides situational awareness of risk levels",
+      "Regularly monitoring AI systems in production to detect and address emerging risks or issues",
+      "Conducting a risk analysis whenever a major change occurs in demand or in the system",
+      "Conducting an initial risk assessment of the relevant entities’ assets and continuously updating the risk assessment",
+      "Providing input to the risk management framework and related documents",
+      "Ensuring that AI-related decisions are based on sound risk management principles",
+      "Developing methods to monitor and measure risk, compliance and assurance efforts effectively",
+      "Developing risk mitigation strategies to manage risks effectively in line with the organisation’s risk appetite",
+      "Developing strategies and protocols to reduce AI-related risks, including developing robust testing methods",
+      "Contributing to the development of the AI risk management programme through independent learning, professional experience and collaboration with the team, AI application owners and other areas",
+      "Staying continuously informed about regulations and standards related to AI ethics and ensuring AI systems comply with these guidelines",
+      "Collaborating with others to implement and maintain the AI risk management programme",
+      "Developing relationships and communication channels across all teams, building a risk culture, promoting AI risk management, sharing best practice and providing an independent view on initiatives and issues related to AI applications",
+      "Raising awareness of AI risks among stakeholders and the public, advocating responsible AI practices and contributing to the development of AI governance frameworks"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "def": "تصنيف «الحوكمة وإدارة وتحليل المخاطر» في الإطار الوطني، ومجال تخصصه «إدارة حوكمة ومخاطر الذكاء الاصطناعي»: حوكمة استخدامات الذكاء الاصطناعي وتحليل آثاره وتخفيفها لضمان المسؤولية والأخلاقيات.",
+   "n_en": "AI Governance and Risk",
+   "s_en": "Governance|and Risk",
+   "def_en": "The “Governance, Risk Management and Analysis” category in the national framework, specialisation “AI Governance and Risk Management”: governing the uses of AI and analysing and mitigating its effects to ensure responsibility and ethics."
+  },
+  {
+   "n": "هندسة الذكاء الاصطناعي وبحثه",
+   "s": "الهندسة|والبحث",
+   "sub": [
+    {
+     "n": "مهندس الذكاء الاصطناعي",
+     "s": "مهندس الذكاء",
+     "tag": "مهنة في الإطار الوطني",
+     "lv": "تنفيذي",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-En، ومجال تخصصها «هندسة الذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: مهندس الذكاء الاصطناعي مسؤول عن تصميم وتطوير وتنفيذ حلول الذكاء الاصطناعي وتعلم وتدريب الآلة، ووظائفه الرئيسية تدور حول إنشاء نماذج وخوارزميات وتطبيقات الذكاء الاصطناعي التي يمكنها تحليل وتفسير البيانات المعقدة لتقديم رؤى وتنبؤات قابلة للتنفيذ، وعادة ما يتعاون مع فرق متنوعة (مثل: علماء البيانات، ومهندسي البرمجيات، ومستشاري الذكاء الاصطناعي) لدمج قدرات الذكاء الاصطناعي في مختلف المنتجات والخدمات داخل المنظمة.",
+     "k": [
+      "تنفيذ خوارزميات الذكاء الاصطناعي ونشرها، بما في ذلك تدريب نماذج تعلم الآلة مثل الشبكات العصبية، لحل مشكلات الأعمال وتعزيز العمليات",
+      "تطوير خدمات الواجهة الخلفية وواجهات برمجة التطبيقات للتفاعل مع نماذج تعلم الآلة",
+      "بناء ونشر مسارات الاستدلال لإنتاج نماذج تعلم الآلة",
+      "تطوير البرامج النصية لمعالجة البيانات المنظمة وغير المنظمة",
+      "تنفيذ معالجة اللغات الطبيعية وتقنيات الرؤية الحاسوبية واستنباط الرؤى من موارد البيانات غير المنظمة",
+      "استخدام الأدوات والأطر من أجل استكشاف البيانات وهندسة الخصائص وتقييم النماذج",
+      "تحسين نماذج الذكاء الاصطناعي من حيث الأداء وقابلية التوسع والدقة",
+      "تصميم أنظمة تعلم الآلة والتعلم العميق وبنيتهما التحتية",
+      "التعاون من أجل إدماج قدرات الذكاء الاصطناعي وتعلم الآلة في تطبيقات قائمة",
+      "تقييم تحيز أداء النموذج وتقديره والتثبت منه",
+      "الإشراف على مسارات عمليات تعلم الآلة المطلوبة من أجل تقديم خدمات الذكاء الاصطناعي على المنصة وكذلك إنشاؤها",
+      "تحديد جدولة موارد الحوسبة والجداول الزمنية للاستدلال بناءً على متطلبات التنبؤ (استدلالات الدفعات مقابل الاستدلالات في الوقت الحقيقي مقابل الاستدلالات غير المتصلة بالإنترنت)",
+      "رصد أداء النماذج المنتشرة ومراقبة انجراف المفهوم"
+     ],
+     "kt": [
+      "AI-En-T01",
+      "AI-En-T02",
+      "AI-En-T03",
+      "AI-En-T04",
+      "AI-En-T05",
+      "AI-En-T06",
+      "AI-En-T07",
+      "AI-En-T08",
+      "AI-En-T09",
+      "AI-En-T10",
+      "AI-En-T11",
+      "AI-En-T12",
+      "AI-En-T13"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "AI Engineer",
+     "s_en": "AI Engineer",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-En, specialisation “AI Engineering”.",
+     "qen": "Occupation description in the framework: the AI engineer is responsible for designing, developing and implementing AI, machine learning and training solutions; the main functions centre on creating AI models, algorithms and applications that can analyse and interpret complex data to provide actionable insights and predictions, usually in collaboration with diverse teams (such as data scientists, software engineers and AI consultants) to integrate AI capabilities into the organisation’s products and services.",
+     "en": [
+      "Implementing and deploying AI algorithms, including training machine learning models such as neural networks, to solve business problems and enhance operations",
+      "Developing back-end services and application programming interfaces to interact with machine learning models",
+      "Building and deploying inference pipelines to put machine learning models into production",
+      "Developing scripts to process structured and unstructured data",
+      "Implementing natural language processing and computer vision techniques and deriving insights from unstructured data sources",
+      "Using tools and frameworks for data exploration, feature engineering and model evaluation",
+      "Improving AI models in terms of performance, scalability and accuracy",
+      "Designing machine learning and deep learning systems and their infrastructure",
+      "Collaborating to integrate AI and machine learning capabilities into existing applications",
+      "Assessing, estimating and validating model performance bias",
+      "Overseeing and creating the machine learning operations pipelines required to deliver AI services on the platform",
+      "Determining computing resource scheduling and inference timelines based on prediction requirements (batch versus real-time versus offline inference)",
+      "Monitoring the performance of deployed models and watching for concept drift"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "عالم أبحاث الذكاء الاصطناعي",
+     "s": "أبحاث الذكاء",
+     "tag": "مهنة في الإطار الوطني",
+     "lv": "تنفيذي",
+     "def": "مهنة في الإطار الوطني للمعايير المهنية للبيانات والذكاء الاصطناعي (سدايا)، رمزها AI-R، ومجال تخصصها «بحث الذكاء الاصطناعي».",
+     "q": "وصف المهنة في الإطار: تركز هذه المهنة على البحث والاكتشافات العلمية في قطاع الذكاء الاصطناعي، بما في ذلك افتراض واختبار الفرضيات للحصول على معرفة قابلة للتطبيق تتعلق بالمشكلة العلمية أو عمليات المنظمة أو الكشف عن العلاقات المخفية بين العمليات المتعددة، والمهمة الرئيسية لهذا الدور الوظيفي هو استكشاف أحدث الأبحاث في مجالات الذكاء الاصطناعي وتطويرها.",
+     "k": [
+      "إجراء أبحاث في مجال الذكاء الاصطناعي، وعادةً ما يكون ذلك ضمن مجال دقيق متخصص",
+      "إجراء تحليلات منطقية لمشكلات الأعمال والمشكلات العلمية والهندسية والمشكلات الأخرى، مما يصيغ نماذج رياضية للمشكلات من أجل حلها بالحواسيب",
+      "العمل على مشاريع بحثية متعددة بالتعاون مع باحثين داخليين أو خارجيين، ومع فرق الهندسة التطبيقية",
+      "إسداء المشورة بشأن استراتيجية أنظمة المعلومات وسياستها وإدارتها وتقديم خدماتها",
+      "المساهمة في اجتماعات أكاديمية رفيعة المستوى وذات صلة",
+      "إجراء استعراضات لتقييم ممارسات ضمان الجودة ومنتجات البرمجيات وأنظمة المعلومات",
+      "بناء نماذج وإجراء عمليات محاكاة لوصف البيانات والتنبؤ بالأحداث والإخبار عن مسار عمل",
+      "العمل مع كبار القادة لتحديد الأعمال وبنائها وتحويلها",
+      "تنفيذ أساليب تحليلية لفحص البيانات واستقصائها والتمثيل المرئي لها",
+      "دعم الاختبار والتقييم، فضلًا عن التثبت وجهود التحقق، عن طريق تطوير «مفعل الاختبار» لدعم التقييم المنهجي لأطر تعلم الآلة باستخدام مجموعات بيانات التقييم",
+      "تنفيذ تجارب، بإشراف قائد الفريق بغرض تطوير أصول جديدة (الخوارزميات والحلول) ليُعاد استخدامها في جميع أنحاء الفرق التنظيمية",
+      "المساهمة في فريق البحث والتطوير عن طريق تحليل التقارير البحثية السابقة، واستنباط الرؤى التي يمكن الاستفادة منها في حالات الاستخدام البحثية الحالية",
+      "تطبيق أساليب إحصائية على البيانات المتاحة لاستكشاف علاقات جديدة وتقديم أفكار بشأن المشكلات البحثية، مما يساعد على تعزيز العمليات التنظيمية ودعم صنع القرار وحل المشكلات وتصحيح الأخطاء الفادحة وإثارة قضايا مهمة بمستويات مناسبة",
+      "المساعدة على تحديد متطلبات هندسة البيانات لأي منتج من منتجات علم البيانات، في حين العمل مع مهندسي البيانات وعلماء البيانات لتصميم تلك المنتجات وتقديمها إلى المنظمة بكفاءة"
+     ],
+     "kt": [
+      "AI-R-T01",
+      "AI-R-T02",
+      "AI-R-T03",
+      "AI-R-T04",
+      "AI-R-T05",
+      "AI-R-T06",
+      "AI-R-T07",
+      "AI-R-T08",
+      "AI-R-T09",
+      "AI-R-T10",
+      "AI-R-T11",
+      "AI-R-T12",
+      "AI-R-T13",
+      "AI-R-T14"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "ty": [
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة",
+      "مهمة"
+     ],
+     "n_en": "AI Research Scientist",
+     "s_en": "AI Research",
+     "tag_en": "Occupation in the national framework",
+     "def_en": "An occupation in SDAIA’s National Occupational Standards Framework for Data and AI, code AI-R, specialisation “AI Research”.",
+     "qen": "Occupation description in the framework: this occupation focuses on research and scientific discovery in the AI sector, including formulating and testing hypotheses to obtain applicable knowledge about a scientific problem or the organisation’s operations, or uncovering hidden relationships between multiple processes; the main task of the role is to explore and develop the latest research in AI fields.",
+     "en": [
+      "Conducting research in AI, usually within a narrow specialised field",
+      "Conducting logical analyses of business, scientific, engineering and other problems, formulating mathematical models of problems so they can be solved by computers",
+      "Working on multiple research projects in collaboration with internal or external researchers and with applied engineering teams",
+      "Advising on information systems strategy, policy, management and service delivery",
+      "Contributing to relevant high-level academic meetings",
+      "Conducting reviews to assess quality assurance practices, software products and information systems",
+      "Building models and running simulations to describe data, predict events and inform a course of action",
+      "Working with senior leaders to define, build and transform the business",
+      "Applying analytical methods to examine, investigate and visualise data",
+      "Supporting testing and evaluation, as well as validation and verification efforts, by developing a “test harness” to support the systematic evaluation of machine learning frameworks using evaluation datasets",
+      "Conducting experiments under the team lead’s supervision to develop new assets (algorithms and solutions) for reuse across organisational teams",
+      "Contributing to the research and development team by analysing previous research reports and deriving insights that can be used in current research use cases",
+      "Applying statistical methods to available data to discover new relationships and offer ideas on research problems, helping to enhance organisational processes, support decision-making, solve problems, correct serious errors and raise important issues at appropriate levels",
+      "Helping to define data engineering requirements for any data science product, while working with data engineers and data scientists to design those products and deliver them to the organisation efficiently"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "def": "تصنيفا «الهندسة والهندسة المعمارية» و«البحث» في الإطار الوطني: تصميم حلول الذكاء الاصطناعي وتطويرها وتشغيلها، والبحث والابتكار لمواكبة تطوره.",
+   "n_en": "AI Engineering and Research",
+   "s_en": "Engineering|and Research",
+   "def_en": "The “Engineering and Architecture” and “Research” categories in the national framework: designing, developing and operating AI solutions, and research and innovation to keep pace with its development."
+  }
+ ],
+ "studies": [
+  {
+   "ref": "Long, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. Proceedings of CHI '20, ACM. https://doi.org/10.1145/3313831.3376727",
+   "use": "مراجعة أدبيات متعددة التخصصات انتهت إلى سبع عشرة كفاية أساسية. أُضيفت منها إلى الدائرة كفايات: التمييز بين ما يستخدم الذكاء الاصطناعي وما لا يستخدمه، وتحليل خصائص الذكاء، ومحو الأمية البيانية، ودور الإنسان في برمجة النماذج واختيارها وضبطها.",
+   "use_en": "A multidisciplinary literature review that arrived at seventeen core competencies. Those added to the wheel are: distinguishing what uses AI from what does not, analysing the characteristics of intelligence, data literacy, and the human role in programming, choosing and tuning models."
+  },
+  {
+   "ref": "Ng, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). Conceptualizing AI literacy: An exploratory review. Computers and Education: Artificial Intelligence, 2, 100041. https://doi.org/10.1016/j.caeai.2021.100041",
+   "use": "مراجعة استكشافية لثماني عشرة دراسة محكّمة حددت أربعة جوانب لمحو أمية الذكاء الاصطناعي: المعرفة والفهم، والاستخدام، والتقييم، والقضايا الأخلاقية. استُخدمت معيارًا للتحقق من شمول المجالات لهذه الجوانب الأربعة.",
+   "use_en": "An exploratory review of eighteen peer-reviewed studies that identified four aspects of AI literacy: knowing and understanding, using, evaluating, and ethical issues. It was used as a criterion to check that the domains cover these four aspects."
+  }
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 193 كفاية منقولة بنصها، منها 59 ناتج تعلم من إطار اليونسكو للمعلمين، و11 توقعًا من إطاره للطلاب، و4 كفايات من دراسة Long وMagerko، ومع كل منها نصها الإنجليزي، و119 مهمة لمهن الذكاء الاصطناعي الست في الإطار الوطني للمعايير المهنية (سدايا) بنصها العربي ورمزها.",
+ "levelNote": "فروع المجالات السابع والثامن والتاسع مهن من الإطار الوطني لا يحدد لها مستوى إتقان، والمستويات الثلاثة في هذه الدائرة مستويات التدرج في إطاري اليونسكو، وتصلح للتقييم الذاتي فيها على وجه التقريب.",
+ "tab_en": "Artificial Intelligence",
+ "t_en": "Artificial Intelligence Competency Framework",
+ "c_en": "Artificial|Intelligence",
+ "about_en": "This framework combines two complementary layers. The first, from UNESCO references, sets out what every professional needs to use AI knowingly and responsibly: a mindset that keeps humans accountable for technology decisions, firm ethics, an understanding of the foundations and applications of the technology, its use in learning and professional development, and participation in designing AI systems. The second, from SDAIA’s National Occupational Standards Framework, sets out the tasks of AI occupations: leading AI and advising on it, governing its ethics and managing its risks, and engineering and researching its solutions. The first layer is a general foundation for every professional; the second is occupational specialisation in the Saudi labour market.",
+ "method_en": "The first five domains and their fifteen branches are taken from the UNESCO AI Competency Framework for Teachers (2024), in which each dimension has three progressive competencies: Acquire, Deepen and Create. The items in each branch are the full learning outcomes the framework states for that competency (numbered LO), describing what the teacher is expected to be able to do, reproduced in English with a faithful Arabic translation. The framework’s curricular goals (CG) are goals for training designers and are not counted as learner competencies. The sixth domain is taken from the UNESCO AI Competency Framework for Students (2024): its items are the specifications of the “AI system design” aspect, verbatim, divided into their expectations. Four items from the peer-reviewed study by Long and Magerko are added verbatim and labelled by name. The proficiency levels in this wheel are the three progression levels of the two frameworks themselves: each branch represents a competency at one level, so progression is not repeated within a branch. The seventh, eighth and ninth domains are taken from SDAIA’s National Occupational Standards Framework for Data and AI (2025 edition, official Arabic version): the framework’s six AI occupations, with each occupation’s items being its main tasks verbatim with their codes; the framework sets no proficiency levels for them. Only these occupations are classified by role level; the UNESCO domains are general competencies for every professional and appear in both layers. Roles in this wheel are classified in three groups: “leadership” sets strategy and leads the function and its resources, or advises the leader; “governance” sets policies and standards, monitors risk and compliance and audits; “executive” builds, operates and analyses systems. The default view is the leadership layer (leadership and governance), and executive roles are shown under “Both layers” because leaders need to understand their team’s work. Combining the two references is justified because the Kingdom adopted UNESCO’s Recommendation on the Ethics of AI early, and the International Center for AI Research and Ethics in Riyadh is a UNESCO Category 2 centre; the two references share values and differ in purpose: UNESCO describes what the individual learns, and the national framework describes what the occupation performs.",
+ "coverageNote_en": "Full: 193 items reproduced verbatim, including 59 learning outcomes from the UNESCO framework for teachers, 11 expectations from its framework for students and 4 items from Long and Magerko, each with its English text, and 119 tasks of the six AI occupations in SDAIA’s National Occupational Standards Framework in their Arabic text with codes.",
+ "src_en": [
+  "UNESCO (2024). AI Competency Framework for Teachers: five dimensions × three levels = 15 competencies",
+  "UNESCO (2024). AI Competency Framework for Students: four dimensions × three levels = 12 competencies",
+  "Saudi Data and AI Authority (SDAIA) (2025). National Occupational Standards Framework for Data and AI: the six AI occupations"
+ ],
+ "levelNote_en": "The branches of the seventh, eighth and ninth domains are occupations from the national framework, which defines no proficiency levels for them; the three levels in this wheel are the progression levels of the two UNESCO frameworks and serve approximately for self-assessment."
+}

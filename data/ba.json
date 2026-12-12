@@ -1,0 +1,1276 @@
+{
+ "id": "ba",
+ "tab": "إدارة الأعمال",
+ "t": "إطار كفايات إدارة الأعمال",
+ "c": "كفايات|إدارة الأعمال",
+ "about": "يصف هذا الإطار ما يُتوقع من خريج إدارة الأعمال ومن الممارس الإداري في القطاع الخاص وغير الربحي: مهارات عامة في التواصل والتفكير والتقنية، ومعرفة عامة بالأعمال تشمل سياق المنظمة، والمالية، والنظم والعمليات، والسلوك التنظيمي. يركز الإطار على القدرة على نقل المعرفة إلى الممارسة.",
+ "method": "بنية الدائرة مبنية على قائمتي «المهارات العامة» و«المعرفة العامة للأعمال والإدارة» في المعيار التاسع من معايير AACSB لعام 2013، مع قائمة «الرشاقة التقنية» التي أضيفت إلى المعيار نفسه في تحديث 2018. والمرجع التطبيقي المعتمد لكفاياتها برنامج بكالوريوس إدارة الأعمال في جامعة الملك سعود، المشمول باعتماد AACSB لكليته والمعتمد وطنيًا، ونواتجه مصنفة وفق مجالات الإطار الوطني للمؤهلات: المعرفة والفهم، والمهارات، والقيم والاستقلالية والمسؤولية. واختير على برنامج جامعة الملك فهد للبترول والمعادن لأن كلية الأعمال فيها لا تقدم بكالوريوس إدارة أعمال عامًا، وبرامجها مسارات تخصصية. ونواتج جامعة الملك سعود الخمسة عشر منقولة بنصها الإنجليزي من دليل البرنامج (2025) مع ترجمة أمينة. وبقية كفايات الفروع نواتج تعلم مقررات البرنامج نفسه بنصها من توصيفاتها الرسمية، وكل كفاية موسومة برمز مقررها ورقم ناتجها. ولفروع المحاسبة والمالية والتسويق، التي تدرَّس في أقسام أخرى، نُقلت موضوعات المقررات المطلوبة في الخطة (201 حسب و202 حسب وFIN 200 وMKT 201) من أوصافها الرسمية، ومعها مقررا FIN 220 وFIN 230 من خطة قسم المالية لفرع الأسواق المالية. وكفايات الرشاقة التقنية هي بنود المعيار بنصها. ويظهر تحت كل فرع نص مجال المعرفة المقابل له في المعيار التاسع. ومؤشرات المستويات صياغة. واعتُمدت معايير AACSB لعام 2013 (المحدّثة 2018) عن قصد: معيارها التاسع آخر نص من AACSB يعدّد مجالات المهارات العامة ومجالات المعرفة العامة صراحةً، أما معايير 2020 النافذة (بتحديثاتها حتى 2025) فيحدد معيارها الرابع مجالات المعرفة لبرامج البكالوريوس دون أن يعدّد مجالات المهارات العامة.",
+ "levels": [
+  {
+   "n": "أساسي",
+   "d": "يعرف المفاهيم والأدوات ويطبقها في مواقف مألوفة بإرشاد.",
+   "n_en": "Foundational",
+   "d_en": "Knows the concepts and tools and applies them in familiar situations with guidance."
+  },
+  {
+   "n": "متمكن",
+   "d": "يحلل مشكلات الأعمال الحقيقية باستقلال، ويدمج المعرفة من أكثر من وظيفة، ويبرر قراراته بالبيانات.",
+   "n_en": "Proficient",
+   "d_en": "Analyses real business problems independently, integrates knowledge from more than one function, and justifies decisions with data."
+  },
+  {
+   "n": "خبير",
+   "d": "يقود القرار على مستوى المنظمة، ويصمم الاستراتيجيات والسياسات، ويطور قدرات غيره.",
+   "n_en": "Expert",
+   "d_en": "Leads decisions at organisational level, designs strategies and policies, and develops others’ capabilities."
+  }
+ ],
+ "src": [
+  "جامعة الملك سعود، كلية إدارة الأعمال (2025). Bachelor of Science in Business Administration (BSBA) Program Handbook: نواتج التعلم والخطة الدراسية",
+  "جامعة الملك سعود، كلية إدارة الأعمال: توصيف مقررات مسار الإدارة (BUS 101 وBUS 110 وBUS 201 وBUS 202 وMGT 211 وBUS 213 وBUS 214 وBUS 221 وBUS 302 وBUS 303 وBUS 371 وBUS 372 وBUS 411 وBUS 477)",
+  "جامعة الملك سعود، قسم المحاسبة: وصف مقررات القسم (201 حسب و202 حسب)",
+  "جامعة الملك سعود، قسم المالية: Academic Curriculum for the Undergraduate Program in Finance (FIN 200 وFIN 220 وFIN 230)",
+  "جامعة الملك سعود، قسم التسويق: توصيف مقررات التسويق (MKT 201)",
+  "AACSB (2013, updated 2018). Eligibility Procedures and Accreditation Standards for Business Accreditation، المعيار 9: General Skill Areas وGeneral Business Knowledge Areas وTechnology Agility"
+ ],
+ "d": [
+  {
+   "n": "التواصل والعلاقات",
+   "s": "التواصل|والعلاقات",
+   "def": "ثلاث من المهارات العامة تتعلق بالعمل مع الناس: التواصل الكتابي والشفهي، والعلاقات الشخصية والعمل الجماعي، والعمل في بيئات متنوعة ثقافيًا. هي الأكثر طلبًا لدى أصحاب العمل والأكثر أثرًا في الترقي.",
+   "sub": [
+    {
+     "n": "التواصل الكتابي والشفهي",
+     "s": "التواصل",
+     "def": "القدرة على التواصل الفعال كتابةً ومشافهةً مع جماهير مختلفة داخل المنظمة وخارجها.",
+     "k": [
+      "إظهار مهارات فعالة في التواصل الكتابي والشفهي باستخدام مصطلحات الأعمال ومفاهيمها الملائمة",
+      "الكتابة بوضوح وإيجاز باستعمال المصطلحات الصحيحة لريادة الأعمال",
+      "إعداد تقارير مكتوبة وشفهية قائمة على الأدلة",
+      "صياغة الاستراتيجية والهيكل بأسلوب عرض متقن",
+      "فهم التوجيه والإرشاد والإنصات بوصفها تواصلًا داعمًا"
+     ],
+     "l": [
+      "يكتب ويعرض بوضوح في المواقف المعتادة.",
+      "يقنع أصحاب القرار بتقارير وعروض محكمة.",
+      "يقود التواصل المؤسسي ويمثل المنظمة أمام الجمهور."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S4",
+      "جامعة الملك سعود BUS 303 CLO 3.1",
+      "جامعة الملك سعود BUS 303 CLO 3.1",
+      "جامعة الملك سعود BUS 110 CLO 2.9",
+      "جامعة الملك سعود BUS 110 CLO 2.4"
+     ],
+     "en": [
+      "Demonstrate effective skills in written and oral communications using appropriate business terminologies and concepts.",
+      "Write clearly and concisely using proper entrepreneurship terminology.",
+      "Prepare evidence-based written and oral reports.",
+      "Formulating strategy and structure utilizing an enhanced style for presentations",
+      "Understand coaching, counseling, and listening as a supportive communication."
+     ],
+     "qen": "Written and oral communication (able to communicate effectively orally and in writing)",
+     "q": "التواصل الكتابي والشفهي: القدرة على التواصل بفاعلية شفهيًا وكتابيًا",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Written and Oral Communication",
+     "s_en": "Communication",
+     "def_en": "The ability to communicate effectively in writing and orally with different audiences inside and outside the organisation.",
+     "l_en": [
+      "Writes and presents clearly in routine situations.",
+      "Persuades decision-makers with well-constructed reports and presentations.",
+      "Leads organisational communication and represents the organisation to the public."
+     ]
+    },
+    {
+     "n": "العلاقات الشخصية والعمل الجماعي",
+     "s": "العمل الجماعي",
+     "def": "القدرة على العمل بفاعلية مع الآخرين وفي بيئات الفريق.",
+     "k": [
+      "التطبيق الفعال لنظريات القيادة في المجموعات العاملة، وتعزيز العمل الجماعي الإيجابي الحيوي",
+      "التعاون مع الآخرين، وتخطيط المهام وتنفيذها باحترافية، وممارسة القيادة سعيًا إلى قرارات أعمال مبتكرة وعملية",
+      "العمل بفاعلية في فرق متنوعة متعددة التخصصات",
+      "التعاون مع الآخرين، وتخطيط المهام وتنفيذها باحترافية، والإسهام في أهداف الفريق مع اتخاذ قرارات أعمال سليمة",
+      "تحديد مصادر النزاع، واختيار الاستراتيجيات، وحل المواجهات",
+      "تمكين الآخرين وإشراكهم وتقاسم السلطة معهم"
+     ],
+     "l": [
+      "يعمل عضوًا فعالًا في فريق.",
+      "ينسق عمل الفريق ويعالج الخلافات.",
+      "يقود فرقًا متعددة التخصصات نحو نتائج مشتركة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S6",
+      "جامعة الملك سعود V9",
+      "جامعة الملك سعود BUS 303 CLO 3.1",
+      "جامعة الملك سعود BUS 411 CLO 3.3",
+      "جامعة الملك سعود BUS 110 CLO 2.7",
+      "جامعة الملك سعود BUS 110 CLO 2.8"
+     ],
+     "en": [
+      "Effectively apply leadership theories in performing groups and foster positive and dynamic teamwork",
+      "Collaborate with others, plan and implement tasks professionally, and exercising leadership in pursuit of innovative and practical business decisions.",
+      "Work effectively in diverse interdisciplinary teams.",
+      "Collaborate with others, plan, and implement tasks professionally and contribute to team goals while making sound business decision.",
+      "Identifying conflict sources, selecting strategies, and resolving confrontations",
+      "Empowering others, engaging others, sharing power."
+     ],
+     "qen": "Interpersonal relations and teamwork (able to work effectively with others and in team environments)",
+     "q": "العلاقات الشخصية والعمل الجماعي: القدرة على العمل بفاعلية مع الآخرين وفي بيئات الفريق",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Interpersonal Relations and Teamwork",
+     "s_en": "Teamwork",
+     "def_en": "The ability to work effectively with others and in team settings.",
+     "l_en": [
+      "Works as an effective team member.",
+      "Coordinates team work and resolves disagreements.",
+      "Leads multidisciplinary teams towards shared results."
+     ]
+    },
+    {
+     "n": "بيئات العمل المتنوعة",
+     "s": "التنوع الثقافي",
+     "def": "القدرة على العمل بفاعلية في بيئات متنوعة الثقافات والخلفيات.",
+     "k": [
+      "إظهار فهم للوعي الإداري العالمي، والتعامل مع القضايا العالمية",
+      "فهم الفروق الثقافية في ممارسة الأعمال والحياة اليومية في الأسواق العالمية الرئيسة",
+      "تنمية الوعي العالمي بفهم مفاهيم الأعمال الدولية واتجاهاتها",
+      "تنمية القدرة على تدويل أساليب الأعمال وممارساتها المطورة محليًا",
+      "تحديد «أفضل الممارسات» عبر الثقافات وتقديرها"
+     ],
+     "l": [
+      "يحترم التنوع ويتعامل معه بلباقة.",
+      "يعمل بفاعلية في فرق متنوعة.",
+      "يقود بيئات عمل شاملة تستثمر التنوع."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود K4",
+      "جامعة الملك سعود BUS 302 CLO 1.2",
+      "جامعة الملك سعود BUS 302 CLO 2.1",
+      "جامعة الملك سعود BUS 302 CLO 2.2",
+      "جامعة الملك سعود BUS 477 CLO 3.2"
+     ],
+     "en": [
+      "Demonstrate an understanding of global management awareness and deal with global issues.",
+      "Demonstrate comprehension of cultural differences in the conduct of business and/or daily life within major global markets",
+      "Develop global awareness through an understanding of international business concepts and trends.",
+      "Develop an ability to internationalize domestically developed business methods and practices",
+      "Identify and appreciate “best practices” across cultures"
+     ],
+     "qen": "Diverse and multicultural work environments (able to work effectively in diverse environments)",
+     "q": "بيئات العمل المتنوعة ومتعددة الثقافات: القدرة على العمل بفاعلية في البيئات المتنوعة",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Diverse Work Environments",
+     "s_en": "Cultural Diversity",
+     "def_en": "The ability to work effectively in environments of diverse cultures and backgrounds.",
+     "l_en": [
+      "Respects diversity and handles it tactfully.",
+      "Works effectively in diverse teams.",
+      "Leads inclusive work environments that make use of diversity."
+     ]
+    }
+   ],
+   "n_en": "Communication and Relationships",
+   "s_en": "Communication|and Relationships",
+   "def_en": "Three of the general skills concern working with people: written and oral communication, interpersonal relations and teamwork, and working in culturally diverse environments. They are the most sought after by employers and the most influential in career progression."
+  },
+  {
+   "n": "التفكير والاستدلال",
+   "s": "التفكير|والاستدلال",
+   "def": "أربع من المهارات العامة تتعلق بجودة التفكير: التحليل، والاستدلال الأخلاقي، والتفكير التأملي، وتطبيق المعرفة. تمثل الفرق بين من يحفظ النظريات ومن يحسن القرار.",
+   "sub": [
+    {
+     "n": "التفكير التحليلي",
+     "s": "التفكير التحليلي",
+     "def": "القدرة على تحليل المشكلات وتأطيرها، وتقييم البدائل، والوصول إلى حلول مبررة.",
+     "k": [
+      "تحليل الفهم القائم وتقييمه تقييمًا ناقدًا، وإدراك الحاجة إلى مساءلة المعرفة كلها بانتظام",
+      "تحليل المشكلات واتخاذ قرارات مستنيرة بخطوات اتخاذ القرار الرشيد",
+      "تحليل الأدلة لاتخاذ القرار",
+      "توظيف المنهج الرشيد والمنهج الإبداعي، وتعزيز الابتكار لدى الآخرين",
+      "تحويل قضايا الأعمال الأساسية والتطبيقية إلى أسئلة بحثية أكاديمية ملائمة"
+     ],
+     "l": [
+      "يحلل مشكلات محددة بأدوات معروفة.",
+      "يحلل مشكلات غامضة متعددة الأبعاد.",
+      "يبني أطر تحليل تعتمدها المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S2",
+      "جامعة الملك سعود BUS 101 CLO 2.1",
+      "جامعة الملك سعود BUS 303 CLO 3.2",
+      "جامعة الملك سعود BUS 110 CLO 2.3",
+      "جامعة الملك سعود MGT 211 CLO 1.2"
+     ],
+     "en": [
+      "Analyze and critically assess existing understanding and recognize the need to regularly challenge all knowledge.",
+      "Analyze problems and make informed decisions using rational decision-making steps.",
+      "Analyze evidence for decision-making.",
+      "Using the rational approach, Using the creative approach, and Fostering innovation in others",
+      "Translate basic/applied business issues into appropriate academic research questions."
+     ],
+     "qen": "Analytical thinking (able to analyze and frame problems)",
+     "q": "التفكير التحليلي: القدرة على تحليل المشكلات وتأطيرها",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Analytical Thinking",
+     "s_en": "Analytical Thinking",
+     "def_en": "The ability to analyse and frame problems, evaluate alternatives and reach justified solutions.",
+     "l_en": [
+      "Analyses defined problems with known tools.",
+      "Analyses ambiguous, multidimensional problems.",
+      "Builds analytical frameworks adopted by the organisation."
+     ]
+    },
+    {
+     "n": "الفهم الأخلاقي والاستدلال",
+     "s": "الاستدلال الأخلاقي",
+     "def": "القدرة على تحديد القضايا الأخلاقية في الأعمال ومعالجتها بطريقة مسؤولة اجتماعيًا.",
+     "k": [
+      "تكوين فهم للأعمال يعكس المسؤولية الأخلاقية للإدارة تجاه جميع أصحاب العلاقة",
+      "إظهار مستوى عالٍ من السلوك الأخلاقي والمسؤول بثبات، والتحلي بدرجة عالية من الولاء والحرص على الالتزام القانوني في مواقف الأعمال المختلفة",
+      "تقييم القضايا الأخلاقية عند اتخاذ القرارات",
+      "فهم ممارسات الأعمال التي تعكس المسؤولية الأخلاقية للإدارة تجاه جميع أصحاب المصلحة",
+      "نقد الأسس الأخلاقية والثقافية للاستراتيجية، وقياس الأداء، واتخاذ الإجراءات التصحيحية",
+      "إظهار أخلاقيات العمل المهنية ومعرفة ممارستها"
+     ],
+     "l": [
+      "يتعرف على القضايا الأخلاقية الواضحة.",
+      "يحلل المعضلات ويختار موقفًا مسؤولًا.",
+      "يضع سياسات أخلاقية ويرسخها في المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود K2",
+      "جامعة الملك سعود V7",
+      "جامعة الملك سعود BUS 303 CLO 3.2",
+      "جامعة الملك سعود BUS 477 CLO 1.2",
+      "جامعة الملك سعود BUS 411 CLO 3.2",
+      "جامعة الملك سعود BUS 477 CLO 2.2"
+     ],
+     "en": [
+      "Develop an understanding of business that reflects the ethical responsibility of management to all relevant stakeholders.",
+      "Consistently demonstrate a high level of ethical and responsible behavior, and reflect high levels of loyalty, and legal concern in various business situations.",
+      "Evaluate ethical issues when making decisions.",
+      "Develop an understanding of business practices that reflects the ethical responsibility of management to all relevant stakeholders.",
+      "Criticize the underlying ethical and cultural bases of strategy, measure performance, and take corrective actions.",
+      "Demonstration of professional work ethics and the know how to exercise it."
+     ],
+     "qen": "Ethical understanding and reasoning (able to identify ethical issues and address the issues in a socially responsible manner)",
+     "q": "الفهم الأخلاقي والاستدلال: القدرة على تحديد القضايا الأخلاقية ومعالجتها بطريقة مسؤولة اجتماعيًا",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Ethical Understanding and Reasoning",
+     "s_en": "Ethical Reasoning",
+     "def_en": "The ability to identify ethical issues in business and address them in a socially responsible way.",
+     "l_en": [
+      "Recognises clear ethical issues.",
+      "Analyses dilemmas and chooses a responsible position.",
+      "Sets ethical policies and embeds them in the organisation."
+     ]
+    },
+    {
+     "n": "التفكير التأملي",
+     "s": "التفكير التأملي",
+     "def": "القدرة على فهم الذات في سياق المجتمع، ومراجعة الأداء والتعلم من التجربة.",
+     "k": [
+      "إدراك الطبيعة المؤقتة لحقل المعرفة، وممارسة أساليب البحث الذاتي والتقييم الذاتي التي توجّه عمليات تعلمهم",
+      "ممارسة أساليب التقييم الذاتي وعمليات التعلم الموجه ذاتيًا",
+      "تقييم الذكاء العاطفي، وتحديد النمط المعرفي، وتقييم الاتجاه نحو التغيير، وفهم التقييم الذاتي الجوهري",
+      "التعامل مع الضغوط، وإدارة الوقت، وتنمية الصمود"
+     ],
+     "l": [
+      "يراجع تجاربه ويستخلص دروسًا.",
+      "يوظف التأمل في تحسين قراراته.",
+      "ينمي ثقافة التعلم والتأمل في فريقه."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود V8",
+      "جامعة الملك سعود BUS 101 CLO 3.1",
+      "جامعة الملك سعود BUS 110 CLO 2.1",
+      "جامعة الملك سعود BUS 110 CLO 2.2"
+     ],
+     "en": [
+      "Recognize the provisional nature of knowledge field and engage in the self-investigating self-evaluation methods that directed their own learning processes.",
+      "Engage in self-evaluation methods and self-directed learning processes.",
+      "Assessing emotional intelligence, Identifying cognitive style. Assessing attitude toward change, and understanding core self-evaluation",
+      "Coping with stressors, managing time, and developing resiliency."
+     ],
+     "qen": "Reflective thinking (able to understand oneself in the context of society)",
+     "q": "التفكير التأملي: القدرة على فهم الذات في سياق المجتمع",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Reflective Thinking",
+     "s_en": "Reflective Thinking",
+     "def_en": "The ability to understand oneself in the context of society, review performance and learn from experience.",
+     "l_en": [
+      "Reviews their experiences and draws lessons.",
+      "Uses reflection to improve their decisions.",
+      "Develops a culture of learning and reflection in their team."
+     ]
+    },
+    {
+     "n": "تطبيق المعرفة",
+     "s": "تطبيق المعرفة",
+     "def": "القدرة على نقل معرفة الأعمال إلى الممارسة، ودمج الخبرات الواقعية في التعلم.",
+     "k": [
+      "تركيب المفاهيم والنظريات والمبادئ وتطبيقها في مجالات الإدارة المختلفة",
+      "تطبيق المعرفة المكتسبة في منظمة",
+      "نقل المفاهيم والمبادئ النظرية إلى تطبيقات عملية",
+      "دمج المعرفة المكتسبة في المقررات الأساسية وتطبيقها في صياغة الاستراتيجية وتنفيذها من منظور شمولي متعدد الوظائف",
+      "حل مشكلات الواقع حلًا إبداعيًا فعالًا ضمن فريق"
+     ],
+     "l": [
+      "يطبق المفاهيم على حالات دراسية.",
+      "يحل مشكلات حقيقية بدمج المعارف.",
+      "يحول المعرفة إلى ممارسات وأنظمة مؤسسية."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S3",
+      "جامعة الملك سعود BUS 477 CLO 2.1",
+      "جامعة الملك سعود BUS 477 CLO 3.1",
+      "جامعة الملك سعود BUS 411 CLO 3.1",
+      "جامعة الملك سعود BUS 303 CLO 3.2"
+     ],
+     "en": [
+      "Synthesizes and applies the concepts, theories, and principles to various management domains.",
+      "Apply the gained knowledge in an organization.",
+      "Transfer of theoretical concepts and principles, to practical applications.",
+      "Integrate and apply knowledge gained in basic courses to the formulation and implementation of strategy from holistic and multi-functional perspectives.",
+      "Be effective at creatively solving real-world problems within team"
+     ],
+     "qen": "Application of knowledge (able to translate knowledge of business into practice)",
+     "q": "تطبيق المعرفة: القدرة على تحويل المعرفة بالأعمال إلى ممارسة",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Application of Knowledge",
+     "s_en": "Application of Knowledge",
+     "def_en": "The ability to transfer business knowledge into practice and integrate real-world experience into learning.",
+     "l_en": [
+      "Applies concepts to case studies.",
+      "Solves real problems by integrating knowledge.",
+      "Turns knowledge into institutional practices and systems."
+     ]
+    }
+   ],
+   "n_en": "Thinking and Reasoning",
+   "s_en": "Thinking|and Reasoning",
+   "def_en": "Four of the general skills concern the quality of thinking: analysis, ethical reasoning, reflective thinking and application of knowledge. They mark the difference between those who memorise theories and those who decide well."
+  },
+  {
+   "n": "التقنية والأساليب الكمية",
+   "s": "التقنية|والكمية",
+   "def": "يجمع مهارة تقنية المعلومات من المهارات العامة، وأثر التقنية والإحصاء من المعرفة العامة، والرشاقة التقنية التي أكدتها معايير 2020. في معايير AACSB مثال صريح: يُتوقع من الخريج كفاءة متوسطة فأعلى في Excel.",
+   "sub": [
+    {
+     "n": "تقنية المعلومات في الأعمال",
+     "s": "تقنية المعلومات",
+     "def": "استخدام نظم المعلومات والأدوات الرقمية في العمل وفهم أثرها على الممارسة.",
+     "k": [
+      "الاستخدام الفعال لأحدث تقنيات المعلومات لتمكين نمو الأعمال وتطورها واستدامتها",
+      "اختيار التقنيات الملائمة وتطبيقها",
+      "توظيف الجداول الحسابية في بناء مصفوفات التحليل الاستراتيجي والتحليلات المالية وتحليل التعادل"
+     ],
+     "l": [
+      "يستخدم الأدوات المكتبية والأنظمة.",
+      "يبني نماذج وتقارير بالجداول وأدوات التحليل.",
+      "يقود تبني الأنظمة والتحول الرقمي."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S5",
+      "جامعة الملك سعود BUS 303 CLO 3.2",
+      "جامعة الملك سعود BUS 411 CLO 2"
+     ],
+     "en": [
+      "Perform effective use of latest information technology to enable business growth, development and sustainability.",
+      "Select and implement appropriate technologies.",
+      "Utilize excel sheet in the development of an EFEM, CPM, IFEM, SPACE, BCG, IE, and QSPM as well as financial analyses and breakeven analysis."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Information Technology in Business",
+     "s_en": "Information Technology",
+     "def_en": "Using information systems and digital tools at work and understanding their effect on practice.",
+     "l_en": [
+      "Uses office tools and systems.",
+      "Builds models and reports with spreadsheets and analysis tools.",
+      "Leads the adoption of systems and digital transformation."
+     ]
+    },
+    {
+     "n": "الإحصاء والأساليب الكمية",
+     "s": "الأساليب الكمية",
+     "def": "استخدام الإحصاء والنماذج الكمية في وصف البيانات واتخاذ القرار والتنبؤ.",
+     "k": [
+      "إظهار المعرفة التخصصية بأحدث المداخل والأساليب الكمية في حل مشكلات الأعمال العالمية والواقعية",
+      "فهم المبادئ الحاكمة لمناهج البحث الكمية والنوعية والمختلطة",
+      "فهم مزايا كل تصميم بحثي وحدوده، وأدواره المستقلة والداعمة في سياقات الأعمال"
+     ],
+     "l": [
+      "يحسب المقاييس الوصفية ويفسرها.",
+      "يحلل البيانات لدعم قرارات حقيقية.",
+      "يقود تحليلات متقدمة ويضع منهجياتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود S1",
+      "جامعة الملك سعود MGT 211 CLO 2.1",
+      "جامعة الملك سعود MGT 211 CLO 2.2"
+     ],
+     "en": [
+      "Exhibit their specialized knowledge in the most recent approaches and quantitative techniques to solve global and real-world problems in business.",
+      "Understand the governing principles in the qualitative, quantitative and mix-methods research approaches.",
+      "Understand the merits and limitations of each research design, and of their independent and supporting roles in business contexts."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Statistics and Quantitative Methods",
+     "s_en": "Quantitative Methods",
+     "def_en": "Using statistics and quantitative models to describe data, make decisions and forecast.",
+     "l_en": [
+      "Calculates and interprets descriptive measures.",
+      "Analyses data to support real decisions.",
+      "Leads advanced analytics and sets their methodologies."
+     ]
+    },
+    {
+     "n": "الرشاقة التقنية",
+     "s": "الرشاقة التقنية",
+     "def": "تأكيد معايير 2020: القدرة على التكيف مع التقنيات المتجددة وتعلمها بسرعة، ومنها البرمجيات الإحصائية والتحليلات والذكاء الاصطناعي.",
+     "k": [
+      "اتخاذ القرار المبني على الأدلة الذي يدمج التقنيات الحالية والناشئة، ومنها تطبيق الأدوات والأساليب الإحصائية وإدارة البيانات وتحليلاتها وتقنية المعلومات",
+      "الاستخدام الأخلاقي للبيانات ونشرها، ومنه خصوصية البيانات وأمنها",
+      "فهم دور التقنية في المجتمع، ومنه آثارها السلوكية في بيئة العمل",
+      "إظهار الرشاقة التقنية وعقلية «تعلّم كيف تتعلم»، ومنها القدرة على التكيف السريع مع التقنيات الجديدة",
+      "إظهار مهارات التفكير العليا في تحليل مشكلة غير محددة البنية، وصياغة حل لها وتطويره بالتقنية الملائمة، وإيصال النتائج بفاعلية إلى أصحاب المصلحة"
+     ],
+     "l": [
+      "يتعلم الأدوات حين يُطلب منه.",
+      "يبادر بتجريب التقنيات وتوظيفها.",
+      "يقود فريقه في التكيف التقني المستمر."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "AACSB Technology Agility",
+      "AACSB Technology Agility",
+      "AACSB Technology Agility",
+      "AACSB Technology Agility",
+      "AACSB Technology Agility"
+     ],
+     "en": [
+      "Evidence-based decision making that integrates current and emerging technologies, including the application of statistical tools and techniques, data management, data analytics and information technology throughout the curriculum as appropriate",
+      "Ethical use and dissemination of data, including privacy and security of data",
+      "Understanding of the role of technology in society, including behavioral implications of technology in the workplace",
+      "Demonstration of technology agility and a “learn to learn” mindset, including the ability to rapidly adapt to new technologies",
+      "Demonstration of higher-order cognitive skills to analyze an unstructured problem, formulate and develop a solution using appropriate technology, and effectively communicate the results to stakeholders"
+     ],
+     "ty": [
+      "بند معيار",
+      "بند معيار",
+      "بند معيار",
+      "بند معيار",
+      "بند معيار"
+     ],
+     "n_en": "Technology Agility",
+     "s_en": "Technology Agility",
+     "def_en": "Emphasised by the 2020 standards: the ability to adapt to evolving technologies and learn them quickly, including statistical software, analytics and artificial intelligence.",
+     "l_en": [
+      "Learns tools when asked to.",
+      "Takes the initiative to try and use technologies.",
+      "Leads their team in continuous technological adaptation."
+     ]
+    }
+   ],
+   "n_en": "Technology and Quantitative Methods",
+   "s_en": "Technology|and Quantitative",
+   "def_en": "Brings together the information technology skill from the general skills, the impact of technology and statistics from general knowledge, and the technology agility emphasised by the 2020 standards. The AACSB standards give an explicit example: graduates are expected to have at least intermediate proficiency in Excel."
+  },
+  {
+   "n": "سياق المنظمات",
+   "s": "سياق|المنظمات",
+   "def": "من المعرفة العامة للأعمال: السياقات الاقتصادية والسياسية والتنظيمية والقانونية والتقنية والاجتماعية التي تعمل فيها المنظمات في مجتمع عالمي، ومسؤوليتها الاجتماعية.",
+   "sub": [
+    {
+     "n": "البيئة الاقتصادية والتنظيمية والقانونية",
+     "s": "البيئة والأنظمة",
+     "def": "فهم الاقتصاد الكلي والجزئي والأنظمة والقوانين التي تحكم الأعمال محليًا ودوليًا.",
+     "k": [
+      "الإلمام بالنظريات على المستويين الكلي والجزئي في مجال المعرفة التخصصي لتحسين أداء المنظمة",
+      "شرح أثر البيئات الخارجية في نجاح الأعمال العالمية وإخفاقها",
+      "وصف النظم الاقتصادية العالمية، ودور السوق في تخصيص الموارد، وأهمية البيئة الاقتصادية للأعمال",
+      "الإلمام التفصيلي بأثر الاقتصاد العالمي في الأعمال والمنظمات باستعمال المصطلحات والمفاهيم الملائمة",
+      "إعداد الأساس الأخلاقي والقانوني الملائم"
+     ],
+     "l": [
+      "يعرف البيئة والأنظمة الأساسية.",
+      "يحلل أثر البيئة على قرارات المنظمة.",
+      "يوجه استراتيجية المنظمة وفق تحولات البيئة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود K3",
+      "جامعة الملك سعود BUS 101 CLO 1.2",
+      "جامعة الملك سعود BUS 101 CLO 1.2",
+      "جامعة الملك سعود BUS 302 CLO 1.1",
+      "جامعة الملك سعود BUS 303 CLO 2.6"
+     ],
+     "en": [
+      "Familiarized with macro- and micro-level theories in the specific area of knowledge to improve the organization's performance.",
+      "Explain how external environments affect global business success/failure.",
+      "Describe global economic systems, market role in resource allocation, and importance of economic environment for businesses.",
+      "Demonstrate detailed familiarity with the impact of the global economy on businesses and organizations, utilizing appropriate terminology and concepts",
+      "Prepare the proper ethical and legal foundation"
+     ],
+     "qen": "Economic, political, regulatory, legal, technological, and social contexts of organizations in a global society",
+     "q": "السياقات الاقتصادية والسياسية والتنظيمية والقانونية والتقنية والاجتماعية للمنظمات في مجتمع عالمي",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Economic, Regulatory and Legal Environment",
+     "s_en": "Environment and Regulation",
+     "def_en": "Understanding macro- and microeconomics and the regulations and laws governing business locally and internationally.",
+     "l_en": [
+      "Knows the basic environment and regulations.",
+      "Analyses the environment’s effect on the organisation’s decisions.",
+      "Directs the organisation’s strategy in response to environmental shifts."
+     ]
+    },
+    {
+     "n": "المسؤولية الاجتماعية والاستدامة",
+     "s": "المسؤولية الاجتماعية",
+     "def": "المسؤولية الاجتماعية للمنظمة، وتشمل الاستدامة والتنوع والسلوك الأخلاقي.",
+     "k": [
+      "تحديد أساسيات أخلاقيات الأعمال والمسؤولية الاجتماعية ومفاهيمها الأساسية",
+      "فهم القضايا والمعضلات الأخلاقية في جوانب بيئة الأعمال والتعاملات المهنية كلها",
+      "فهم قضايا المسؤولية الاجتماعية للشركات والاستدامة في بيئة الأعمال المحلية والدولية",
+      "تطبيق عمليات الاستدلال الأخلاقي بتحليل دراسات حالة أخلاقية",
+      "ممارسة الاستدلال واتخاذ القرار بما يمكّن من الاستجابة الرشيدة للقضايا الأخلاقية المتصلة بطيف واسع من أصحاب المصلحة",
+      "بناء القيم الصحيحة ومهارات الاستدلال التي تميّز الممارسات الأخلاقية المقبولة من الممارسات غير الأخلاقية المرفوضة"
+     ],
+     "l": [
+      "يعرف المفاهيم ويدعم مبادراتها.",
+      "يصمم مبادرات مسؤولية مرتبطة بالأعمال.",
+      "يدمج الاستدامة في استراتيجية المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود BUS 214 CLO 1.1",
+      "جامعة الملك سعود BUS 214 CLO 1.2",
+      "جامعة الملك سعود BUS 214 CLO 1.3",
+      "جامعة الملك سعود BUS 214 CLO 2.1",
+      "جامعة الملك سعود BUS 214 CLO 2.2",
+      "جامعة الملك سعود BUS 214 CLO 2.3"
+     ],
+     "en": [
+      "Identify and determine the fundamentals and basic concepts of Business Ethics & Social Responsibility.",
+      "Understand the ethical issues and ethical dilemmas in all aspects of the business environment and professional exchanges.",
+      "Understand corporate social responsibility and sustainability issues in the local and international business environment",
+      "Apply ethical reasoning processes through analyzing ethical case studies.",
+      "Practice the reasoning and decision making that enable students to respond sensibly when face ethical issues related to a wide Variety of stakeholders.",
+      "Enable students to construct right values and reasoning skills that help them distinguish the acceptable ethical practices from unacceptable unethical practices."
+     ],
+     "qen": "Social responsibility, including sustainability, diversity and ethical behavior and approaches to management",
+     "q": "المسؤولية الاجتماعية، ومنها الاستدامة والتنوع والسلوك الأخلاقي ومداخل الإدارة",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Social Responsibility and Sustainability",
+     "s_en": "Social Responsibility",
+     "def_en": "The organisation’s social responsibility, including sustainability, diversity and ethical conduct.",
+     "l_en": [
+      "Knows the concepts and supports related initiatives.",
+      "Designs responsibility initiatives linked to the business.",
+      "Integrates sustainability into the organisation’s strategy."
+     ]
+    }
+   ],
+   "n_en": "Organisational Context",
+   "s_en": "Organisational|Context",
+   "def_en": "From general business knowledge: the economic, political, regulatory, legal, technological and social contexts in which organisations operate in a global society, and their social responsibility."
+  },
+  {
+   "n": "المالية والمحاسبة",
+   "s": "المالية|والمحاسبة",
+   "def": "من المعرفة العامة للأعمال: النظريات المالية، والتحليل، والتقارير، والأسواق. لغة الأعمال التي يقيس بها كل قرار.",
+   "sub": [
+    {
+     "n": "التقارير المالية والمحاسبة",
+     "s": "التقارير المالية",
+     "def": "إعداد القوائم المالية وقراءتها، والمحاسبة الإدارية للتكاليف والموازنات.",
+     "k": [
+      "التعريف بعلم المحاسبة مع التركيز على النظام المحاسبي وأسس وإجراءات المحاسبة المالية وإعداد التقارير المالية في المنشآت الفردية الخدمية والتجارية",
+      "التعريف بمبادئ تحليل التقارير المالية",
+      "تحليل العلاقة بين التكلفة والحجم والربح",
+      "إعداد قوائم التكاليف لأغراض القياس واتخاذ القرار"
+     ],
+     "l": [
+      "يقرأ القوائم ويفهم بنودها.",
+      "يحلل القوائم ويعد الموازنات.",
+      "يقود التخطيط المالي ويقيّم الأداء المالي."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود ACCT 201 (وصف المقرر)",
+      "جامعة الملك سعود ACCT 201 (وصف المقرر)",
+      "جامعة الملك سعود ACCT 202 (وصف المقرر)",
+      "جامعة الملك سعود ACCT 202 (وصف المقرر)"
+     ],
+     "qen": "Financial theories, analysis, reporting, and markets",
+     "q": "النظريات المالية والتحليل المالي والتقارير المالية والأسواق المالية",
+     "en": [
+      "Introduction to accounting, focusing on the accounting system, the principles and procedures of financial accounting, and the preparation of financial reports for sole proprietorships in services and trade",
+      "Introduction to the principles of financial statement analysis",
+      "Analysing the cost–volume–profit relationship",
+      "Preparing cost statements for measurement and decision-making purposes"
+     ],
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Financial Reporting and Accounting",
+     "s_en": "Financial Reporting",
+     "def_en": "Preparing and reading financial statements, and management accounting for costs and budgets.",
+     "l_en": [
+      "Reads statements and understands their items.",
+      "Analyses statements and prepares budgets.",
+      "Leads financial planning and evaluates financial performance."
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "التحليل المالي والتمويل",
+     "s": "التحليل المالي",
+     "def": "تقييم الاستثمارات والمشاريع، وإدارة التدفقات النقدية ورأس المال، وموازنة المخاطر والعائد.",
+     "k": [
+      "البيئة المالية، وأسعار الفائدة والقيمة الزمنية للنقود، والتقارير المالية وتحليلها، والموازنة الرأسمالية، والعائد والمخاطرة",
+      "تقييم المركز المالي للمنظمات تقييمًا استراتيجيًا، ومنه تحديد قيمة المنشآت ووسائل جمع رأس المال وإعداد القوائم المالية التقديرية",
+      "تقييم القوة المالية لمشروع جديد وجدواه",
+      "جمع البيانات المالية وتطبيقها في التوقعات واتخاذ القرار"
+     ],
+     "l": [
+      "يحسب النسب الأساسية.",
+      "يقيّم المشاريع ويوصي بالتمويل.",
+      "يقود قرارات الاستثمار والتمويل."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود FIN 200 (وصف المقرر)",
+      "جامعة الملك سعود BUS 411 CLO 2",
+      "جامعة الملك سعود BUS 303 CLO 2.7",
+      "جامعة الملك سعود BUS 303 CLO 3.2"
+     ],
+     "qen": "Financial theories, analysis, reporting, and markets",
+     "q": "النظريات المالية والتحليل المالي والتقارير المالية والأسواق المالية",
+     "en": [
+      "financial environment, interest rates and time value of money, financial reports and their analysis, capital budgeting, and risk and return.",
+      "strategically evaluate the financial position of organizations, including determining the case worth of firms, means for raising capital, and developing projected financial statements.",
+      "Assess a new venture’s financial strength and viability.",
+      "Gather and apply financial data for projections and decision-making."
+     ],
+     "ty": [
+      "موضوع معرفي",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Financial Analysis and Finance",
+     "s_en": "Financial Analysis",
+     "def_en": "Valuing investments and projects, managing cash flows and capital, and balancing risk and return.",
+     "l_en": [
+      "Calculates basic ratios.",
+      "Evaluates projects and recommends financing.",
+      "Leads investment and financing decisions."
+     ]
+    },
+    {
+     "n": "الأسواق المالية",
+     "s": "الأسواق المالية",
+     "def": "فهم الأسواق المالية وأدواتها ودورها في تمويل المنظمات، ومنها السوق المالية السعودية.",
+     "k": [
+      "طبيعة الأسواق والمؤسسات المالية ووظائفها وتعاملاتها وهياكلها وخصائصها اللازمة لتحقيق أقصى كفاءة",
+      "النظم المالية، ومؤسسة النقد العربي السعودي، والسياسات النقدية، وأنواع الأسواق والمؤسسات المالية وهياكلها",
+      "مفاهيم العائد والمخاطرة وقياسهما والعلاقة بينهما"
+     ],
+     "l": [
+      "يعرف الأسواق وأدواتها.",
+      "يحلل الأدوات المالية وأثرها.",
+      "يوجه علاقة المنظمة بالأسواق ومستثمريها."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود FIN 230 (وصف المقرر)",
+      "جامعة الملك سعود FIN 230 (وصف المقرر)",
+      "جامعة الملك سعود FIN 220 (وصف المقرر)"
+     ],
+     "qen": "Financial theories, analysis, reporting, and markets",
+     "q": "النظريات المالية والتحليل المالي والتقارير المالية والأسواق المالية",
+     "en": [
+      "Emphasis is placed on the nature of financial markets and institutions, their functions, dealings, structures, and their necessary characteristics to achieve maximum efficiency.",
+      "financial systems, Saudi Monetary Agency, monetary policies, types and structures of financial markets and institutions",
+      "The course introduces the concepts and measurements of return and risk and their relation."
+     ],
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Financial Markets",
+     "s_en": "Financial Markets",
+     "def_en": "Understanding financial markets, their instruments and their role in financing organisations, including the Saudi capital market.",
+     "l_en": [
+      "Knows markets and their instruments.",
+      "Analyses financial instruments and their effects.",
+      "Directs the organisation’s relationship with markets and investors."
+     ]
+    }
+   ],
+   "n_en": "Finance and Accounting",
+   "s_en": "Finance|and Accounting",
+   "def_en": "From general business knowledge: financial theories, analysis, reporting and markets; the language of business by which every decision is measured."
+  },
+  {
+   "n": "النظم والعمليات",
+   "s": "النظم|والعمليات",
+   "def": "من المعرفة العامة للأعمال: النظم والعمليات في المنظمات، وتشمل التخطيط والتصميم والإنتاج والعمليات وسلاسل الإمداد والتسويق والتوزيع.",
+   "sub": [
+    {
+     "n": "التخطيط والتصميم التنظيمي",
+     "s": "التخطيط والتنظيم",
+     "def": "التخطيط الاستراتيجي والتشغيلي، وتصميم الهياكل والعمليات التنظيمية.",
+     "k": [
+      "إظهار فهم شامل لمبادئ الإدارة وأسسها القابلة للتطبيق العملي",
+      "شرح المعرفة الأساسية بالإدارة وعلاقتها ببقية وظائف المنشأة",
+      "تحديد الفرص والتهديدات ونقاط القوة والضعف في بيئة عمل المنظمات الواقعية",
+      "تركيب المفاهيم والأساليب التي تستعملها المنظمات في التخطيط الاستراتيجي وتطبيقها",
+      "بناء القدرات والمهارات في الأساليب التنظيمية والتصميم والهيكلة التنظيمية"
+     ],
+     "l": [
+      "يشارك في إعداد الخطط.",
+      "يعد خطة وحدة ويصمم هيكلها.",
+      "يقود التخطيط الاستراتيجي للمنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود K1",
+      "جامعة الملك سعود K5",
+      "جامعة الملك سعود BUS 411 CLO 1.2",
+      "جامعة الملك سعود BUS 411 CLO 2.1",
+      "جامعة الملك سعود BUS 213 CLO 2.2"
+     ],
+     "en": [
+      "Demonstrate a thorough understanding of management principles and basics that can be applied in practice.",
+      "Explain the fundamental knowledge of management and its relationship with the other functions of a firm.",
+      "Identify opportunities and threats as well as strengths and weakness in the operating environment of real-world organizations.",
+      "Synthesize and apply concepts and techniques used by organizations in doing strategic planning.",
+      "Building student abilities and skills in Organizational methods and Organizational design and structuring"
+     ],
+     "qen": "Systems and processes in organizations, including planning and design, production/operations, supply chains, marketing, and distribution",
+     "q": "النظم والعمليات في المنظمات، ومنها التخطيط والتصميم والإنتاج والعمليات وسلاسل الإمداد والتسويق والتوزيع",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Organisational Planning and Design",
+     "s_en": "Planning and Organising",
+     "def_en": "Strategic and operational planning, and designing organisational structures and processes.",
+     "l_en": [
+      "Takes part in preparing plans.",
+      "Prepares a unit plan and designs its structure.",
+      "Leads the organisation’s strategic planning."
+     ]
+    },
+    {
+     "n": "الإنتاج والعمليات",
+     "s": "الإنتاج والعمليات",
+     "def": "تخطيط الطاقة، وتصميم تدفق العمليات، وضبط الجودة، والإنتاج الرشيق.",
+     "k": [
+      "تحديد أساسيات إدارة العمليات ومفاهيمها الأساسية",
+      "فهم ديناميات استراتيجيات العمليات",
+      "وصف الفروق الرئيسة بين السلع والخدمات في إدارة العمليات وتحليلها",
+      "تحديد المفهوم المحوري لإدارة المشاريع ومراحلها وفهمها",
+      "تصنيف المعايير الرئيسة لاختيار الموقع الأمثل للأعمال، وحل مشكلة ترتيبه بنموذج الموازنة",
+      "تحليل استراتيجيات العمليات العالمية البديلة المتاحة للشركات متعددة الجنسيات، وتسمية استراتيجية عمليات لشركة رائدة",
+      "التقييم الفعال للمشكلات المعقدة غير محددة البنية، وتطوير حلول بديلة بالأدوات الرياضية الملائمة"
+     ],
+     "l": [
+      "يفهم مبادئ العمليات والجودة.",
+      "يحسن العمليات بأدوات منهجية.",
+      "يقود التميز التشغيلي في المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود BUS 371 CLO 1.1",
+      "جامعة الملك سعود BUS 371 CLO 1.2",
+      "جامعة الملك سعود BUS 371 CLO 1.3",
+      "جامعة الملك سعود BUS 371 CLO 1.4",
+      "جامعة الملك سعود BUS 371 CLO 1.5",
+      "جامعة الملك سعود BUS 371 CLO 2.1",
+      "جامعة الملك سعود BUS 371 CLO 2.2"
+     ],
+     "en": [
+      "Identify and determine the fundamentals and basic concepts of Operations Management",
+      "Understand the dynamics of operations strategies.",
+      "Describe and analyze the main differences between goods and service regarding the operations management.",
+      "Identify and Understand the central concept and phases of Project management.",
+      "Classify the main criteria to select an excellent location for business and solve its layout problem using the Balanced model.",
+      "Analysis the alternative global operation strategies available for MNCs and name one operation strategy for a leading company",
+      "Effectively assess the complex and unstructured problems and developing alternative solutions using appropriate mathematical tools."
+     ],
+     "qen": "Systems and processes in organizations, including planning and design, production/operations, supply chains, marketing, and distribution",
+     "q": "النظم والعمليات في المنظمات، ومنها التخطيط والتصميم والإنتاج والعمليات وسلاسل الإمداد والتسويق والتوزيع",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Production and Operations",
+     "s_en": "Production and Operations",
+     "def_en": "Capacity planning, process flow design, quality control and lean production.",
+     "l_en": [
+      "Understands the principles of operations and quality.",
+      "Improves processes with methodical tools.",
+      "Leads operational excellence in the organisation."
+     ]
+    },
+    {
+     "n": "سلاسل الإمداد",
+     "s": "سلاسل الإمداد",
+     "def": "إدارة المشتريات والمخزون والموردين والخدمات اللوجستية.",
+     "k": [
+      "تعريف إدارة سلاسل الإمداد في السياق العالمي مفهومًا وممارسة",
+      "فهم نموذجي EERS وSCOR لقياس الأداء",
+      "معالجة قضايا سلاسل الإمداد بمسؤولية أخلاقية وبيئية",
+      "تحليل مشكلات سلاسل الإمداد تحليلًا ناقدًا واستعمال الاستراتيجيات الكمية والنوعية لمعالجتها",
+      "تطبيق المقارنة المرجعية ومؤشرات الأداء الرئيسة في تحليل مشكلات سلاسل الإمداد المعقدة وحلها"
+     ],
+     "l": [
+      "ينفذ عمليات الشراء والمخزون.",
+      "يدير سلسلة إمداد لوحدة أو منتج.",
+      "يصمم استراتيجية الإمداد للمنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود BUS 372 CLO 1.2",
+      "جامعة الملك سعود BUS 372 CLO 1.3",
+      "جامعة الملك سعود BUS 372 CLO 1.4",
+      "جامعة الملك سعود BUS 372 CLO 2.1",
+      "جامعة الملك سعود BUS 372 CLO 2.2"
+     ],
+     "qen": "Systems and processes in organizations, including planning and design, production/operations, supply chains, marketing, and distribution",
+     "q": "النظم والعمليات في المنظمات، ومنها التخطيط والتصميم والإنتاج والعمليات وسلاسل الإمداد والتسويق والتوزيع",
+     "en": [
+      "Define the supply chain management in global context, both conceptually and practically.",
+      "Demonstrate understanding of the EERS and The SCOR Performance Models",
+      "Address supply chain issues in a morally and environmentally responsible manner.",
+      "Critically analyze a specified problem in SC and use quantitative and qualitative strategies to address SCM challenges in organizations.",
+      "Critically apply the Benchmarking and main KPIs to analysis and solution of complex SC problems."
+     ],
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Supply Chains",
+     "s_en": "Supply Chains",
+     "def_en": "Managing procurement, inventory, suppliers and logistics.",
+     "l_en": [
+      "Carries out purchasing and inventory operations.",
+      "Manages a supply chain for a unit or product.",
+      "Designs the organisation’s supply strategy."
+     ]
+    },
+    {
+     "n": "التسويق والتوزيع",
+     "s": "التسويق",
+     "def": "فهم السوق والعميل، وبناء التموضع والمزيج التسويقي، والتسويق الرقمي، وقنوات التوزيع.",
+     "k": [
+      "ماهية التسويق، وإدارة التسويق، والبيئة التسويقية",
+      "بحوث التسويق، وسلوك المستهلك، واستراتيجيات التجزئة والاستهداف والتموضع",
+      "استراتيجيات المنتج والتسعير والتوزيع والترويج",
+      "تحديد قضايا التسويق الخاصة بالمشروع الجديد"
+     ],
+     "l": [
+      "يشرح المفاهيم وينفذ أنشطة تسويقية.",
+      "يصمم خطة تسويقية ويقيس نتائجها.",
+      "يقود استراتيجية التسويق والنمو."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود MKT 201 (وصف المقرر)",
+      "جامعة الملك سعود MKT 201 (وصف المقرر)",
+      "جامعة الملك سعود MKT 201 (وصف المقرر)",
+      "جامعة الملك سعود BUS 303 CLO 2.10"
+     ],
+     "qen": "Systems and processes in organizations, including planning and design, production/operations, supply chains, marketing, and distribution",
+     "q": "النظم والعمليات في المنظمات، ومنها التخطيط والتصميم والإنتاج والعمليات وسلاسل الإمداد والتسويق والتوزيع",
+     "en": [
+      "what is marketing, marketing management, and the marketing environment",
+      "marketing research, consumer behavior, segmentation, targeting, and positioning strategies",
+      "product strategy, pricing strategy, distribution strategy, and promotional strategy",
+      "Identify unique marketing issues"
+     ],
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "مخرج تعلم"
+     ],
+     "n_en": "Marketing and Distribution",
+     "s_en": "Marketing",
+     "def_en": "Understanding the market and the customer, building positioning and the marketing mix, digital marketing and distribution channels.",
+     "l_en": [
+      "Explains concepts and carries out marketing activities.",
+      "Designs a marketing plan and measures its results.",
+      "Leads marketing and growth strategy."
+     ]
+    }
+   ],
+   "n_en": "Systems and Operations",
+   "s_en": "Systems|and Operations",
+   "def_en": "From general business knowledge: systems and processes in organisations, including planning and design, production and operations, supply chains, marketing and distribution."
+  },
+  {
+   "n": "السلوك في المنظمات",
+   "s": "السلوك|التنظيمي",
+   "def": "من المعرفة العامة للأعمال: سلوك الأفراد والجماعات في المنظمات والمجتمع، ويتفرع عنه القيادة وإدارة الموارد البشرية.",
+   "sub": [
+    {
+     "n": "سلوك الأفراد والجماعات",
+     "s": "سلوك الأفراد",
+     "def": "فهم الدوافع والإدراك والاتجاهات وديناميكيات الجماعات والثقافة التنظيمية.",
+     "k": [
+      "فهم تعريفات السلوك التنظيمي ومفاهيمه، وكيف يتفاعل الأفراد داخل المنظمة",
+      "فهم أسباب سلوك الأفراد في ضوء اختلاف الشخصيات والانفعالات والاتجاهات والإدراك والدوافع",
+      "إدراك ديناميات الجماعة وأثرها في الأداء والفاعلية التنظيمية",
+      "فهم الهياكل التنظيمية وأنماط القيادة وسلوكياتها المختلفة",
+      "التأمل في مفاهيم السلوك التنظيمي المختلفة لاتخاذ القرار وتعديل السلوك",
+      "تحليل المنظمات والمواقف بمفاهيم السلوك التنظيمي على مستوى الفرد والجماعة والمنظمة",
+      "تطبيق المعرفة في مواقف واقعية خارج القاعة"
+     ],
+     "l": [
+      "يفهم المفاهيم الأساسية.",
+      "يحلل المواقف التنظيمية ويعالجها.",
+      "يشكل الثقافة التنظيمية ويقود التغيير."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود BUS 221 CLO 1.1",
+      "جامعة الملك سعود BUS 221 CLO 1.2",
+      "جامعة الملك سعود BUS 221 CLO 1.3",
+      "جامعة الملك سعود BUS 221 CLO 1.4",
+      "جامعة الملك سعود BUS 221 CLO 2.1",
+      "جامعة الملك سعود BUS 221 CLO 2.2",
+      "جامعة الملك سعود BUS 221 CLO 3.1"
+     ],
+     "en": [
+      "Understand the definitions and concepts of organizational behavior and how individuals interact within an organization.",
+      "Understand the reasons for people's behaviors about different personalities, emotions, attitudes, perceptions, and motivations.",
+      "Recognize group dynamics and its impact on performance and organizational effectiveness.",
+      "Understand organizational structures and various types of leadership styles and behaviors.",
+      "Reflect on different concepts of organizational behavior to make decisions and adjust behavior.",
+      "Analyze organizations and scenarios using concepts of organizational behavior at the individual, group, and organizational levels.",
+      "Apply knowledge in real-world situations outside of class."
+     ],
+     "qen": "Group and individual behaviors in organizations and society",
+     "q": "سلوك الجماعات والأفراد في المنظمات والمجتمع",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Individual and Group Behaviour",
+     "s_en": "Individual Behaviour",
+     "def_en": "Understanding motivation, perception, attitudes, group dynamics and organisational culture.",
+     "l_en": [
+      "Understands the basic concepts.",
+      "Analyses and addresses organisational situations.",
+      "Shapes organisational culture and leads change."
+     ]
+    },
+    {
+     "n": "القيادة وإدارة الموارد البشرية",
+     "s": "القيادة والموارد البشرية",
+     "def": "أساليب القيادة، والاستقطاب، والأداء، والتعويضات، والتطوير.",
+     "k": [
+      "إظهار المعرفة بالإدارة الاستراتيجية للموارد البشرية لجعل المنظمات أكثر فاعلية واستدامة",
+      "تعريف القيادة الإدارية وبيان أهميتها في بيئة العمل",
+      "الإلمام بموضوعات إدارة الموارد البشرية الرئيسة، كالتوظيف والتدريب والتقييم والتعويض والاحتفاظ بالموظفين",
+      "تشخيص ضعف الأداء، وتهيئة بيئة محفزة، ومكافأة الإنجازات",
+      "اكتساب السلطة، وممارسة التأثير، وزيادة الصلاحية"
+     ],
+     "l": [
+      "يفهم وظائف الموارد البشرية.",
+      "يدير فريقًا ويطبق ممارسات الموارد البشرية.",
+      "يقود استراتيجية رأس المال البشري."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "جامعة الملك سعود K6",
+      "جامعة الملك سعود BUS 201 CLO 1.1",
+      "جامعة الملك سعود BUS 202 CLO 1.2",
+      "جامعة الملك سعود BUS 110 CLO 2.6",
+      "جامعة الملك سعود BUS 110 CLO 2.5"
+     ],
+     "en": [
+      "Demonstrate knowledge of Strategic Human Resource Management to make organizations more effective and sustainable.",
+      "Define Managerial Leadership and clarify its importance in the workplace.",
+      "Introduce the major topics in Human Resource Management (HRM), such as hiring, training, evaluating, compensating, and retaining employees.",
+      "Diagnosing poor performance, creating a motivating environment, and Rewarding accomplishments",
+      "Gaining power, exercising influence, and Increasing authority"
+     ],
+     "qen": "Group and individual behaviors in organizations and society",
+     "q": "سلوك الجماعات والأفراد في المنظمات والمجتمع",
+     "ty": [
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم",
+      "مخرج تعلم"
+     ],
+     "n_en": "Leadership and Human Resource Management",
+     "s_en": "Leadership and Human Resources",
+     "def_en": "Leadership styles, recruitment, performance, compensation and development.",
+     "l_en": [
+      "Understands human resource functions.",
+      "Manages a team and applies human resource practices.",
+      "Leads human capital strategy."
+     ]
+    }
+   ],
+   "n_en": "Behaviour in Organisations",
+   "s_en": "Organisational|Behaviour",
+   "def_en": "From general business knowledge: the behaviour of individuals and groups in organisations and society, branching into leadership and human resource management."
+  }
+ ],
+ "studies": [
+  {
+   "ref": "Rubin, R. S., & Dierdorff, E. C. (2009). How relevant is the MBA? Assessing the alignment of required curricula and required managerial competencies. Academy of Management Learning & Education, 8(2), 208–224.",
+   "use": "اعتمدت على نموذج كفايات مشتق تجريبيًا من 8,633 مديرًا في 52 مهنة إدارية، وانتهت إلى أن أكثر الكفايات أهمية لدى المديرين، وهما إدارة عمليات اتخاذ القرار وإدارة رأس المال البشري، أقلها تمثيلًا في مناهج الماجستير. لذلك أُبرز في الدائرة فرعا التفكير التحليلي والقيادة وإدارة الموارد البشرية بكفايات سلوكية صريحة.",
+   "use_en": "Drew on a competency model derived empirically from 8,633 managers in 52 managerial occupations, and found that the competencies most important to managers (managing decision-making processes and managing human capital) are the least represented in MBA curricula. The wheel therefore highlights the analytical thinking and leadership and human resource management branches with explicit behavioural items."
+  },
+  {
+   "ref": "Mumford, T. V., Campion, M. A., & Morgeson, F. P. (2007). The leadership skills strataplex: Leadership skill requirements across organizational levels. The Leadership Quarterly, 18(2), 154–166.",
+   "use": "صنّفت متطلبات المهارات القيادية في أربع فئات: معرفية، وشخصية تفاعلية، وأعمال، واستراتيجية، تتفاوت أهميتها بحسب المستوى التنظيمي. استُخدم هذا التدرج في صياغة مستويات الإتقان، إذ يتسع المستوى الخبير للبعد الاستراتيجي.",
+   "use_en": "Classified leadership skill requirements into four categories (cognitive, interpersonal, business and strategic) whose importance varies by organisational level. This progression was used in wording the proficiency levels, with the expert level extending to the strategic dimension."
+  }
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 102 كفاية منقولة بنصها، كلها من برنامج بكالوريوس إدارة الأعمال بجامعة الملك سعود: نواتج تعلم البرنامج، ونواتج تعلم مقرراته من توصيفاتها الرسمية، وأوصاف مقررات المحاسبة والمالية والتسويق الواردة في خطته، مع بنود الرشاقة التقنية في معيار AACSB. وتحت كل فرع نص المجال المقابل له في المعيار. ومؤشرات المستويات صياغة.",
+ "tab_en": "Business Administration",
+ "t_en": "Business Administration Competency Framework",
+ "c_en": "Business|Administration",
+ "about_en": "This framework describes what is expected of a business administration graduate and of the management practitioner in the private and non-profit sectors: general skills in communication, thinking and technology, and general business knowledge covering the organisational context, finance, systems and operations, and organisational behaviour. It focuses on the ability to transfer knowledge into practice.",
+ "method_en": "The wheel’s structure is built on the “general skills” and “general business and management knowledge” lists in Standard 9 of the AACSB 2013 standards, together with the “technology agility” list added to the same standard in the 2018 update. Its applied reference is the Bachelor of Science in Business Administration at King Saud University, whose college holds AACSB accreditation and which is nationally accredited; its outcomes are classified according to the domains of the National Qualifications Framework: knowledge and understanding; skills; and values, autonomy and responsibility. It was chosen over the King Fahd University of Petroleum and Minerals programme because that university’s business college does not offer a general business administration bachelor’s degree; its programmes are specialised tracks. King Saud University’s fifteen programme outcomes are reproduced in their English text from the programme handbook (2025) with a faithful Arabic translation. The remaining items are the course learning outcomes of the same programme, verbatim from their official course specifications, each labelled with its course code and outcome number. For the accounting, finance and marketing branches, taught in other departments, the topics of the required courses in the plan (ACCT 201, ACCT 202, FIN 200 and MKT 201) are taken from their official descriptions, with FIN 220 and FIN 230 from the finance department plan for the financial markets branch. The technology agility items are the standard’s items verbatim. The text of the corresponding knowledge area in Standard 9 appears under each branch. The level indicators are editorial. The AACSB 2013 standards (updated 2018) were chosen deliberately: their Standard 9 is the last AACSB text to list general skill areas and general knowledge areas explicitly, whereas Standard 4 of the current 2020 standards (with updates to 2025) sets knowledge areas for bachelor’s programmes without listing general skill areas.",
+ "coverageNote_en": "Full: 102 items reproduced verbatim, all from King Saud University’s Bachelor of Science in Business Administration: the programme’s learning outcomes, the course learning outcomes from their official specifications, and the descriptions of the accounting, finance and marketing courses in its plan, together with the technology agility items in the AACSB standard. The text of the corresponding area in the standard appears under each branch. The level indicators are editorial.",
+ "src_en": [
+  "King Saud University, College of Business Administration (2025). Bachelor of Science in Business Administration (BSBA) Program Handbook: learning outcomes and study plan",
+  "King Saud University, College of Business Administration. Course specifications for the management track (BUS 101, BUS 110, BUS 201, BUS 202, MGT 211, BUS 213, BUS 214, BUS 221, BUS 302, BUS 303, BUS 371, BUS 372, BUS 411, BUS 477)",
+  "King Saud University, Department of Accounting. Course descriptions (ACCT 201 and ACCT 202)",
+  "King Saud University, Department of Finance. Academic Curriculum for the Undergraduate Program in Finance (FIN 200, FIN 220 and FIN 230)",
+  "King Saud University, Department of Marketing. Course specifications for marketing (MKT 201)",
+  "AACSB (2013, updated 2018). Eligibility Procedures and Accreditation Standards for Business Accreditation, Standard 9: General Skill Areas, General Business Knowledge Areas and Technology Agility"
+ ]
+}

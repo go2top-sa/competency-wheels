@@ -1,0 +1,1213 @@
+{
+ "id": "admin",
+ "tab": "الكفايات الإدارية",
+ "t": "إطار الكفايات الإدارية",
+ "c": "الكفايات|الإدارية",
+ "about": "يجمع هذا الإطار ما يحتاجه الموظف الإداري ومدير المكتب والمشرف في الجهات السعودية: الجدارات السلوكية المشتركة التي تُقيَّم في أداء كل موظف، والجدارة القيادية للأدوار الإشرافية، والجدارات التخصصية لعائلة الدعم الإداري، ومجالات المعرفة المهنية للإداريين وفق شهادة المهني الإداري المعتمد.",
+ "method": "الجدارات المشتركة الثماني، والجدارة القيادية، وجدارات عائلة الدعم الإداري السبع منقولة بنصها من «دليل الجدارات الوظيفية الموحد» في جامعة الملك خالد، المبني على دليل تقويم الأداء الوظيفي المعتمد من وزارة الموارد البشرية والتنمية الاجتماعية. كل جدارة فرع في الدائرة، وكفاياتها هي العناصر التي يتكون منها تعريفها الرسمي، مفككة بألفاظ الدليل. ومستويات الإتقان في هذه الفروع هي المستويات الخمسة في الدليل بمؤشراتها السلوكية كما وردت، ومعها الشواهد المعتمدة لجدارات الدعم الإداري. ووصف كل مستوى من الخمسة في صفحة الدائرة تلخيص لنمط المؤشرات. المجال الرابع من «الإطار المعرفي» لشهادة المهني الإداري المعتمد (CAP Body of Knowledge) الصادر عن IAAP، النافذ منذ خريف 2023: أربعة من مجالاته الستة فروعٌ في الدائرة، وكفاياتها «مخرجات الأداء» المنصوص عليها في كل مجال بنصها مع الترجمة، ويعرّفها الإطار بأنها كفايات مفصلة قابلة للقياس. واستُبعد مجالا إدارة المكتب والسجلات والوظائف التشغيلية لأن جدارات الدعم الإداري تغطيهما. ومستويات هذه الفروع صياغة.",
+ "levels": [
+  {
+   "n": "أساسي",
+   "d": "يقابل المستويين الأول والثاني في الدليل: ينفذ وفق التعليمات والأدلة المعتمدة، ثم يتابع ويوثق باستقلال في نطاق مهامه.",
+   "n_en": "Foundational",
+   "d_en": "Corresponds to the guide’s first and second levels: works according to approved instructions and guides, then follows up and documents independently within the scope of their tasks."
+  },
+  {
+   "n": "متمكن",
+   "d": "يقابل المستوى الثالث: يحلل الفجوات ويعالجها، ويرصد المتأخرات والمخالفات، ويقترح التحسينات.",
+   "n_en": "Proficient",
+   "d_en": "Corresponds to the third level: analyses and addresses gaps, tracks delays and violations, and proposes improvements."
+  },
+  {
+   "n": "خبير",
+   "d": "يقابل المستويين الرابع والخامس: يطور الإجراءات ويقود فرقًا متعددة التخصصات، ثم يرسخ الممارسة بضوابط مؤسسية على مستوى الجهة.",
+   "n_en": "Expert",
+   "d_en": "Corresponds to the fourth and fifth levels: develops procedures and leads multidisciplinary teams, then embeds practice through institutional controls at entity level."
+  }
+ ],
+ "src": [
+  "جامعة الملك خالد، دليل الجدارات الوظيفية الموحد (2026)، المبني على دليل تقويم الأداء الوظيفي لوزارة الموارد البشرية والتنمية الاجتماعية",
+  "وزارة التعليم، الدليل الإرشادي لتطبيق الإطار العام للجدارات السلوكية في الموارد البشرية",
+  "IAAP (2023). CAP Body of Knowledge (Effective Fall 2023): مجالات الشهادة الستة ومخرجات الأداء في المجالات الأول والثاني والثالث والخامس"
+ ],
+ "d": [
+  {
+   "n": "الجدارات المشتركة",
+   "s": "الجدارات|المشتركة",
+   "def": "ثماني جدارات تنطبق على كل موظف بصرف النظر عن وظيفته، وهي أساس تقييم الأداء السلوكي. تصف كيف يعمل الموظف: بمسؤولية، وتعاون، ووضوح، وتركيز على النتائج، وتطوير مستمر لذاته، والتزام بالأنظمة.",
+   "sub": [
+    {
+     "n": "حس المسؤولية",
+     "s": "حس المسؤولية",
+     "def": "الالتزام بأداء الواجبات وتحمل النتائج، والالتزام بالأنظمة والمواعيد وجودة الإنجاز.",
+     "k": [
+      "الالتزام بأداء الواجبات",
+      "تحمل النتائج",
+      "الالتزام بالأنظمة والمواعيد",
+      "الالتزام بجودة الإنجاز"
+     ],
+     "l": [
+      "ينفّذ المهام الموكلة وفق التعليمات المعتمدة لإنجاز الأعمال ضمن المواعيد المحددة.",
+      "يلتزم بتنفيذ مهامه باستقلالية ويوثّق الإنجاز في النماذج المعتمدة عند إغلاق كل مهمة.",
+      "يراقب جودة تنفيذ أعماله ويصحّح الأخطاء وفق معايير الجودة قبل التسليم النهائي.",
+      "يعالج أسباب القصور المتكررة ويحسّن إجراءات العمل لمنع تكرارها خلال دورات العمل اللاحقة.",
+      "يرسّخ ثقافة المسؤولية بوضع ضوابط وإجراءات تضمن الالتزام المؤسسي على مستوى الوحدة/الجهة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C1",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Sense of Responsibility",
+     "s_en": "Sense of Responsibility",
+     "def_en": "Commitment to performing duties and bearing their results, and adherence to regulations, deadlines and quality of delivery.",
+     "l_en": [
+      "Carries out assigned tasks according to approved instructions to complete work within set deadlines.",
+      "Carries out tasks independently and documents completion in the approved forms when closing each task.",
+      "Monitors the quality of their work and corrects errors against quality standards before final delivery.",
+      "Addresses the causes of recurring shortcomings and improves work procedures to prevent recurrence in later work cycles.",
+      "Embeds a culture of responsibility by setting controls and procedures that ensure institutional commitment at unit or entity level."
+     ],
+     "en": [
+      "Commitment to performing duties",
+      "Bearing the results",
+      "Adherence to regulations and deadlines",
+      "Commitment to quality of delivery"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "التعاون",
+     "s": "التعاون",
+     "def": "العمل بفاعلية مع الآخرين لتحقيق أهداف مشتركة وتكامل الجهود.",
+     "k": [
+      "العمل بفاعلية مع الآخرين",
+      "تحقيق الأهداف المشتركة",
+      "تكامل الجهود"
+     ],
+     "l": [
+      "يتعاون مع الزملاء وفق أدوار محددة لإنجاز المهام المشتركة ضمن خطة العمل اليومية.",
+      "ينسّق مع الجهات ذات العلاقة لتبادل المعلومات اللازمة لإنجاز المهام في الوقت المحدد.",
+      "ينظّم العمل المشترك ويحلّ التعارضات التشغيلية لضمان استمرارية الإنجاز خلال دورة التنفيذ.",
+      "يقود فرق عمل متعددة التخصصات لتحقيق مخرجات مشتركة وفق أهداف محددة لكل مبادرة.",
+      "يبني شراكات داخلية مستدامة ويضع آليات تعاون تضمن التكامل المؤسسي على المدى المتوسط."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C2",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Collaboration",
+     "s_en": "Collaboration",
+     "def_en": "Working effectively with others to achieve shared goals and integrate efforts.",
+     "l_en": [
+      "Collaborates with colleagues according to defined roles to complete shared tasks within the daily work plan.",
+      "Coordinates with relevant parties to exchange the information needed to complete tasks on time.",
+      "Organises joint work and resolves operational conflicts to keep delivery on track during the execution cycle.",
+      "Leads multidisciplinary teams to achieve shared outputs against defined objectives for each initiative.",
+      "Builds sustainable internal partnerships and sets collaboration mechanisms that ensure institutional integration in the medium term."
+     ],
+     "en": [
+      "Working effectively with others",
+      "Achieving shared goals",
+      "Integrating efforts"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "التواصل",
+     "s": "التواصل",
+     "def": "نقل المعلومات بوضوح وفعالية شفهيًا وكتابيًا بما يدعم اتخاذ القرار.",
+     "k": [
+      "نقل المعلومات بوضوح وفعالية شفهيًا",
+      "نقل المعلومات بوضوح وفعالية كتابيًا",
+      "دعم اتخاذ القرار بالمعلومات"
+     ],
+     "l": [
+      "يقدم المعلومات الأساسية شفهيًا أو كتابيًا وفق القنوات المعتمدة عند تنفيذ المهام.",
+      "يوثّق المراسلات والتقارير بلغة واضحة ودقيقة قبل اعتمادها أو إرسالها.",
+      "يشرح القرارات أو الإجراءات للمعنيين لتقليل الالتباس خلال التنفيذ.",
+      "يدير تواصلًا مهنيًا في المواقف المعقّدة لدعم القرار أثناء التغييرات أو الأزمات.",
+      "يطوّر ممارسات تواصل مؤسسية تعزّز الوضوح والشفافية في التقارير والقرارات على مستوى الجهة."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C3",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Communication",
+     "s_en": "Communication",
+     "def_en": "Conveying information clearly and effectively, orally and in writing, to support decision-making.",
+     "l_en": [
+      "Presents essential information orally or in writing through approved channels when carrying out tasks.",
+      "Documents correspondence and reports in clear, accurate language before approval or dispatch.",
+      "Explains decisions or procedures to those concerned to reduce confusion during implementation.",
+      "Manages professional communication in complex situations to support decisions during change or crises.",
+      "Develops institutional communication practices that strengthen clarity and transparency in reports and decisions across the entity."
+     ],
+     "en": [
+      "Conveying information clearly and effectively orally",
+      "Conveying information clearly and effectively in writing",
+      "Supporting decision-making with information"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "تحقيق النتائج",
+     "s": "تحقيق النتائج",
+     "def": "إنجاز الأهداف المتفق عليها بجودة وكفاءة وضمن الموارد المتاحة.",
+     "k": [
+      "إنجاز الأهداف المتفق عليها",
+      "الجودة والكفاءة في الإنجاز",
+      "الإنجاز ضمن الموارد المتاحة"
+     ],
+     "l": [
+      "ينجز المهام المحددة وفق الخطة المعتمدة لتحقيق المخرجات المطلوبة في موعدها.",
+      "يرتّب أولوياته لتحقيق الأهداف التشغيلية ضمن الوقت والموارد المتاحة.",
+      "يراقب التقدم ويقترح إجراءات تصحيحية عند ظهور انحرافات خلال التنفيذ.",
+      "يحسّن الأداء بإعادة تصميم الإجراءات لرفع الكفاءة بين دورات العمل.",
+      "يوجّه تحقيق النتائج بربط الأهداف التشغيلية بالمستهدفات المؤسسية طويلة المدى."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C4",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Achieving Results",
+     "s_en": "Achieving Results",
+     "def_en": "Achieving agreed objectives with quality and efficiency within available resources.",
+     "l_en": [
+      "Completes defined tasks according to the approved plan to deliver required outputs on time.",
+      "Prioritises to achieve operational objectives within available time and resources.",
+      "Monitors progress and proposes corrective action when deviations appear during execution.",
+      "Improves performance by redesigning procedures to raise efficiency between work cycles.",
+      "Directs the achievement of results by linking operational objectives to long-term institutional targets."
+     ],
+     "en": [
+      "Achieving agreed objectives",
+      "Quality and efficiency in delivery",
+      "Delivering within available resources"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "تطوير الذات",
+     "s": "تطوير الذات",
+     "def": "تنمية المعرفة والمهارات بما يحسّن الأداء الوظيفي باستمرار.",
+     "k": [
+      "تنمية المعرفة",
+      "تنمية المهارات",
+      "تحسين الأداء الوظيفي باستمرار"
+     ],
+     "l": [
+      "يلتزم بحضور برامج التطوير المعتمدة لأداء مهامه بالمستوى المطلوب.",
+      "يطبّق ما تعلّمه في تحسين أدائه اليومي خلال فترة ما بعد التدريب.",
+      "يحدّد فجواته المهارية ويضع خطة تطوير ذاتية سنوية.",
+      "ينقل المعرفة المكتسبة للزملاء لدعم تحسين الأداء داخل الفريق.",
+      "يبني مسارات تعلم مستمرة ترفع كفاءة الوحدة على المدى المتوسط."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C5",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Self-Development",
+     "s_en": "Self-Development",
+     "def_en": "Developing knowledge and skills to improve job performance continuously.",
+     "l_en": [
+      "Attends approved development programmes to perform tasks at the required level.",
+      "Applies what they have learned to improve daily performance after training.",
+      "Identifies their skill gaps and sets an annual self-development plan.",
+      "Transfers acquired knowledge to colleagues to support performance improvement within the team.",
+      "Builds continuous learning paths that raise the unit’s capability in the medium term."
+     ],
+     "en": [
+      "Developing knowledge",
+      "Developing skills",
+      "Continuously improving job performance"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "الارتباط الوظيفي",
+     "s": "الارتباط الوظيفي",
+     "def": "الالتزام الإيجابي بالعمل والمبادرة بما يخدم المستفيد والجهة.",
+     "k": [
+      "الالتزام الإيجابي بالعمل",
+      "المبادرة",
+      "خدمة المستفيد والجهة"
+     ],
+     "l": [
+      "يلتزم بالحضور والانضباط وفق الأنظمة أثناء ساعات العمل.",
+      "يبادر بتنفيذ مهامه بروح إيجابية لخدمة المستفيد بكفاءة خلال دورة العمل.",
+      "يقترح تحسينات عملية تعزّز رضا المستفيد عند تنفيذ الخدمات.",
+      "يعزّز دافعية الفريق لرفع الالتزام والأداء خلال فترات الضغط.",
+      "يرسّخ بيئة عمل محفزة تدعم الانتماء المؤسسي على مستوى الجهة."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C6",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Job Engagement",
+     "s_en": "Job Engagement",
+     "def_en": "Positive commitment to work and initiative that serves the beneficiary and the entity.",
+     "l_en": [
+      "Observes attendance and discipline according to regulations during working hours.",
+      "Takes the initiative in carrying out tasks with a positive spirit to serve beneficiaries efficiently during the work cycle.",
+      "Proposes practical improvements that increase beneficiary satisfaction when delivering services.",
+      "Strengthens team motivation to raise commitment and performance during periods of pressure.",
+      "Embeds a motivating work environment that supports institutional belonging across the entity."
+     ],
+     "en": [
+      "Positive commitment to work",
+      "Initiative",
+      "Serving the beneficiary and the entity"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "التعامل مع التقنية",
+     "s": "التعامل مع التقنية",
+     "def": "استخدام الأنظمة والأدوات الرقمية بكفاءة وأمان لدعم العمل.",
+     "k": [
+      "استخدام الأنظمة والأدوات الرقمية بكفاءة",
+      "استخدامها بأمان",
+      "توظيفها لدعم العمل"
+     ],
+     "l": [
+      "يستخدم الأنظمة الأساسية وفق أدلة وتعليمات الاستخدام المعتمدة لإنجاز المهام اليومية.",
+      "يدخل البيانات بدقة ويتحقق من صحتها قبل الاعتماد في النظام.",
+      "يوظّف خصائص الأنظمة والتقنيات المتاحة لتحسين سرعة وجودة العمل خلال التشغيل.",
+      "يحلّل بيانات الأنظمة لدعم القرار وتحسين الإجراءات.",
+      "يطوّر ممارسات رقمية تعزز كفاءة الاستخدام المؤسسي للتقنية وترفع مستوى التحول الرقمي في الجهة."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C7",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Working with Technology",
+     "s_en": "Working with Technology",
+     "def_en": "Using digital systems and tools efficiently and securely to support work.",
+     "l_en": [
+      "Uses core systems according to approved user guides and instructions to complete daily tasks.",
+      "Enters data accurately and verifies it before approval in the system.",
+      "Uses the features of available systems and technologies to improve the speed and quality of work during operation.",
+      "Analyses system data to support decisions and improve procedures.",
+      "Develops digital practices that strengthen the institutional use of technology and advance the entity’s digital transformation."
+     ],
+     "en": [
+      "Using digital systems and tools efficiently",
+      "Using them securely",
+      "Employing them to support work"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "الحوكمة والالتزام",
+     "s": "الحوكمة والالتزام",
+     "def": "الالتزام بالأنظمة والسياسات والإجراءات المعتمدة لتعزيز الامتثال وحماية النزاهة المؤسسية.",
+     "k": [
+      "الالتزام بالأنظمة والسياسات والإجراءات المعتمدة",
+      "تعزيز الامتثال",
+      "حماية النزاهة المؤسسية"
+     ],
+     "l": [
+      "يلتزم بالسياسات والتعليمات المعتمدة عند تنفيذ المهام دون مخالفة.",
+      "يطبّق الإجراءات المعتمدة ويوثّق الالتزام وفق المتطلبات النظامية.",
+      "يرصد حالات عدم الالتزام ويبلّغ عنها وفق القنوات المعتمدة.",
+      "يقترح تحسينات على الضوابط والإجراءات للحد من المخاطر التشغيلية.",
+      "يرسّخ ممارسات الحوكمة ببناء أطر وضوابط تحمي الجهة مؤسسيًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "code": "C8",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Governance and Compliance",
+     "s_en": "Governance and Compliance",
+     "def_en": "Adherence to approved regulations, policies and procedures to strengthen compliance and protect institutional integrity.",
+     "l_en": [
+      "Adheres to approved policies and instructions when carrying out tasks, without violation.",
+      "Applies approved procedures and documents compliance according to regulatory requirements.",
+      "Detects and reports cases of non-compliance through approved channels.",
+      "Proposes improvements to controls and procedures to reduce operational risk.",
+      "Embeds governance practices by building frameworks and controls that protect the entity institutionally."
+     ],
+     "en": [
+      "Adherence to approved regulations, policies and procedures",
+      "Strengthening compliance",
+      "Protecting institutional integrity"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "n_en": "Shared Competencies",
+   "s_en": "Shared|Competencies",
+   "def_en": "Eight competencies that apply to every employee regardless of job and form the basis of behavioural performance appraisal. They describe how the employee works: responsibly, collaboratively, clearly, focused on results, continuously developing and committed to regulations."
+  },
+  {
+   "n": "الجدارة القيادية",
+   "s": "الجدارة|القيادية",
+   "def": "جدارة واحدة في الدليل تُفعَّل للأدوار الإشرافية الرسمية (رئيس قسم، مشرف وحدة، مدير إدارة، مدير عام). يعرّفها الدليل بأنها توجيه الفريق نحو الأهداف، وتوزيع العمل ومتابعة الأداء، واتخاذ القرار، وتطوير الأفراد، وإدارة المخاطر التشغيلية، ولها خمسة مستويات بمؤشرات محددة.",
+   "sub": [
+    {
+     "n": "القيادة للأدوار الإشرافية",
+     "s": "القيادة الإشرافية",
+     "tag": "دليل الجدارات",
+     "def": "توجيه الفريق لتحقيق الأهداف، توزيع العمل ومتابعة الأداء، اتخاذ القرارات، تطوير الأفراد، وإدارة المخاطر التشغيلية لضمان جودة النتائج واستمرارية الخدمة.",
+     "k": [
+      "توجيه الفريق لتحقيق الأهداف",
+      "توزيع العمل ومتابعة الأداء",
+      "اتخاذ القرارات",
+      "تطوير الأفراد",
+      "إدارة المخاطر التشغيلية لضمان جودة النتائج واستمرارية الخدمة"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "l": [
+      "إشراف أساسي تحت توجيه: يوزع المهام اليومية على أفراد الفريق وفق خطة العمل المعتمدة لضمان إنجاز الأعمال في الوقت المحدد. ويتابع تنفيذ المهام باستخدام أدوات متابعة واضحة ويرفع المعوقات لرئيسه المباشر عند ظهورها.",
+      "إشراف تشغيلي مستقل: يحدد أولويات الفريق وفق المستهدفات التشغيلية ويضبط توزيع الموارد قبل بدء دورة العمل. ويوثق تقدم الفريق ومؤشرات الإنجاز في نموذج المتابعة المعتمد ويقدم تقارير دورية.",
+      "قيادة تحسين وتشغيل: يحلل فجوات الأداء وأسباب التعثر باستخدام بيانات الأداء ويعتمد إجراءات تصحيحية خلال أسبوع من ظهور الانحراف. ويقود اجتماعات متابعة دورية ومستمرة لأداء الفريق ويوثق القرارات والإجراءات في محاضر معتمدة.",
+      "قيادة تطوير ورفع نضج: يطور إجراءات العمل داخل الوحدة بإعادة تصميم العمليات لرفع الجودة وتقليل الزمن/التكلفة خلال دورة تحسين ربع سنوية. ويبني خطة تطوير للمرؤوسين مرتبطة بفجوات الأداء والجدارات ويعتمدها سنويًا ويتابع تنفيذها شهريًا.",
+      "قيادة مؤسسية وأثر استراتيجي: يرسخ نموذج قيادة مؤسسي بتوحيد الممارسات القيادية ورفع نضج الأداء على مستوى أكثر من وحدة خلال عام. ويقود مبادرات تحول/تحسين عالية الأثر مرتبطة بالمستهدفات الاستراتيجية ويقدم تقارير أثر قبل/بعد في نهاية كل مرحلة."
+     ],
+     "code": "جدارة القيادة",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Leadership for supervisory roles",
+     "s_en": "Supervisory Leadership",
+     "tag_en": "Competency guide",
+     "def_en": "Directing the team to achieve objectives, distributing work and monitoring performance, making decisions, developing people, and managing operational risks to ensure quality of results and continuity of service.",
+     "l_en": [
+      "Basic supervision under direction: distributes daily tasks to team members according to the approved work plan to ensure work is completed on time, follows up task execution with clear tracking tools, and escalates obstacles to the direct manager when they arise.",
+      "Independent operational supervision: sets team priorities according to operational targets and adjusts resource allocation before the work cycle begins, documents team progress and delivery indicators in the approved tracking form, and submits periodic reports.",
+      "Leading improvement and operation: analyses performance gaps and causes of failure using performance data and approves corrective actions within a week of a deviation appearing, leads regular follow-up meetings on team performance, and documents decisions and actions in approved minutes.",
+      "Leading development and maturity: develops work procedures within the unit by redesigning processes to raise quality and reduce time or cost within a quarterly improvement cycle, and builds a development plan for subordinates linked to performance and competency gaps, approved annually and followed up monthly.",
+      "Institutional leadership and strategic impact: embeds an institutional leadership model by unifying leadership practices and raising performance maturity across more than one unit within a year, and leads high-impact transformation or improvement initiatives linked to strategic targets, presenting before-and-after impact reports at the end of each phase."
+     ],
+     "en": [
+      "Directing the team to achieve objectives",
+      "Distributing work and monitoring performance",
+      "Making decisions",
+      "Developing people",
+      "Managing operational risks to ensure quality of results and continuity of service"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "n_en": "Leadership Competency",
+   "s_en": "Leadership|Competency",
+   "def_en": "A single competency in the guide, activated for formal supervisory roles (head of section, unit supervisor, department manager, general manager). The guide defines it as directing the team towards objectives, distributing work and monitoring performance, making decisions, developing people and managing operational risks, with five levels and specific indicators."
+  },
+  {
+   "n": "الدعم الإداري",
+   "s": "الدعم|الإداري",
+   "def": "جدارات تخصصية لعائلة «الدعم الإداري» في الدليل، تخص السكرتارية ومديري المكاتب وموظفي الشؤون الإدارية. تصف العمل اليومي الذي يحفظ انتظام الجهة: المراسلات، والاجتماعات، والجداول، والوثائق، وخدمة المستفيد الداخلي.",
+   "sub": [
+    {
+     "n": "إدارة المراسلات والاتصالات الإدارية",
+     "s": "المراسلات",
+     "def": "استقبال وتسجيل وتوجيه المراسلات، ومتابعة الردود وفق القنوات الرسمية وزمن إنجاز محدد.",
+     "k": [
+      "استقبال المراسلات وتسجيلها وتوجيهها",
+      "متابعة الردود وفق القنوات الرسمية",
+      "الإنجاز ضمن زمن محدد"
+     ],
+     "l": [
+      "يسجل الوارد/الصادر في نظام/سجل المراسلات المعتمد ويُسند رقمًا مرجعيًا في يوم الاستلام/الإرسال.",
+      "يوجه المراسلة للجهة المختصة وفق مصفوفة التوجيه ويُحدد أولوية المعالجة خلال 24 ساعة.",
+      "يتابع المراسلات المتأخرة وفق تقرير متابعة ويُصدر تنبيهًا للجهات أسبوعيًا.",
+      "يحسن زمن دورة المراسلات بتحديث قواعد التوجيه ويقيس أثر التحسين ربع سنويًا.",
+      "يرسّخ حوكمة مراسلات مؤسسية بمعايير SLA وأدلة عمل ترفع الالتزام وتخفض التأخير سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "سجلات مراسلات، تقارير متابعة، مصفوفة توجيه، مؤشرات SLA.",
+     "code": "AD1",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Managing administrative correspondence and communications",
+     "s_en": "Correspondence",
+     "def_en": "Receiving, registering and routing correspondence, and following up replies through official channels within a defined completion time.",
+     "l_en": [
+      "Registers incoming and outgoing items in the approved correspondence system or register and assigns a reference number on the day of receipt or dispatch.",
+      "Routes correspondence to the competent party according to the routing matrix and sets processing priority within 24 hours.",
+      "Follows up overdue correspondence according to a tracking report and issues weekly alerts to the parties concerned.",
+      "Improves correspondence cycle time by updating routing rules and measures the effect of the improvement quarterly.",
+      "Embeds institutional correspondence governance with SLA standards and work guides that raise compliance and reduce delays annually."
+     ],
+     "en": [
+      "Receiving, registering and routing correspondence",
+      "Following up replies through official channels",
+      "Completion within a defined time"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Correspondence logs, follow-up reports, routing matrix, SLA indicators."
+    },
+    {
+     "n": "تنسيق الاجتماعات واللجان ومحاضرها",
+     "s": "الاجتماعات واللجان",
+     "def": "تنظيم الاجتماعات (دعوات/أجندة/محضر/متابعة قرارات) وضمان دقة التوثيق وسرعة الإرسال.",
+     "k": [
+      "تنظيم الاجتماعات: الدعوات وجدول الأعمال",
+      "تحرير المحضر ومتابعة القرارات",
+      "ضمان دقة التوثيق وسرعة الإرسال"
+     ],
+     "l": [
+      "يرسل دعوة الاجتماع وفق نموذج معتمد مع الزمان/المكان/الأجندة قبل الموعد بـ48 ساعة.",
+      "يوثق محضر الاجتماع وفق قالب محضر معتمد ويُرسله للمراجعة خلال 24 ساعة بعد الاجتماع.",
+      "يسجل قرارات الاجتماع ويُحدّث سجل متابعة القرارات أسبوعيًا حتى الإغلاق.",
+      "يحسن جودة الاجتماعات بتوحيد الأجندات وقواعد العرض ويقيس التزام الإغلاق شهريًا.",
+      "يرسّخ حوكمة لجان مؤسسية بكتالوج لجان وسجل قرارات ولوحات ترفع الالتزام والشفافية سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "دعوات، جداول أعمال، محاضر، سجل قرارات، نسب إغلاق.",
+     "code": "AD2",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Coordinating meetings, committees and their minutes",
+     "s_en": "Meetings and Committees",
+     "def_en": "Organising meetings (invitations, agenda, minutes, follow-up of decisions) and ensuring accurate documentation and prompt dispatch.",
+     "l_en": [
+      "Sends the meeting invitation using an approved template with time, place and agenda 48 hours before the meeting.",
+      "Records the meeting minutes in an approved minutes template and sends them for review within 24 hours after the meeting.",
+      "Records meeting decisions and updates the decision follow-up log weekly until closure.",
+      "Improves meeting quality by standardising agendas and presentation rules and measures closure compliance monthly.",
+      "Embeds institutional committee governance through a committee catalogue, a decision log and dashboards that raise compliance and transparency annually."
+     ],
+     "en": [
+      "Organising meetings: invitations and agenda",
+      "Writing minutes and following up decisions",
+      "Ensuring accurate documentation and prompt dispatch"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Invitations, agendas, minutes, decision log, closure rates."
+    },
+    {
+     "n": "جدولة الأعمال وإدارة الأولويات",
+     "s": "الجدولة والأولويات",
+     "def": "تنظيم جدول الأعمال والمهام، تنسيق المواعيد، وإدارة الأولويات بما يضمن إنجاز العمل ضمن الزمن.",
+     "k": [
+      "تنظيم جدول الأعمال والمهام",
+      "تنسيق المواعيد",
+      "إدارة الأولويات لإنجاز العمل ضمن الزمن"
+     ],
+     "l": [
+      "يُحدّث جدول المواعيد والمهام وفق أداة معتمدة ويؤكد المواعيد يوميًا.",
+      "ينسق تعارض المواعيد ويعيد الجدولة وفق أولويات العمل قبل الموعد بـ24 ساعة.",
+      "يراقب التزام التنفيذ بالجدول ويُصدر تقرير تأخر/تعثر أسبوعيًا.",
+      "يحسن إدارة الوقت بتطبيق قواعد أولوية ويقيس انخفاض التعارضات شهريًا.",
+      "يرسّخ نموذج جدولة مؤسسي بمعايير ونماذج تقلل التعارضات وتحسن الإنتاجية سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "جداول، تقارير تعارض، تقارير التزام، سجلات تعديل.",
+     "code": "AD3",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Scheduling work and managing priorities",
+     "s_en": "Scheduling and Priorities",
+     "def_en": "Organising the work and task schedule, coordinating appointments, and managing priorities to ensure work is completed on time.",
+     "l_en": [
+      "Updates the appointment and task schedule in an approved tool and confirms appointments daily.",
+      "Resolves appointment conflicts and reschedules according to work priorities 24 hours before the appointment.",
+      "Monitors adherence to the schedule and issues a weekly delay or stall report.",
+      "Improves time management by applying priority rules and measures the reduction in conflicts monthly.",
+      "Embeds an institutional scheduling model with standards and templates that reduce conflicts and improve productivity annually."
+     ],
+     "en": [
+      "Organising the work and task schedule",
+      "Coordinating appointments",
+      "Managing priorities to complete work on time"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Schedules, conflict reports, compliance reports, change logs."
+    },
+    {
+     "n": "إعداد المكاتبات والتقارير الإدارية",
+     "s": "المكاتبات والتقارير",
+     "def": "إعداد مسودات الخطابات والمذكرات والتقارير الإدارية وفق القوالب المعتمدة وجودة لغوية وتنظيمية.",
+     "k": [
+      "إعداد مسودات الخطابات والمذكرات",
+      "إعداد التقارير الإدارية",
+      "الالتزام بالقوالب المعتمدة",
+      "الجودة اللغوية والتنظيمية"
+     ],
+     "l": [
+      "يعدّ مسودة خطاب/مذكرة وفق قالب معتمد ويُرفق المساندات خلال 48 ساعة من التكليف.",
+      "يدقق المسودة لغويًا وشكليًا وفق قائمة تحقق قبل الرفع للاعتماد لكل مسودة.",
+      "يلخص بيانات/مخرجات تنفيذية وفق قالب ملخص تنفيذي لتمكين القرار شهريًا/حسب الطلب.",
+      "يوحد نماذج المكاتبات والتقارير للوحدة وفق دليل أسلوب ويقيس انخفاض الملاحظات ربع سنويًا.",
+      "يرسّخ معايير كتابة إدارية مؤسسية بأدلة وقوالب وتدريب ترفع الجودة وتخفض الأخطاء سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "مسودات/نسخ معتمدة، قائمة تحقق، ملخصات تنفيذية، دليل أسلوب.",
+     "code": "AD4",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Preparing administrative letters and reports",
+     "s_en": "Letters and Reports",
+     "def_en": "Preparing drafts of letters, memos and administrative reports according to approved templates with linguistic and organisational quality.",
+     "l_en": [
+      "Prepares a draft letter or memo using an approved template and attaches supporting documents within 48 hours of assignment.",
+      "Checks each draft for language and format against a checklist before submitting it for approval.",
+      "Summarises data or executive outputs in an executive summary template to enable decisions monthly or on request.",
+      "Standardises the unit’s letter and report templates according to a style guide and measures the reduction in comments quarterly.",
+      "Embeds institutional administrative writing standards through guides, templates and training that raise quality and reduce errors annually."
+     ],
+     "en": [
+      "Preparing drafts of letters and memos",
+      "Preparing administrative reports",
+      "Adhering to approved templates",
+      "Linguistic and organisational quality"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Drafts and approved copies, checklist, executive summaries, style guide."
+    },
+    {
+     "n": "خدمة المستفيد الداخلي وإدارة الطلبات",
+     "s": "خدمة المستفيد",
+     "def": "استقبال طلبات الدعم الإداري وخدمتهم ضمن زمن خدمة محدد وتحسين تجربة المستفيد.",
+     "k": [
+      "استقبال طلبات الدعم الإداري",
+      "خدمة المستفيدين ضمن زمن خدمة محدد",
+      "تحسين تجربة المستفيد"
+     ],
+     "l": [
+      "يسجل طلبات الدعم الإداري في سجل/نظام معتمد في يوم الطلب.",
+      "ينفذ الطلبات القياسية وفق إجراءات خدمة ويغلقها ضمن SLA (مثال 48–72 ساعة).",
+      "يحلل تكرار الطلبات وأسباب التأخير وفق تقرير شهري ويقترح تحسينات شهريًا.",
+      "يطور كتالوج خدمات دعم إداري وفق نماذج معتمدة ويوحد إجراءاتها كل فصل/ربع.",
+      "يرسّخ إدارة خدمة مؤسسية بمؤشرات رضا وSLA ولوحات ترفع الرضا وتخفض التعثر سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "سجل طلبات، SLA، رضا مستفيد، كتالوج خدمات، تقارير تحسين.",
+     "code": "AD5",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Internal beneficiary service and request management",
+     "s_en": "Beneficiary Service",
+     "def_en": "Receiving administrative support requests and serving requesters within a defined service time, and improving the beneficiary experience.",
+     "l_en": [
+      "Registers administrative support requests in an approved log or system on the day of the request.",
+      "Fulfils standard requests according to service procedures and closes them within the SLA (for example 48–72 hours).",
+      "Analyses request recurrence and causes of delay in a monthly report and proposes improvements monthly.",
+      "Develops a catalogue of administrative support services using approved templates and standardises their procedures each term or quarter.",
+      "Embeds institutional service management with satisfaction indicators, SLAs and dashboards that raise satisfaction and reduce stalls annually."
+     ],
+     "en": [
+      "Receiving administrative support requests",
+      "Serving beneficiaries within a defined service time",
+      "Improving the beneficiary experience"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Request log, SLA, beneficiary satisfaction, service catalogue, improvement reports."
+    },
+    {
+     "n": "إدارة الوثائق والسجلات الإدارية للوحدة",
+     "s": "الوثائق والسجلات",
+     "def": "تنظيم ملفات الوحدة، تطبيق التصنيف والترميز، حفظ واسترجاع الوثائق وفق سياسات الوثائق.",
+     "k": [
+      "تنظيم ملفات الوحدة",
+      "تطبيق التصنيف والترميز",
+      "حفظ الوثائق واسترجاعها وفق سياسات الوثائق"
+     ],
+     "l": [
+      "يفهرس ملفات الوحدة ويُرمزها وفق سياسة ترميز معتمدة عند إنشاء الملف فورًا.",
+      "يحفظ الوثائق في الموقع/النظام المعتمد وفق شجرة تصنيف قبل إقفال المعاملة لكل وثيقة.",
+      "يتحقق من اكتمال ملفات المعاملات وفق قائمة فحص ويعالج النقص شهريًا.",
+      "يحسن تنظيم الملفات بتطبيق قوالب موحدة ويقيس زمن الاسترجاع ربع سنويًا.",
+      "يرسّخ حوكمة سجلات على مستوى الوحدة بضوابط وقياس التزام يتسق مع مركز الوثائق سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "ملفات مصنفة، قوائم فحص، تقارير زمن استرجاع، أدلة حفظ.",
+     "code": "AD6",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "Managing the unit’s administrative documents and records",
+     "s_en": "Documents and Records",
+     "def_en": "Organising the unit’s files, applying classification and coding, and storing and retrieving documents according to document policies.",
+     "l_en": [
+      "Indexes and codes the unit’s files according to an approved coding policy immediately when a file is created.",
+      "Stores each document in the approved location or system according to a classification tree before the transaction is closed.",
+      "Checks the completeness of transaction files against a checklist and addresses gaps monthly.",
+      "Improves file organisation by applying unified templates and measures retrieval time quarterly.",
+      "Embeds records governance at unit level with controls and compliance measurement consistent with the records centre, annually."
+     ],
+     "en": [
+      "Organising the unit’s files",
+      "Applying classification and coding",
+      "Storing and retrieving documents according to document policies"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Classified files, checklists, retrieval-time reports, filing guides."
+    },
+    {
+     "n": "الخدمات العامة واللوجستيات الإدارية",
+     "s": "الخدمات العامة",
+     "def": "تشغيل خدمات البريد والتوزيع واللوجستيات الإدارية (استلام/تسليم/تنسيق) بدقة وسرعة.",
+     "k": [
+      "تشغيل خدمات البريد والتوزيع",
+      "تشغيل اللوجستيات الإدارية: الاستلام والتسليم والتنسيق",
+      "الدقة والسرعة في التشغيل"
+     ],
+     "l": [
+      "يوزع البريد/المعاملات وفق سجل توزيع ويؤكد الاستلام يوميًا.",
+      "يرتب مسارات التوزيع وفق أولويات المعاملات ويحقق الالتزام بالوقت خلال اليوم.",
+      "يراقب زمن التوزيع ويصدر تقرير تأخر أسبوعيًا لتحسين الالتزام.",
+      "يحسن كفاءة التوزيع بتقليل نقاط الانتظار ويقيس أثر التحسين شهريًا.",
+      "يرسّخ خدمة لوجستية مؤسسية بمعايير SLA ومسارات موحدة تقلل التأخير وتحسن التتبع سنويًا."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "عنصر من التعريف",
+      "عنصر من التعريف",
+      "عنصر من التعريف"
+     ],
+     "ev": "سجل توزيع، زمن دورة، تقارير تأخر، مؤشرات SLA، مسارات موحدة.",
+     "code": "AD7",
+     "ty": [
+      "عنصر تعريف",
+      "عنصر تعريف",
+      "عنصر تعريف"
+     ],
+     "n_en": "General services and administrative logistics",
+     "s_en": "General Services",
+     "def_en": "Operating mail, distribution and administrative logistics services (receipt, delivery, coordination) accurately and quickly.",
+     "l_en": [
+      "Distributes mail and transactions according to a distribution log and confirms receipt daily.",
+      "Arranges distribution routes according to transaction priorities and meets time commitments within the day.",
+      "Monitors distribution time and issues a weekly delay report to improve compliance.",
+      "Improves distribution efficiency by reducing waiting points and measures the effect of the improvement monthly.",
+      "Embeds an institutional logistics service with SLA standards and unified routes that reduce delays and improve tracking annually."
+     ],
+     "en": [
+      "Operating mail and distribution services",
+      "Operating administrative logistics: receipt, delivery and coordination",
+      "Accuracy and speed in operation"
+     ],
+     "tre": [
+      1,
+      1,
+      1
+     ],
+     "ev_en": "Distribution log, cycle time, delay reports, SLA indicators, unified routes."
+    }
+   ],
+   "n_en": "Administrative Support",
+   "s_en": "Administrative|Support",
+   "def_en": "Specialised competencies of the “administrative support” family in the guide, covering secretaries, office managers and administrative affairs staff. They describe the daily work that keeps the entity running: correspondence, meetings, schedules, documents and internal beneficiary service."
+  },
+  {
+   "n": "المعرفة المهنية والشخصية",
+   "s": "المعرفة|المهنية",
+   "def": "مجالات شهادة المهني الإداري المعتمد (CAP) التي لا تغطيها جدارات الدعم الإداري مباشرة. تمثل المعرفة المهنية التي تنقل الإداري إلى شريك تنفيذي يفهم الثقافة التنظيمية ويدير المشاريع ويوظف التقنية.",
+   "sub": [
+    {
+     "n": "الثقافة التنظيمية والقيادة",
+     "s": "الثقافة التنظيمية",
+     "def": "أكبر مجالات الشهادة وزنًا (20%): فهم ثقافة المنظمة وهيكلها، والذكاء العاطفي، والقيادة من غير منصب.",
+     "k": [
+      "وصف مفاهيم نماذج الإدارة وتطبيقاتها في المنظمات، وأنماط القيادة لدى الأفراد",
+      "وصف عملية التفاعل الفعال مع أصحاب المصلحة الداخليين والخارجيين للمنظمة",
+      "فهم ديناميكيات الفرق داخل المنظمات",
+      "المعرفة الأساسية بتخطيط الأعمال والتخطيط الاستراتيجي",
+      "تحديد فوائد التطوير المهني واستراتيجياته"
+     ],
+     "l": [
+      "يفهم الهيكل والأدوار.",
+      "يؤثر في محيطه ويبني علاقات مهنية.",
+      "يقود ثقافة المكتب ويمثل القيادة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Describe the concepts and applications of management models within organizations and individuals’ leadership styles",
+      "Describe the process of effective interaction with internal and external stakeholders of an organization",
+      "Demonstrate an understanding of team dynamics within organizations",
+      "Demonstrate basic knowledge of business and strategic planning",
+      "Identify benefits and strategies of professional development"
+     ],
+     "kt": [
+      "CAP BOK 2023, Domain One, PO 1",
+      "CAP BOK 2023, Domain One, PO 2",
+      "CAP BOK 2023, Domain One, PO 3",
+      "CAP BOK 2023, Domain One, PO 4",
+      "CAP BOK 2023, Domain One, PO 5"
+     ],
+     "qen": "Domain One: Organizational Culture and Leadership",
+     "q": "المجال الأول: الثقافة التنظيمية والقيادة",
+     "tag": "CAP",
+     "ty": [
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء"
+     ],
+     "n_en": "Organisational Culture and Leadership",
+     "s_en": "Organisational Culture",
+     "tag_en": "CAP",
+     "def_en": "The credential’s most heavily weighted domain (20%): understanding the organisation’s culture and structure, emotional intelligence, and leading without a title.",
+     "l_en": [
+      "Understands the structure and roles.",
+      "Influences their environment and builds professional relationships.",
+      "Leads the office culture and represents leadership."
+     ]
+    },
+    {
+     "n": "التواصل المؤسسي والمخرجات",
+     "s": "المخرجات",
+     "def": "مجال الشهادة بوزن 16%: إعداد المخرجات المهنية من عروض ومستندات ونشرات ومراسلات.",
+     "k": [
+      "وصف مفاهيم التواصل وتطبيقاته",
+      "المعرفة بأساليب عرض المعلومات",
+      "الإتقان في التدقيق والتحرير وإخراج المستندات"
+     ],
+     "l": [
+      "يعد المخرجات بالنماذج الجاهزة.",
+      "ينتج مخرجات متقنة باستقلال.",
+      "يضع معايير مخرجات المكتب وهويتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Describe the concepts and applications of communication",
+      "Demonstrate knowledge in the techniques of presenting information",
+      "Exhibit proficiency in proofreading, editing, and finishing documents"
+     ],
+     "kt": [
+      "CAP BOK 2023, Domain Two, PO 1",
+      "CAP BOK 2023, Domain Two, PO 2",
+      "CAP BOK 2023, Domain Two, PO 3"
+     ],
+     "qen": "Domain Two: Business Communication and Deliverables",
+     "q": "المجال الثاني: التواصل في الأعمال والمخرجات",
+     "tag": "CAP",
+     "ty": [
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء"
+     ],
+     "n_en": "Organisational Communication and Outputs",
+     "s_en": "Outputs",
+     "tag_en": "CAP",
+     "def_en": "A credential domain weighted at 16%: producing professional outputs such as presentations, documents, newsletters and correspondence.",
+     "l_en": [
+      "Prepares outputs using ready-made templates.",
+      "Produces polished outputs independently.",
+      "Sets standards and identity for the office’s outputs."
+     ]
+    },
+    {
+     "n": "البرمجيات والبيانات والإنترنت",
+     "s": "البرمجيات والبيانات",
+     "def": "مجال الشهادة بوزن 10%: أدوات الإنتاجية، والجداول الحسابية، وقواعد البيانات البسيطة، والتعاون السحابي.",
+     "k": [
+      "تحديد عملية جمع البيانات وتجميعها وتحليلها وأساليبها",
+      "المعرفة باستخدام المنصات الإلكترونية، كوسائل التواصل الاجتماعي ومحركات البحث",
+      "وصف أنواع الملفات الشائعة والبرمجيات اللازمة لإتاحتها"
+     ],
+     "l": [
+      "يستخدم الأدوات الأساسية.",
+      "يبني جداول وتقارير مؤتمتة.",
+      "يؤتمت إجراءات المكتب ويدرب الزملاء."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Identify the process and techniques of gathering, compiling, and analyzing data",
+      "Demonstrate knowledge in the use of online platforms (e.g., social media, search engines)",
+      "Describe common file types and required software for accessibility"
+     ],
+     "kt": [
+      "CAP BOK 2023, Domain Three, PO 1",
+      "CAP BOK 2023, Domain Three, PO 2",
+      "CAP BOK 2023, Domain Three, PO 3"
+     ],
+     "qen": "Domain Three: Software, Data, and the Internet",
+     "q": "المجال الثالث: البرمجيات والبيانات والإنترنت",
+     "tag": "CAP",
+     "ty": [
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء"
+     ],
+     "n_en": "Software, Data and the Internet",
+     "s_en": "Software and Data",
+     "tag_en": "CAP",
+     "def_en": "A credential domain weighted at 10%: productivity tools, spreadsheets, simple databases and cloud collaboration.",
+     "l_en": [
+      "Uses basic tools.",
+      "Builds automated spreadsheets and reports.",
+      "Automates office procedures and trains colleagues."
+     ]
+    },
+    {
+     "n": "إدارة المشاريع والاجتماعات والفعاليات",
+     "s": "المشاريع والفعاليات",
+     "def": "مجال الشهادة بوزن 19%: تخطيط الفعاليات الكبرى وإدارة المشاريع الإدارية.",
+     "k": [
+      "المعرفة بإدارة الاجتماعات والفعاليات",
+      "المعرفة بتنسيق السفر",
+      "المعرفة بإدارة المشاريع"
+     ],
+     "l": [
+      "ينفذ مهام ضمن مشروع أو فعالية.",
+      "يدير فعالية أو مشروعًا إداريًا كاملًا.",
+      "يدير محفظة فعاليات ومشاريع."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate knowledge of meetings and event management",
+      "Demonstrate knowledge of travel coordination",
+      "Demonstrate knowledge of project management"
+     ],
+     "kt": [
+      "CAP BOK 2023, Domain Five, PO 1",
+      "CAP BOK 2023, Domain Five, PO 2",
+      "CAP BOK 2023, Domain Five, PO 3"
+     ],
+     "qen": "Domain Five: Meeting, Event, and Project Management",
+     "q": "المجال الخامس: إدارة الاجتماعات والفعاليات والمشاريع",
+     "tag": "CAP",
+     "ty": [
+      "مخرج أداء",
+      "مخرج أداء",
+      "مخرج أداء"
+     ],
+     "n_en": "Project, Meeting and Event Management",
+     "s_en": "Projects and Events",
+     "tag_en": "CAP",
+     "def_en": "A credential domain weighted at 19%: planning major events and managing administrative projects.",
+     "l_en": [
+      "Carries out tasks within a project or event.",
+      "Manages a complete event or administrative project.",
+      "Manages a portfolio of events and projects."
+     ]
+    }
+   ],
+   "n_en": "Professional and Personal Knowledge",
+   "s_en": "Professional|Knowledge",
+   "def_en": "Domains of the Certified Administrative Professional (CAP) credential not directly covered by the administrative support competencies. They represent the professional knowledge that turns the administrator into an executive partner who understands organisational culture, manages projects and uses technology."
+  }
+ ],
+ "studies": [
+  {
+   "ref": "Campion, M. A., Fink, A. A., Ruggeberg, B. J., Carr, L., Phillips, G. M., & Odman, R. B. (2011). Doing competencies well: Best practices in competency modeling. Personnel Psychology, 64(1), 225–262.",
+   "use": "قدّمت عشرين ممارسة فضلى في ثلاثة محاور: تحليل معلومات الكفايات، وتنظيمها وعرضها، واستخدامها. منها بُنيت مؤشرات المستويات السلوكية في الدائرة.",
+   "use_en": "Presented twenty best practices in three areas: analysing competency information, organising and presenting it, and using it. The behavioural level indicators in the wheel are built on them."
+  }
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 66 كفاية منقولة بنصها. المجالات الثلاثة الأولى من دليل الجدارات: كل جدارة فرع، وكفاياته عناصر تعريفها الرسمي، ومستوياته المؤشرات الخمسة بنصها. والمجال الرابع مخرجات الأداء في أربعة مجالات من الإطار المعرفي لشهادة CAP بنصها، ومستوياته صياغة.",
+ "levels5": [
+  {
+   "n": "المستوى الأول",
+   "d": "ينفذ وفق التعليمات والنماذج المعتمدة في نطاق مهامه.",
+   "n_en": "Level 1",
+   "d_en": "Works according to approved instructions and templates within the scope of their tasks."
+  },
+  {
+   "n": "المستوى الثاني",
+   "d": "ينفذ باستقلال ويتابع ويوثق الإنجاز.",
+   "n_en": "Level 2",
+   "d_en": "Works independently and follows up and documents completion."
+  },
+  {
+   "n": "المستوى الثالث",
+   "d": "يراقب الجودة ويحلل الفجوات والمتأخرات ويعالجها ويقترح التحسين.",
+   "n_en": "Level 3",
+   "d_en": "Monitors quality, analyses and addresses gaps and delays, and proposes improvements."
+  },
+  {
+   "n": "المستوى الرابع",
+   "d": "يعالج الأسباب الجذرية ويطور الإجراءات ويوحدها.",
+   "n_en": "Level 4",
+   "d_en": "Addresses root causes and develops and standardises procedures."
+  },
+  {
+   "n": "المستوى الخامس",
+   "d": "يرسخ الممارسة بضوابط ومؤشرات مؤسسية على مستوى الوحدة أو الجهة.",
+   "n_en": "Level 5",
+   "d_en": "Embeds practice through institutional controls and indicators at unit or entity level."
+  }
+ ],
+ "tab_en": "Administrative Competencies",
+ "t_en": "Administrative Competency Framework",
+ "c_en": "Administrative|Competencies",
+ "about_en": "This framework brings together what administrative staff, office managers and supervisors in Saudi organisations need: the shared behavioural competencies assessed in every employee’s performance, the leadership competency for supervisory roles, the specialised competencies of the administrative support family, and the professional knowledge areas for administrators under the Certified Administrative Professional credential.",
+ "method_en": "The eight shared competencies, the leadership competency and the seven competencies of the administrative support family are reproduced verbatim from King Khalid University’s Unified Job Competency Guide, which builds on the performance appraisal guide approved by the Ministry of Human Resources and Social Development. Each competency is a branch of the wheel, and its items are the elements of its official definition, separated in the guide’s own words. The proficiency levels in these branches are the guide’s five levels with their behavioural indicators as stated, together with the approved evidence for the administrative support competencies; the description of each of the five levels on the wheel page summarises the pattern of the indicators. The fourth domain comes from the CAP Body of Knowledge issued by IAAP, effective since autumn 2023: four of its six domains are branches of the wheel, and their items are the performance outcomes stated in each domain, reproduced verbatim with translation; the Body of Knowledge defines them as detailed, measurable competencies. The office and records management and operational functions domains were excluded because the administrative support competencies cover them. The levels of these branches are editorial.",
+ "coverageNote_en": "Full: 66 items reproduced verbatim. The first three domains come from the competency guide: each competency is a branch, its items are the elements of its official definition, and its levels are the five indicators verbatim. The fourth domain is the performance outcomes in four domains of the CAP Body of Knowledge, verbatim; its levels are editorial.",
+ "src_en": [
+  "King Khalid University (2026). Unified Job Competency Guide, built on the job performance appraisal guide of the Ministry of Human Resources and Social Development",
+  "Ministry of Education. Guide to applying the general framework of behavioural competencies in human resources",
+  "IAAP (2023). CAP Body of Knowledge (Effective Fall 2023): the credential’s six domains and the performance outcomes in domains one, two, three and five"
+ ]
+}

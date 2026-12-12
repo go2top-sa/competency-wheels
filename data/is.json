@@ -1,0 +1,1794 @@
+{
+ "id": "is",
+ "tab": "نظم المعلومات",
+ "t": "إطار كفايات نظم المعلومات الحاسوبية",
+ "c": "كفايات|نظم المعلومات",
+ "about": "يصف هذا الإطار ما يحتاجه مختص نظم المعلومات ليصل بين احتياجات المنظمة والحلول التقنية: فهم البيانات وإدارتها، وبناء الأنظمة وتطويرها، وتأمين البنية التقنية، وإدارة نظم المعلومات استراتيجيًا. يعرّف النموذج المرجعي الكفاية بأنها قدرة الخريج على توظيف المعرفة (ماذا يعرف) والمهارة (كيف يعمل) والنزعات المهنية (لماذا يعمل وكيف يتصرف) في أداء مهمة بفاعلية.",
+ "method": "البنية والكفايات منقولة من نموذج IS2020 المشترك بين ACM وAIS: ستة عوالم كفايات تضم 19 مجالًا، منها 10 إلزامية و9 اختيارية. الكفايات في كل مجال هي القائمة الكاملة في الملحق الثالث للتقرير، مترجمة ترجمة أمينة ومعها النص الإنجليزي الأصلي. مستوى بلوم المثبت على كل كفاية هو أعلى مستوى ورد في أزواج المعرفة والمهارة المرتبطة بها في التقرير (1 تذكر، 2 فهم، 3 تطبيق، 4 تحليل، 5 تقويم، 6 إبداع)، والنزعات المهنية المثبتة تحتها هي النزعات الرئيسة التي حددها التقرير لها. أما مؤشرات المستويات الثلاثة لكل مجال فهي صياغة مبنية على هذا التصنيف.",
+ "levels": [
+  {
+   "n": "أساسي",
+   "d": "يقابل مستويي التذكر والفهم في تصنيف بلوم: يشرح المفاهيم ويتعرف على المكونات والأدوات.",
+   "n_en": "Foundational",
+   "d_en": "Corresponds to the Remember and Understand levels of Bloom’s taxonomy: explains concepts and recognises components and tools."
+  },
+  {
+   "n": "متمكن",
+   "d": "يقابل مستويي التطبيق والتحليل: ينفذ المهام باستقلال، ويحلل المشكلات ويختار الحلول المناسبة.",
+   "n_en": "Proficient",
+   "d_en": "Corresponds to the Apply and Analyse levels: performs tasks independently, analyses problems and chooses suitable solutions."
+  },
+  {
+   "n": "خبير",
+   "d": "يقابل مستويي التقويم والإبداع: يقيّم البدائل وينقدها، ويصمم حلولًا جديدة ويقود الفرق في بنائها.",
+   "n_en": "Expert",
+   "d_en": "Corresponds to the Evaluate and Create levels: evaluates and critiques alternatives, designs new solutions and leads teams in building them."
+  }
+ ],
+ "src": [
+  "ACM/AIS (2020). IS2020: A Competency Model for Undergraduate Programs in Information Systems",
+  "ACM/AIS (2016). MSIS 2016: Global Competency Model for Graduate Degree Programs in Information Systems"
+ ],
+ "d": [
+  {
+   "n": "الأسس",
+   "s": "الأسس",
+   "def": "عالم الأسس هو المدخل إلى التخصص: ما نظام المعلومات، وما مكوناته، وكيف يخلق القيمة للمنظمة، وما أدوار المختصين فيه. يضم مجالًا إلزاميًا واحدًا يُبنى عليه كل ما بعده.",
+   "sub": [
+    {
+     "n": "أسس نظم المعلومات",
+     "s": "أسس نظم المعلومات",
+     "tag": "إلزامي",
+     "def": "فهم مكونات نظام المعلومات (الأفراد، الإجراءات، البيانات، البرمجيات، الأجهزة) وعملياته وأثره، وأبعاد جودة المعلومات وقيمتها، وأدوار المهنيين ومسؤولياتهم.",
+     "k": [
+      "تصنيف مكونات نظم المعلومات وعناصرها وعملياتها وأثرها",
+      "تفسير أبعاد المعلومات الجيدة وخصائصها وقيمتها",
+      "شرح أدوار مختص نظم المعلومات ومسؤولياته وسماته",
+      "التوصية بأساليب توظيف المعلومات والمعرفة في اتخاذ قرارات الأعمال وتحقيق القيمة الاستراتيجية",
+      "تحليل حالة أعمال ونقد حلول نظم المعلومات الملائمة لمشكلات الأعمال الشائعة، استنادًا إلى مكونات نظم المعلومات وعناصرها وأنواعها ومستوياتها",
+      "نقد نظم المؤسسة والتوصية بها لمشكلة أعمال وعمليات محددة",
+      "تحديد أساليب نقل المعلومات وتأمينها في المنظمة",
+      "إظهار القدرة على حل المشكلات الحاسوبية والتصميمية الأساسية بتطوير نظم المعلومات، باستخدام المنهجيات والأدوات البرمجية الملائمة والأساليب المبتكرة لتحسين العمليات وإحداث التغيير المؤسسي"
+     ],
+     "l": [
+      "يشرح مكونات النظام ويتعرف على أنواعه.",
+      "يحلل حالة أعمال ويحدد دور النظام في حل مشكلتها.",
+      "يقيّم البدائل ويوصي بنظام مؤسسي مبرر بالقيمة."
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Classify the components, elements, operations, and impact of IS",
+      "Interpret the dimensions, characteristics, and value of quality information",
+      "Explain the roles, responsibilities, and characteristics of the IS professional",
+      "Recommend techniques for using information and knowledge for business decision making and strategic value",
+      "Analyze a business case and critique appropriate IS solutions to common business problems, based on the different components, elements, types, and levels of IS",
+      "Critique and recommend Enterprise Systems for a given business problem and processes",
+      "Identify techniques for transmitting and securing information in an organization",
+      "Demonstrate an ability to solve basic computational and design problems using IS development with appropriate methodologies, software tools and innovative methods for improving processes and organizational change"
+     ],
+     "dp": [
+      "ذاتي التوجه، مبتكر، هادف",
+      "هادف، ذاتي التوجه، مستجيب",
+      "ذاتي التوجه، مبتكر، هادف",
+      "ذاتي التوجه، هادف، مهني",
+      "ذاتي التوجه، هادف، مهني",
+      "هادف، مهني، ذاتي التوجه",
+      "هادف، ذاتي التوجه، مهني",
+      "ذاتي التوجه، هادف، مهني"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Foundations of Information Systems",
+     "s_en": "Foundations of Information Systems",
+     "tag_en": "Required",
+     "def_en": "Understanding the components of an information system (people, procedures, data, software, hardware), its processes and impact, the dimensions of information quality and value, and the roles and responsibilities of professionals.",
+     "l_en": [
+      "Explains system components and recognises system types.",
+      "Analyses a business case and identifies the system’s role in solving its problem.",
+      "Evaluates alternatives and recommends an enterprise system justified by value."
+     ]
+    }
+   ],
+   "n_en": "Foundations",
+   "s_en": "Foundations",
+   "def_en": "The foundations realm is the entry to the discipline: what an information system is, what its components are, how it creates value for the organisation, and what roles specialists play in it. It comprises one required area on which everything after it builds."
+  },
+  {
+   "n": "البيانات والمعلومات",
+   "s": "البيانات|والمعلومات",
+   "def": "يتناول هذا العالم دورة حياة البيانات: تصميم قواعدها وتأمينها، وتحليلها لاستخراج المعرفة، وعرضها بصريًا لدعم القرار. البيانات اليوم أصل استراتيجي، وإتقان هذا العالم يميز المختص الحديث.",
+   "sub": [
+    {
+     "n": "إدارة البيانات والمعلومات",
+     "s": "إدارة البيانات",
+     "tag": "إلزامي",
+     "def": "تصميم قواعد البيانات العلائقية وغير العلائقية وبرمجتها وتأمينها، وكتابة الاستعلامات، وفهم إدارة التزامن وتأثيره في الأداء.",
+     "k": [
+      "الاستعلام في النموذج العلائقي",
+      "تصميم قواعد البيانات العلائقية",
+      "برمجة نظم قواعد البيانات باستخدام الدوال والمشغّلات",
+      "تأمين قاعدة البيانات",
+      "موازنة المفاضلات بين أنماط التزامن المختلفة",
+      "تطوير النماذج غير العلائقية"
+     ],
+     "l": [
+      "يكتب استعلامات أساسية ويفهم الجداول والعلاقات.",
+      "يصمم قاعدة بيانات كاملة ويؤمنها ويبرمجها.",
+      "يصمم استراتيجية بيانات للمنظمة تجمع النماذج العلائقية وغير العلائقية."
+     ],
+     "kt": [
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "إبداع (6)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Query the relational model",
+      "Design relational databases",
+      "Programming database systems using functions and triggers",
+      "Secure a database",
+      "Compare tradeoffs of different concurrency modes",
+      "Develop non-relational models"
+     ],
+     "dp": [
+      "دقيق، ذاتي التوجه، هادف",
+      "ذاتي التوجه، هادف، دقيق",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "ذاتي التوجه، دقيق، مبتكر",
+      "دقيق، ذاتي التوجه، هادف"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Data and Information Management",
+     "s_en": "Data Management",
+     "tag_en": "Required",
+     "def_en": "Designing, programming and securing relational and non-relational databases, writing queries, and understanding concurrency management and its effect on performance.",
+     "l_en": [
+      "Writes basic queries and understands tables and relationships.",
+      "Designs, secures and programs a complete database.",
+      "Designs an organisational data strategy combining relational and non-relational models."
+     ]
+    },
+    {
+     "n": "تحليلات البيانات والأعمال",
+     "s": "تحليلات البيانات",
+     "tag": "اختياري",
+     "def": "تطبيق التفكير الحاسوبي على مشكلات علم البيانات، وصياغة مشكلة الأعمال مشكلةَ بيانات، وإجراء التحليل الاستكشافي، وفهم البيانات الضخمة وأدواتها.",
+     "k": [
+      "تطبيق مبادئ التفكير الحاسوبي في تعلّم علم البيانات",
+      "تحليل مشكلات علم البيانات بإطار التفكير الحاسوبي",
+      "التعبير عن مشكلة الأعمال في صورة مشكلة بيانات",
+      "إجراء التحليل الاستكشافي للبيانات بدءًا بالفكرة وانتهاءً بعرض القيمة",
+      "شرح المبادئ الجوهرية لمهام التحليلات المختلفة، كالتصنيف والعنقدة والتحسين والتوصية",
+      "بيان طبيعة البيانات الضخمة وإمكاناتها",
+      "إظهار استخدام أدوات البيانات الضخمة في دراسات حالة واقعية"
+     ],
+     "l": [
+      "يفهم أنواع التحليل ويقرأ نتائجه.",
+      "يحلل مجموعة بيانات ويستخرج منها رؤى للقرار.",
+      "يقود مشاريع تحليلات ويختار الأدوات والمنهجيات."
+     ],
+     "kt": [
+      "تحليل (4)",
+      "تطبيق (3)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تحليل (4)",
+      "فهم (2)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Apply the principles of computational thinking (CT) to learning data science",
+      "Analyze data science problems with a CT framework",
+      "Express a business problem as a data problem",
+      "Perform exploratory data analysis from inception to the value proposition",
+      "Explain the core principles behind various analytics tasks such as classification, clustering, optimization, recommendation",
+      "Articulate the nature and potential of Big Data",
+      "Demonstrate the use of big data tools on real world case-studies"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف، مرن",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "هادف، دقيق، ذاتي التوجه",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، مرن"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Data and Business Analytics",
+     "s_en": "Data Analytics",
+     "tag_en": "Elective",
+     "def_en": "Applying computational thinking to data science problems, framing a business problem as a data problem, conducting exploratory analysis, and understanding big data and its tools.",
+     "l_en": [
+      "Understands types of analysis and reads their results.",
+      "Analyses a dataset and extracts insights for decisions.",
+      "Leads analytics projects and chooses tools and methodologies."
+     ]
+    },
+    {
+     "n": "تصوير البيانات والمعلومات",
+     "s": "تصوير البيانات",
+     "tag": "اختياري",
+     "def": "عرض البيانات بصريًا عرضًا دقيقًا وجميلًا، مبنيًا على فهم الإدراك البصري، وسرد قصة البيانات بما يقود إلى قرار.",
+     "k": [
+      "شرح أساسيات الإدراك والإبصار البشري",
+      "إظهار الطرق الفعالة لعرض البيانات الرقمية والأعداد والنسب",
+      "عرض المعلومات بأسلوب مفهوم وكفء وفعال وجمالي، لغرض شرح الأفكار وتحليل البيانات",
+      "استخدام أداة مثل R أو Python لإجراء المعالجة الأساسية للبيانات، كتصفية مجموعات البيانات وتجميعها وتنظيمها",
+      "إنتاج الرسوم باستخدام أداة تصوير البيانات",
+      "تطوير التحويلات والنماذج لمواءمة البيانات واستكشافها والتحقق من الافتراضات حولها",
+      "التعبير عن قصة البيانات بسرد مقنع"
+     ],
+     "l": [
+      "ينشئ رسومًا بيانية صحيحة بأدوات جاهزة.",
+      "يصمم لوحات مؤشرات متكاملة ويختار الشكل الأنسب.",
+      "يبني معايير عرض بيانات للمؤسسة ويروي قصصًا تقود القرار."
+     ],
+     "kt": [
+      "فهم (2)",
+      "تحليل (4)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain the fundamentals of human perception and vision",
+      "Demonstrate effective ways of displaying numeric data, counts, and proportions",
+      "Present information in an understandable, efficient, effective, and aesthetic manner, for the purposes of explaining ideas and analyzing data",
+      "Use a tool such as R (or Python) to perform basic data manipulation such as filtering, aggregating, and organizing data sets",
+      "Produce graphics using a visualization tool",
+      "Develop transformations and model to fit, explore, check assumptions about data",
+      "Express the story of the data in a compelling narrative"
+     ],
+     "dp": [
+      "هادف، ذاتي التوجه، مسؤول",
+      "دقيق، مبتكر، ذاتي التوجه",
+      "هادف، ذاتي التوجه، مسؤول",
+      "دقيق، هادف، مبتكر",
+      "دقيق، هادف، مبتكر",
+      "دقيق، مبتكر، ذاتي التوجه",
+      "مبتكر، ذاتي التوجه، هادف"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Data and Information Visualisation",
+     "s_en": "Data Visualisation",
+     "tag_en": "Elective",
+     "def_en": "Presenting data visually, accurately and attractively, based on an understanding of visual perception, and telling the data’s story in a way that leads to a decision.",
+     "l_en": [
+      "Creates correct charts with ready-made tools.",
+      "Designs integrated dashboards and chooses the most suitable form.",
+      "Builds organisational data presentation standards and tells stories that lead decisions."
+     ]
+    }
+   ],
+   "n_en": "Data and Information",
+   "s_en": "Data|and Information",
+   "def_en": "This realm covers the data life cycle: designing and securing databases, analysing data to extract knowledge, and presenting it visually to support decisions. Data is now a strategic asset, and mastering this realm distinguishes the modern specialist."
+  },
+  {
+   "n": "التقنية",
+   "s": "التقنية",
+   "def": "يغطي هذا العالم البنية التقنية التي تعمل عليها الأنظمة: الشبكات والخوادم والسحابة، والأمن السيبراني الذي يحمي هذه البنية، والتقنيات الناشئة التي تعيد تشكيلها.",
+   "sub": [
+    {
+     "n": "البنية التحتية لتقنية المعلومات",
+     "s": "البنية التحتية",
+     "tag": "إلزامي",
+     "def": "فهم مكونات البنية التحتية وإدارتها، وبنى الشبكات الطبقية وبروتوكولاتها، ومعماريات الخوادم، ومفاهيم البنية المؤسسية.",
+     "k": [
+      "شرح المفاهيم الرئيسة للبنية التحتية، ومنها كيفية عملها وتحديد وظائفها الحرجة وتخطيطها وإدارتها",
+      "شرح مبادئ معماريات الشبكات الطبقية",
+      "شرح مكونات حلول البنية التحتية لتقنية المعلومات في الخادم والعميل وأجهزة الشبكات السلكية واللاسلكية",
+      "شرح مبادئ برمجيات الشبكات وتهيئتها",
+      "شرح بروتوكولات الشبكات وتهيئتها",
+      "إظهار فهم واضح لمبادئ الأمن المتعلقة بالشبكات",
+      "فحص البنية التحتية لتقنية المعلومات في المنظمات ونقدها",
+      "فحص معمارية الخوادم المادية والسحابية ونقدها",
+      "شرح مفاهيم البنية المؤسسية"
+     ],
+     "l": [
+      "يشرح المكونات والبروتوكولات الأساسية.",
+      "يحلل بنية منظمة ويحدد نقاط ضعفها.",
+      "يقيّم البنية ويصمم مستقبلها بما يخدم الاستراتيجية."
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "فهم (2)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain key infrastructure concepts, including how it functions, how to define critical functions, and how to plan and manage infrastructure",
+      "Explain the principles of layered network architectures",
+      "Explain the components of IT infrastructure solutions from client/server, network hardware, (including wireless and wired)",
+      "Explain the principles of network software and configuration",
+      "Explain network protocols and their configuration",
+      "Illustrate a clear understanding of security principles as they pertain to networks",
+      "Examine and critique IT infrastructure for organizations",
+      "Examine and critique IT server architecture (both physical or cloud-based)",
+      "Explain concepts of Enterprise Architecture"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف، مهني",
+      "ذاتي التوجه، دقيق، مسؤول",
+      "ذاتي التوجه، دقيق، مسؤول",
+      "ذاتي التوجه، مسؤول، مبادر",
+      "ذاتي التوجه، مسؤول، مبادر",
+      "ذاتي التوجه، مهني، مسؤول",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مسؤول، هادف"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "IT Infrastructure",
+     "s_en": "Infrastructure",
+     "tag_en": "Required",
+     "def_en": "Understanding and managing infrastructure components, layered network architectures and protocols, server architectures and enterprise architecture concepts.",
+     "l_en": [
+      "Explains basic components and protocols.",
+      "Analyses an organisation’s architecture and identifies its weaknesses.",
+      "Evaluates the architecture and designs its future to serve the strategy."
+     ]
+    },
+    {
+     "n": "الحوسبة الآمنة",
+     "s": "الحوسبة الآمنة",
+     "tag": "إلزامي",
+     "def": "فهم التشفير، والتحقق من الهوية والصلاحيات وسلامة البيانات، ومتطلبات الأمن في تصميم البرمجيات، وكيف تعمل الهجمات وسبل الحد منها، وإدارة المخاطر، والأنظمة والمعايير الأمنية.",
+     "k": [
+      "شرح الغرض من التشفير وكيفية استخدامه في اتصالات البيانات",
+      "وصف مفاهيم المصادقة والتفويض والتحكم في الوصول وسلامة البيانات، ودورها في تعزيز أمن البيانات",
+      "شرح المتطلبات الأمنية المهمة في أثناء تصميم البرمجيات",
+      "تحليل مفاهيم التعريف والمصادقة وتفويض الوصول في سياق حماية الأفراد والأجهزة",
+      "تحليل أهمية الخصوصية والأمن في وسائل التواصل الاجتماعي",
+      "توضيح آلية عمل الهجمات السيبرانية، وطرق تجنبها، ومواجهة عواقبها الضارة",
+      "وصف أساليب إدارة المخاطر لتحديد عوامل الخطر على الأصول المعلوماتية وترتيب أولوياتها، وكيفية تقييم المخاطر",
+      "توضيح أنواع الأنظمة واللوائح والمعايير الأمنية التي تعمل المنظمة في إطارها"
+     ],
+     "l": [
+      "يعرف المبادئ الأمنية ويلتزم بها في عمله.",
+      "يحلل التهديدات ويطبق الضوابط المناسبة.",
+      "يصمم منظومة أمنية متوافقة مع الضوابط الوطنية."
+     ],
+     "kt": [
+      "فهم (2)",
+      "فهم (2)",
+      "فهم (2)",
+      "تحليل (4)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain the purpose of cryptography and how it can be used in data communications",
+      "Describe the concepts of authentication, authorization, access control, and data integrity and how it helps to enhance data security",
+      "Explain the security requirements that are important during software design",
+      "Analyze the concepts of identification, authentication, and access authorization in the context of protecting people and devices",
+      "Analyze the importance of social media privacy and security",
+      "Illustrate how cyberattacks work, how to avoid them and how to counteract their malicious consequences",
+      "Describe risk management techniques to identify and prioritize risk factors for information assets and how risk is assessed",
+      "Illustrate the types of security laws, regulations, and standards within which an organization operates"
+     ],
+     "dp": [
+      "مسؤول، هادف، ذاتي التوجه",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مسؤول، مهني",
+      "ذاتي التوجه، مسؤول، مهني",
+      "ذاتي التوجه، مسؤول، مهني",
+      "هادف، مبتكر، ذاتي التوجه",
+      "مهني، ذاتي التوجه، مسؤول",
+      "مهني، ذاتي التوجه، مسؤول"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Secure Computing",
+     "s_en": "Secure Computing",
+     "tag_en": "Required",
+     "def_en": "Understanding encryption, authentication, authorisation and data integrity, security requirements in software design, how attacks work and how to mitigate them, risk management, and security regulations and standards.",
+     "l_en": [
+      "Knows security principles and applies them in their work.",
+      "Analyses threats and applies suitable controls.",
+      "Designs a security system compliant with national controls."
+     ]
+    },
+    {
+     "n": "التقنيات الناشئة",
+     "s": "التقنيات الناشئة",
+     "tag": "اختياري",
+     "def": "رصد التقنيات الحالية والناشئة، وتقييمها في ضوء متطلبات الأعمال والأخلاقيات والاستدامة، وتصميم تطبيقها على مشكلة حقيقية.",
+     "k": [
+      "البحث في مجموعة مختارة من التقنيات الحالية والناشئة وتحديدها",
+      "تقييم التقنيات بناءً على طيف من متطلبات الأعمال",
+      "تقديم التوصيات بشأن استخدام التقنيات",
+      "دراسة التقنيات من منظور نظري",
+      "تقييم التقنيات من منظور أخلاقي ومنظور الاستدامة",
+      "تحديد أثر التقنيات في المجتمع والأعمال",
+      "تصميم التقنيات وتطبيقها عمليًا على مشكلة أعمال",
+      "تطبيق التقنيات الناشئة في سيناريو عمل جماعي"
+     ],
+     "l": [
+      "يتابع المستجدات ويشرحها.",
+      "يقيّم تقنية ناشئة لحالة محددة ويوصي بشأنها.",
+      "يقود محفظة تجارب التقنيات الناشئة في المنظمة."
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Research and identify a selection of current and emerging technologies",
+      "Evaluate technologies based on a range of business requirements",
+      "Make recommendations about the usage of technologies",
+      "Investigate technologies through a theoretical lens",
+      "Evaluate technologies from an ethical and sustainability perspective",
+      "Identify the impact of technologies on society and business",
+      "Practically design and apply technologies to a business problem",
+      "Apply emerging technologies in a teamwork scenario"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف، مبتكر",
+      "ذاتي التوجه، هادف، مبتكر",
+      "",
+      "ذاتي التوجه، هادف، مبتكر",
+      "ذاتي التوجه، هادف، مبتكر",
+      "ذاتي التوجه، هادف، مبتكر",
+      "ذاتي التوجه، هادف، مبتكر",
+      "ذاتي التوجه، هادف، مبتكر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Emerging Technologies",
+     "s_en": "Emerging Technologies",
+     "tag_en": "Elective",
+     "def_en": "Tracking current and emerging technologies, evaluating them in light of business requirements, ethics and sustainability, and designing their application to a real problem.",
+     "l_en": [
+      "Follows developments and explains them.",
+      "Evaluates an emerging technology for a specific case and makes a recommendation.",
+      "Leads the organisation’s portfolio of emerging technology experiments."
+     ]
+    }
+   ],
+   "n_en": "Technology",
+   "s_en": "Technology",
+   "def_en": "This realm covers the technical infrastructure on which systems run: networks, servers and the cloud, the cybersecurity that protects this infrastructure, and the emerging technologies that reshape it."
+  },
+  {
+   "n": "التطوير",
+   "s": "تطوير|الأنظمة",
+   "def": "هذا أكبر العوالم: يضم تحليل النظم وتصميمها، والبرمجة، والنموذج الكائني، وتطوير الويب والجوال، وتصميم واجهات المستخدم. يمثل الجانب البنائي الذي يحول المتطلبات إلى برمجيات عاملة.",
+   "sub": [
+    {
+     "n": "تحليل النظم وتصميمها",
+     "s": "تحليل النظم",
+     "tag": "إلزامي",
+     "def": "فهم ماهية النظم وطرق تطويرها، ومراحل دورة حياة تطوير النظم ونماذجها، وأساليب نمذجة البيانات، وأسباب فشل المشاريع وطرق تجنبها.",
+     "k": [
+      "شرح ماهية النظم وكيفية تطويرها",
+      "إظهار مراحل دورة حياة تطوير النظم وأنشطتها",
+      "تحديد نماذج دورة حياة تطوير النظم (الرشيق، والشلالي، وحرف V، والتكراري، والحلزوني، وغيرها)",
+      "العمل بفاعلية في بيئة الفريق",
+      "وصف أساليب نمذجة البيانات",
+      "وصف دور المشاركين في دورة حياة تطوير النظم ومسؤولياتهم",
+      "شرح الأسباب الشائعة لإخفاق المشاريع وطرق تجنبها",
+      "تحديد مفاهيم البنية المؤسسية المرتبطة بمراحل دورة حياة تطوير النظم"
+     ],
+     "l": [
+      "يشارك في جمع المتطلبات وتوثيقها.",
+      "يحلل نظامًا ويصممه كاملًا بالمخططات.",
+      "يقود التحليل في المشاريع الكبيرة ويختار المنهجية."
+     ],
+     "kt": [
+      "فهم (2)",
+      "إبداع (6)",
+      "فهم (2)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "فهم (2)",
+      "تطبيق (3)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain what systems are and how they are developed",
+      "Demonstrate the SDLC phases and activities",
+      "Identify SDLC Models (Agile, Waterfall, V-shaped, iterative, spiral, etc.)",
+      "Work effectively in a team environment",
+      "Describe data modeling techniques",
+      "Describe the role and responsibilities of the participants in the SDLC",
+      "Explain the common ways projects fail and how to avoid these failures",
+      "Identify Enterprise Architecture concepts related to SDLC phases"
+     ],
+     "dp": [
+      "ذاتي التوجه، مسؤول، مبادر",
+      "ذاتي التوجه، مسؤول، دقيق",
+      "ذاتي التوجه، هادف، مسؤول",
+      "متعاون، مرن، مسؤول",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مسؤول، هادف",
+      "ذاتي التوجه، مهني، هادف"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Systems Analysis and Design",
+     "s_en": "Systems Analysis",
+     "tag_en": "Required",
+     "def_en": "Understanding what systems are and how they are developed, the stages and models of the systems development life cycle, data modelling methods, and why projects fail and how to avoid it.",
+     "l_en": [
+      "Takes part in gathering and documenting requirements.",
+      "Analyses and fully designs a system with diagrams.",
+      "Leads analysis in large projects and chooses the methodology."
+     ]
+    },
+    {
+     "n": "تطوير التطبيقات والبرمجة",
+     "s": "البرمجة",
+     "tag": "إلزامي",
+     "def": "تحويل المتطلبات إلى برمجيات: هياكل البيانات، والتحكم، والدوال، والبرمجة الكائنية، وتحليل المتطلبات، وتحديد البنية، والاختبار، والصيانة، والتواصل مع أصحاب العلاقة.",
+     "k": [
+      "تطوير استراتيجيات تخزين البيانات باستخدام أنواع البيانات الأولية في الذاكرة المؤقتة للحاسب",
+      "تطبيق تحويلات البيانات باستخدام عوامل الحساب والإسناد والتبديل",
+      "تطوير التعبيرات الشرطية باستخدام العوامل العلائقية والمنطقية",
+      "التعبير عن حل المشكلات خوارزميًا ببنى التسلسل والاختيار والتكرار",
+      "تجزئة القدرات الخوارزمية والتشغيلية للبرنامج إلى وحدات باستخدام الدوال أو الطرائق أو البرامج الفرعية أو ما يماثلها من بنى التنظيم",
+      "اختيار هياكل البيانات الخطية وغير الخطية الملائمة وتوظيفها لحفظ مجموعات البيانات المترابطة وإدارتها في الذاكرة الدائمة",
+      "توظيف مفاهيم البرمجة الكائنية في تنظيم البرامج وهيكلتها لإدارة السلوك والمفاهيم",
+      "إجراء تحليل منهجي للمتطلبات لتحديد الحقائق الأساسية التي ينتظم بها الجهد البرمجي لحل مشكلة أو بلوغ هدف",
+      "صياغة المتطلبات صياغة رسمية وإيصالها بأسلوب مفهوم لجميع أصحاب المصلحة الذين يحددون نجاح النظام البرمجي",
+      "تحديد معمارية النظام البرمجي بحيث تظهر مكوناته الرئيسة واعتمادياته واضحة مفهومة لكل المشاركين في التصميم والبناء",
+      "تحديد المكونات والمكتبات المساندة التي سيعتمد عليها النظام المصمم والمطور",
+      "تطوير الشيفرة البرمجية التي تجسّد معمارية النظام وتصميمه",
+      "اختبار جميع مكونات الشيفرة المطورة لضمان مطابقتها واتساقها وملاءمتها",
+      "صيانة البرمجيات طوال مدة نشرها واستخدامها بما يستوعب المقاصد والمتطلبات القائمة والجديدة ويحقق الغرض المقصود",
+      "اعتماد منهجية ملائمة لعمليات النظم البرمجية أو تكييفها بحيث تتيح الأفراد والموارد ومتطلبات التصميم وسائر الاعتبارات المتغيرة صحة النظام ونفعه",
+      "إقامة الحوار الملائم بين أصحاب المصلحة واستدامته بما يضمن قدرًا من التواصل وشفافية المعلومات يحفظ جدوى النظام البرمجي"
+     ],
+     "l": [
+      "يكتب برامج صغيرة صحيحة.",
+      "يطور تطبيقًا متكاملًا ويختبره ويوثقه.",
+      "يحدد البنية ويقيّم المكتبات ويقود فريق التطوير."
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Develop data storage strategies using primitive data types in a computer's volatile memory",
+      "Apply data transformations using arithmetic, assignment, and transpositional operators",
+      "Develop predicate expressions using relational and logical operators",
+      "Express algorithmic problem-solving using sequence, selection, and repetition structures",
+      "Modularize the algorithmic and operating capabilities of a program using functions, methods, subroutines, or similar organizing structures",
+      "Select and utilize appropriate linear and non-linear data structures to maintain and manage sets of related data in non-volatile memory",
+      "Utilize Object-Oriented concepts in the organization and structuring of programs for behavior and concept management",
+      "Conduct a systematic requirements analysis to determine the basic facts used to organize the application of programming effort to solve a problem or reach a goal",
+      "Formalize and communicate requirements in a manner that is comprehensible for all stakeholders that will determine the success of the software system",
+      "Specify the software system architecture such that the principal components and dependencies of the system are visible and comprehensible for all involved in shaping the materials of design and construction",
+      "Identify the lateral components and libraries that the designed and developed system will depend on",
+      "Develop the programming code implementation that realizes the system architecture and design",
+      "Test all developed programming code components to ensure fidelity, consistency, and fit",
+      "Maintain software throughout deployment and utilization such that extant or new intentions and requirements are accommodated such that the intended purpose will function",
+      "Adopt, or adapt, an appropriate software systems process methodology such that people, resources, design requirements and other dynamic considerations allow for correctness and utility",
+      "Establish and maintain the appropriate dialog among stakeholders that ensure a degree of communication and information transparency to maintain the viability of the software system"
+     ],
+     "dp": [
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، ذاتي التوجه",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Application Development and Programming",
+     "s_en": "Programming",
+     "tag_en": "Required",
+     "def_en": "Turning requirements into software: data structures, control, functions, object-oriented programming, requirements analysis, architecture definition, testing, maintenance and communication with stakeholders.",
+     "l_en": [
+      "Writes small, correct programs.",
+      "Develops, tests and documents an integrated application.",
+      "Defines the architecture, evaluates libraries and leads the development team."
+     ]
+    },
+    {
+     "n": "النموذج الكائني",
+     "s": "النموذج الكائني",
+     "tag": "اختياري",
+     "def": "تصميم البرمجيات بالكائنات والأصناف: التغليف، والوراثة، والتجريد، وتعدد الأشكال، وأنماط التصميم، ونمذجة الكيانات.",
+     "k": [
+      "تطبيق العناصر الأساسية للكائنات والأصناف",
+      "توظيف أنماط إنشاء الكائنات",
+      "توظيف التواصل وتبادل الرسائل بين الكيانات",
+      "التصميم للتغليف",
+      "التصميم للوراثة وإدارة الاعتماديات",
+      "التصميم للتجريد",
+      "تطبيق تعدد الأشكال",
+      "توظيف أنماط التصميم",
+      "توظيف الكائنات والأصناف في نمذجة الكيانات"
+     ],
+     "l": [
+      "يكتب أصنافًا وكائنات بسيطة.",
+      "يصمم برنامجًا كائنيًا متماسكًا.",
+      "يختار أنماط التصميم ويضع معايير الشيفرة للفريق."
+     ],
+     "kt": [
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Apply fundamental elements of objects and classes",
+      "Utilize instantiation modalities",
+      "Utilize intra-entity communication and messaging",
+      "Design for encapsulation",
+      "Design for inheritance and dependency management",
+      "Design for abstraction",
+      "Apply polymorphism",
+      "Utilize design patterns",
+      "Utilize objects and classes for entity modeling"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Object-oriented Paradigm",
+     "s_en": "Object-oriented Paradigm",
+     "tag_en": "Elective",
+     "def_en": "Designing software with objects and classes: encapsulation, inheritance, abstraction, polymorphism, design patterns and entity modelling.",
+     "l_en": [
+      "Writes simple classes and objects.",
+      "Designs a coherent object-oriented program.",
+      "Chooses design patterns and sets code standards for the team."
+     ]
+    },
+    {
+     "n": "تطوير الويب",
+     "s": "تطوير الويب",
+     "tag": "اختياري",
+     "def": "بناء تطبيقات الويب بواجهتيها الأمامية والخلفية، وفهم بروتوكولات الإنترنت وأنماط التصميم، وتأمين المواقع ونشرها، ومراعاة أنظمة الملكية الفكرية.",
+     "k": [
+      "إظهار فهم عملي للبروتوكولات التي يقوم عليها الإنترنت",
+      "بناء الخوارزمية وتحليلها من حيث الفاعلية والكفاءة",
+      "تطبيق ممارسات التوثيق الجيدة في البرمجة",
+      "إظهار العمل الجماعي ومهارات التعامل في المجموعة والتطوير البرمجي ضمن فريق",
+      "إظهار المهارة في تقنيات تطوير تطبيقات الويب من جهة العميل (الواجهة الأمامية)، ومنها HTML وCSS وJavaScript ومكتباتها",
+      "إظهار المهارة في تقنيات تطوير تطبيقات الويب من جهة الخادم (الواجهة الخلفية) بلغة برمجة خلفية مثل Node/Express وPython/Django",
+      "بناء تطبيق ويب عامل صالح للعرض في ملف الأعمال، يُظهر مهارات الواجهتين الأمامية والخلفية وSQL وأدوات تطوير الويب الحالية وغيرها",
+      "شرح أنماط التصميم المختلفة في الويب مثل MVC وMVVM، ومعرفة مزايا كل منها وعيوبه",
+      "تحليل تخطيطات التصميم المختلفة وشرح مزايا كل منها وعيوبه",
+      "تطبيق التدابير الأمنية للموقع الإلكتروني",
+      "تتبع الأخطاء النحوية والمنطقية وإصلاحها",
+      "شرح أنظمة حقوق النشر على الإنترنت",
+      "نشر الموقع الإلكتروني على خادم استضافة"
+     ],
+     "l": [
+      "يبني صفحات ويب ثابتة.",
+      "يبني تطبيق ويب متكاملًا آمنًا وينشره.",
+      "يصمم بنية منصات ويب كبيرة ويقود تطويرها."
+     ],
+     "kt": [
+      "فهم (2)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "فهم (2)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate an operational understanding of the protocols that enable the Internet",
+      "Create and analyze an algorithm for effectiveness and efficiency",
+      "Implement good documentation practices in programming",
+      "Demonstrate teamwork, interpersonal group skills, and team software development",
+      "Demonstrate skills in client-side (Front-end) web application development technologies including HTML, CSS, JavaScript, and JavaScript libraries",
+      "Demonstrate skills in server-side (back-end) web application development technologies using a back-end programming language (i.e., Node/Express, Python/Django, etc.)",
+      "Create a functioning web application suitable for portfolio presentation including but not limited to skills shown using front-end, back-end, SQL, and current web development tools",
+      "Explain the different internet design patterns (i.e., MVC, MVVM, etc.) and ability to know advantages and disadvantages of each",
+      "Analyze and explain the different design layouts and pros and cons of each",
+      "Implement security measures for a website",
+      "Debug syntactical and logical errors",
+      "Explain the Internet Copyright laws",
+      "Deploy a website to a host server"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف",
+      "ذاتي التوجه، هادف، دقيق",
+      "مبتكر، ذاتي التوجه، مسؤول",
+      "متعاون، مرن، مسؤول",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، مسؤول، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "مبتكر، ذاتي التوجه، مسؤول",
+      "دقيق، ذاتي التوجه، مبتكر",
+      "ذاتي التوجه، مسؤول، مهني",
+      "متعاون، مرن، مسؤول"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Web Development",
+     "s_en": "Web Development",
+     "tag_en": "Elective",
+     "def_en": "Building web applications with their front and back ends, understanding internet protocols and design patterns, securing and deploying sites, and observing intellectual property regulations.",
+     "l_en": [
+      "Builds static web pages.",
+      "Builds and deploys an integrated, secure web application.",
+      "Designs the architecture of large web platforms and leads their development."
+     ]
+    },
+    {
+     "n": "تطوير تطبيقات الجوال",
+     "s": "تطوير الجوال",
+     "tag": "اختياري",
+     "def": "بناء تطبيقات الجوال بإطار حديث، وفهم المنصات وإنترنت الأشياء، وتصميم تجربة المستخدم على الجوال، وتأمين التطبيق ونشره في المتاجر.",
+     "k": [
+      "وصف الأجهزة الممكَّنة بإنترنت الأشياء وصناعة الأجهزة المتنقلة",
+      "بناء الخوارزمية وتحليلها من حيث الفاعلية والكفاءة",
+      "تطبيق ممارسات التوثيق الجيدة في البرمجة",
+      "إظهار العمل الجماعي ومهارات التعامل في المجموعة والتطوير البرمجي ضمن فريق",
+      "توظيف إطار عمل معاصر لتطوير تطبيقات الجوال",
+      "بناء تطبيق جوال عامل صالح للعرض في ملف الأعمال، يُظهر مهارات إدارة قواعد البيانات والتفاعل مع العتاد وواجهات البرمجة والتطوير متعدد المنصات وأدوات تطوير الجوال الحالية وغيرها",
+      "وصف منصات تطوير الجوال المختلفة والتمييز بينها",
+      "إظهار تصميم واجهات مستخدم الجوال وتجربة المستخدم",
+      "تطبيق تدابير الأمن السيبراني لتطبيق الجوال",
+      "شرح تخصيص الذاكرة وإدارتها",
+      "تتبع الأخطاء النحوية والمنطقية وإصلاحها",
+      "شرح أهمية أنظمة حقوق النشر",
+      "تسويق تطبيق الجوال ونشره"
+     ],
+     "l": [
+      "يبني تطبيقًا بسيطًا بإطار جاهز.",
+      "يطور تطبيقًا متكاملًا آمنًا وينشره.",
+      "يقود منتجًا جواليًا كاملًا حتى طرحه في المتاجر."
+     ],
+     "kt": [
+      "فهم (2)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Describe the Internet of Things (IoT) enabled devices and the mobile industry",
+      "Create and analyze an algorithm for effectiveness and efficiency",
+      "Implement good documentation practices in programming",
+      "Demonstrate teamwork, interpersonal group skills, and team software development",
+      "Utilize a contemporary mobile application development framework",
+      "Create a functioning mobile application suitable for portfolio presentation including but not limited to skills shown using database management, hardware interaction, APIs, cross platform development and current mobile development tools",
+      "Describe and distinguish different mobile development platforms",
+      "Demonstrate mobile user interface design and the user experience",
+      "Implement cyber security measures for a mobile application",
+      "Explain memory allocation and management",
+      "Debug syntactical and logical errors",
+      "Explain the importance of Copyright laws",
+      "Market and publish a mobile application"
+     ],
+     "dp": [
+      "هادف، ذاتي التوجه، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "دقيق، هادف، ذاتي التوجه",
+      "متعاون، ذاتي التوجه، مسؤول",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، دقيق، مبتكر",
+      "هادف، ذاتي التوجه، مهني",
+      "دقيق، ذاتي التوجه، مسؤول",
+      "هادف، دقيق، مبتكر",
+      "دقيق، ذاتي التوجه، هادف",
+      "ذاتي التوجه، مسؤول، هادف",
+      "هادف، ذاتي التوجه، دقيق"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Mobile Application Development",
+     "s_en": "Mobile Development",
+     "tag_en": "Elective",
+     "def_en": "Building mobile applications with a modern framework, understanding platforms and the Internet of Things, designing the mobile user experience, and securing the application and publishing it in stores.",
+     "l_en": [
+      "Builds a simple application with a ready-made framework.",
+      "Develops and publishes an integrated, secure application.",
+      "Leads a complete mobile product through to store release."
+     ]
+    },
+    {
+     "n": "تصميم واجهات المستخدم",
+     "s": "واجهات المستخدم",
+     "tag": "اختياري",
+     "def": "تطبيق مبادئ التصميم المتمركز حول المستخدم ومبادئ التفاعل، وتقييم سمات تجربة المستخدم الفعالة.",
+     "k": [
+      "تطبيق مبادئ التصميم المتمحور حول المستخدم",
+      "تطبيق مبادئ التفاعل بين المستخدم والنظام",
+      "تصميم تفاعل فعال للمستخدم مع التطبيق متمحور حوله وبناؤه",
+      "تحديد سمات تجربة المستخدم الفعالة وتقييمها",
+      "تقييم أثر التصميم المتمحور حول المستخدم في تجربة المستخدم"
+     ],
+     "l": [
+      "يعرف المبادئ ويطبقها في نماذج بسيطة.",
+      "يصمم واجهة كاملة ويختبرها مع المستخدمين.",
+      "يبني نظام تصميم ويقود البحث في تجربة المستخدم."
+     ],
+     "kt": [
+      "فهم (2)",
+      "فهم (2)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Apply principles of user-Centered design (UCD)",
+      "Apply user-system interaction principles",
+      "Design and create effective user-centered user interaction with an application",
+      "Identify and evaluate attributes of effective UX",
+      "Evaluate the influence user centered design has on user experience (UX)"
+     ],
+     "dp": [
+      "هادف، مهني، متعاون",
+      "هادف، مهني، متعاون",
+      "هادف، مبتكر، ذاتي التوجه",
+      "هادف، مبتكر، ذاتي التوجه",
+      "هادف، مهني، مبتكر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "User Interface Design",
+     "s_en": "User Interfaces",
+     "tag_en": "Elective",
+     "def_en": "Applying the principles of user-centred design and interaction, and evaluating the attributes of an effective user experience.",
+     "l_en": [
+      "Knows the principles and applies them in simple prototypes.",
+      "Designs a complete interface and tests it with users.",
+      "Builds a design system and leads user experience research."
+     ]
+    }
+   ],
+   "n_en": "Development",
+   "s_en": "Systems|Development",
+   "def_en": "This is the largest realm: it comprises systems analysis and design, programming, the object-oriented paradigm, web and mobile development, and user interface design. It represents the constructive side that turns requirements into working software."
+  },
+  {
+   "n": "المجال المؤسسي",
+   "s": "المجال|المؤسسي",
+   "def": "يربط هذا العالم التقنية بالمنظمة والمجتمع: الأخلاقيات والاستدامة، وإدارة نظم المعلومات واستراتيجيتها، والابتكار الرقمي، وإدارة العمليات. هنا يتحول المختص التقني إلى شريك في القرار المؤسسي.",
+   "sub": [
+    {
+     "n": "أخلاقيات نظم المعلومات واستدامتها وآثارها المجتمعية",
+     "s": "الأخلاقيات والاستدامة",
+     "tag": "إلزامي",
+     "def": "التصرف الأخلاقي في جمع البيانات وتخزينها واستخدامها، وتطبيق الفلسفات الأخلاقية ومواثيق الممارسة، وفهم الاستدامة في النظم والعمليات على مستوى الفرد والمنظمة والمجتمع.",
+     "k": [
+      "إظهار السلوك الأخلاقي في أثناء جمع البيانات",
+      "تحديد القضايا الأخلاقية المحيطة بتخزين البيانات واستخدامها",
+      "فحص الفلسفات الأخلاقية وتطبيقها العملي",
+      "تقييم مدونات السلوك الأخلاقي وآثارها في المجتمع",
+      "تحديد جوانب الاستدامة في النظم والبيانات التكيفية",
+      "تصنيف أصحاب المصلحة الأخلاقيين وأهميتهم لنظم المعلومات",
+      "دراسة العمليات والإجراءات والأداء المستدام لدعم المنظمات",
+      "دراسة العمليات والإجراءات والأداء المستدام لدعم الفرد",
+      "دراسة العمليات والإجراءات والأداء المستدام لدعم المجتمع عامة"
+     ],
+     "l": [
+      "يلتزم بالمواثيق ويتعرف على القضايا الواضحة.",
+      "يحلل الأبعاد الأخلاقية لمشروع ويقترح معالجتها.",
+      "يضع سياسات أخلاقية واستدامة للمنظمة."
+     ],
+     "kt": [
+      "فهم (2)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Demonstrate ethical behavior during data collection",
+      "Identify the moral issues that surround the storage and usage of data",
+      "Examine ethical philosophies and their practical application",
+      "Evaluate ethical codes of practice and their implications for society",
+      "Identify aspects of sustainability and adaptive systems and data",
+      "Categorize ethical stakeholders and their importance to Information Systems",
+      "Investigate sustainable processes, actions, and performance to support organizations",
+      "Investigate sustainable processes, actions, and performance to support the individual",
+      "Investigate sustainable processes, actions, and performance to support society at large"
+     ],
+     "dp": [
+      "مهني، مسؤول، مبادر",
+      "مهني، مسؤول، مبادر",
+      "مهني، مسؤول، مبادر",
+      "مهني، مسؤول، مبادر",
+      "مسؤول، هادف، مهني",
+      "مهني، مسؤول، شغوف",
+      "مسؤول، مهني، مبادر",
+      "مسؤول، مهني، مبادر",
+      "مسؤول، مهني، مبادر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "IS Ethics, Sustainability, Use and Societal Impact",
+     "s_en": "Ethics and Sustainability",
+     "tag_en": "Required",
+     "def_en": "Acting ethically in collecting, storing and using data, applying ethical philosophies and codes of practice, and understanding sustainability in systems and processes at individual, organisational and societal levels.",
+     "l_en": [
+      "Observes codes of practice and recognises clear issues.",
+      "Analyses the ethical dimensions of a project and proposes how to address them.",
+      "Sets ethics and sustainability policies for the organisation."
+     ]
+    },
+    {
+     "n": "إدارة نظم المعلومات واستراتيجيتها",
+     "s": "الإدارة والاستراتيجية",
+     "tag": "إلزامي",
+     "def": "إدارة وظيفة نظم المعلومات في المنظمة: كفاءة تقديم الخدمة، وحوكمة قرارات التقنية، والخطط الاستراتيجية، والامتثال، والمخاطر، والمشتريات، وتطوير الكفاءات.",
+     "k": [
+      "تطبيق المهارات الإدارية المهنية في تصميم وحدة نظم معلومات فعالة وإدارتها",
+      "ضمان الكفاءة والفاعلية التشغيلية في تقديم خدمات المعلومات المؤسسية",
+      "إدارة موارد المعلومات بالتنسيق مع الإدارة التنفيذية",
+      "إنشاء آليات الإشراف التي تقيّم بها المنظمة تقنية المعلومات وتوجهها وترصدها وإدارة هذه الآليات، بما في ذلك إدارة صلاحيات القرار وممارسات اتخاذ القرار في تقنية المعلومات المؤسسية",
+      "تنفيذ الخطط الاستراتيجية المعدّة لتقديم نظم المعلومات المؤسسية واستخدامها",
+      "ضمان امتثال نظم المعلومات المؤسسية للسياسات والأنظمة واللوائح السارية",
+      "إدارة المخاطر المؤسسية وإعداد خطط الحد منها",
+      "وضع سياسات مشتريات تقنية المعلومات، وفهم عقودها والتفاوض عليها",
+      "إعداد خطط تطوير القوى العاملة وتدريبها واستقطاب المواهب والاحتفاظ بالموظفين",
+      "تطبيق أطر إدارة الخدمات الرائدة مثل ITIL وCMMI",
+      "تحديد أطر الحوكمة الشائعة مثل COBIT وTOGAF لمواءمة نظم المعلومات مع متطلبات المنظمة"
+     ],
+     "l": [
+      "يفهم وظيفة نظم المعلومات وحوكمتها.",
+      "يدير خدمات ومشتريات ومخاطر وحدة تقنية.",
+      "يقود استراتيجية التقنية المؤسسية ويوائمها مع الأعمال."
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Apply professional managerial skills to design and manage an effective IS organization",
+      "Ensure operational efficiency and effectiveness in service delivery of organizational information",
+      "Manage the information resources in coordination with line management",
+      "Create and manage the oversight mechanisms by which an organization evaluates, directs, and monitors organizational information technology, managing decision rights and organizational information technology decision-making practices",
+      "Implement strategic plans that have been created for the delivery and use of organizational information systems",
+      "Ensure organizational information systems comply with policies, applicable laws and regulations",
+      "Manage organizational risk and develop risk mitigation plans",
+      "Create IT procurement policies and understand and negotiate IT contracts",
+      "Develop plans for workforce development, training, talent acquisition, and employee retention",
+      "Apply leading service management frameworks, such as ITIL and CMMI",
+      "Identify commonly used governance frameworks, such as COBIT and TOGAF, to align information systems with organizational requirements"
+     ],
+     "dp": [
+      "متعاون، مهني، ذاتي التوجه",
+      "مهني، متعاون، مسؤول",
+      "متعاون، مرن، مسؤول",
+      "مهني، مبادر، متعاون",
+      "مهني، متعاون، ذاتي التوجه",
+      "مهني، متعاون، مسؤول",
+      "مهني، هادف، مبادر",
+      "مهني، متعاون، مسؤول",
+      "مهني، متعاون، مسؤول",
+      "مهني، مبتكر، ذاتي التوجه",
+      "مهني، متعاون، مسؤول"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "IS Management and Strategy",
+     "s_en": "Management and Strategy",
+     "tag_en": "Required",
+     "def_en": "Managing the information systems function in the organisation: efficient service delivery, governance of technology decisions, strategic plans, compliance, risk, procurement and capability development.",
+     "l_en": [
+      "Understands the IS function and its governance.",
+      "Manages the services, procurement and risks of a technology unit.",
+      "Leads enterprise technology strategy and aligns it with the business."
+     ]
+    },
+    {
+     "n": "الابتكار الرقمي",
+     "s": "الابتكار الرقمي",
+     "tag": "اختياري",
+     "def": "توظيف التقنيات الرقمية لابتكار منتجات وخدمات ونماذج أعمال جديدة، وفهم ديناميكيات التحول الرقمي في المنظمات.",
+     "k": [
+      "بيان المزايا الفريدة التي قد يقدمها تطبيق تقنية ناشئة والتأمل الناقد فيها",
+      "إظهار المعرفة بدور تقنيات الأعمال الرقمية في المجالين الاجتماعي والمتنقل",
+      "تحديد الخصائص اللازمة للابتكار الرقمي ونقدها",
+      "تحديد فرصة لتطوير نموذج أعمال رقمي جديد والتحقق من صلاحيتها",
+      "تحديد القضايا الرئيسة المتعلقة بالتنفيذ والبنية التحتية وتقييمها",
+      "تحديد الموارد والعمليات والشركاء اللازمين لإنجاز نموذج أعمال رقمي وحشدهم",
+      "إظهار دراسة ابتكار جديد وتطبيقه عمليًا"
+     ],
+     "l": [
+      "يشرح مفاهيم الابتكار والتحول الرقمي.",
+      "يطور فكرة رقمية ويختبرها.",
+      "يقود برنامج ابتكار رقمي مؤسسي."
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "إبداع (6)",
+      "إبداع (6)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Articulate and critically reflect on the unique features that an application of emerging technology may offer",
+      "Demonstrate knowledge of the role of digital business technologies in social and mobile domains",
+      "Identify and critique characteristics necessary for digital innovation",
+      "Identify and validate an opportunity to develop a new digital business model",
+      "Identify and evaluate key issues related to implementation and infrastructure issues",
+      "Identify and assemble the required resources, processes, and partners to bring a digital business model to fruition",
+      "Practically demonstrate the investigation and application of a new innovation"
+     ],
+     "dp": [
+      "مبتكر، ذاتي التوجه، هادف",
+      "ذاتي التوجه، هادف، مبتكر",
+      "مبتكر، ذاتي التوجه، هادف",
+      "مبتكر، ذاتي التوجه، هادف",
+      "مبتكر، ذاتي التوجه، هادف",
+      "مبتكر، ذاتي التوجه، هادف",
+      "مبتكر، ذاتي التوجه، هادف"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Digital Innovation",
+     "s_en": "Digital Innovation",
+     "tag_en": "Elective",
+     "def_en": "Using digital technologies to create new products, services and business models, and understanding the dynamics of digital transformation in organisations.",
+     "l_en": [
+      "Explains the concepts of innovation and digital transformation.",
+      "Develops and tests a digital idea.",
+      "Leads an organisational digital innovation programme."
+     ]
+    },
+    {
+     "n": "إدارة العمليات",
+     "s": "إدارة العمليات",
+     "tag": "اختياري",
+     "def": "نمذجة عمليات الأعمال وتحليلها وتحسينها وأتمتتها، وربطها بالأنظمة التي تدعمها.",
+     "k": [
+      "شرح خصائص العملية والمنظورات المختلفة لنموذج العملية",
+      "استخدام أداة لإدارة عمليات الأعمال في تصميم نماذج العمليات وتنفيذها",
+      "اختيار أساليب اكتشاف العمليات الملائمة لسيناريوهات الأعمال المختلفة",
+      "تصميم معمارية العمليات",
+      "تحليل عملية الأعمال بوضعها الراهن بالأساليب الملائمة",
+      "استخدام أساليب تحسين العمليات وتنفيذ العمليات بوضعها المستهدف، بإزالة الاختناقات وتحسين العملية الراهنة وابتكارها",
+      "تقييم الأساليب والأدوات الداعمة لتخطيط عمليات الأعمال وتصميمها وتحليلها وتشغيلها ورصدها"
+     ],
+     "l": [
+      "يرسم العمليات الحالية.",
+      "يحلل العمليات ويعيد تصميمها.",
+      "يقود برنامج إدارة عمليات على مستوى المنظمة."
+     ],
+     "kt": [
+      "فهم (2)",
+      "تطبيق (3)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تحليل (4)",
+      "فهم (2)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain the characteristics of a process and the different perspectives of a process model",
+      "Use a BPM tool to design and implement business process models",
+      "Choose appropriate process discovery techniques for different business scenarios",
+      "Design a Process Architecture",
+      "Analyze an AS-IS business process using appropriate techniques",
+      "Use process improvement methods and implement TO-BE processes by eliminating the bottlenecks, enhancing, and innovating the AS-IS process",
+      "Evaluate techniques and tools that support the planning, design, analysis, operation, and monitoring of business processes"
+     ],
+     "dp": [
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، هادف، دقيق",
+      "ذاتي التوجه، دقيق، مبتكر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Process Management",
+     "s_en": "Process Management",
+     "tag_en": "Elective",
+     "def_en": "Modelling, analysing, improving and automating business processes and linking them to the systems that support them.",
+     "l_en": [
+      "Maps current processes.",
+      "Analyses and redesigns processes.",
+      "Leads an organisation-wide process management programme."
+     ]
+    }
+   ],
+   "n_en": "Organisational Domain",
+   "s_en": "Organisational|Domain",
+   "def_en": "This realm connects technology to the organisation and society: ethics and sustainability, IS management and strategy, digital innovation and process management. Here the technical specialist becomes a partner in organisational decisions."
+  },
+  {
+   "n": "التكامل",
+   "s": "التكامل",
+   "def": "يجمع هذا العالم الكفايات كلها في التطبيق: إدارة مشاريع نظم المعلومات، والتجربة العملية التي يطبق فيها المتعلم ما تعلمه في سياق حقيقي.",
+   "sub": [
+    {
+     "n": "إدارة مشاريع نظم المعلومات",
+     "s": "إدارة المشاريع",
+     "tag": "إلزامي",
+     "def": "تخطيط مشاريع نظم المعلومات وتنفيذها ومتابعتها وإغلاقها، وإدارة النطاق والوقت والتكلفة والجودة والمخاطر وأصحاب العلاقة، بالمنهجيات التقليدية والرشيقة.",
+     "k": [
+      "شرح المفاهيم والمصطلحات الأساسية في إدارة المشاريع",
+      "استخدام أدوات إدارة التكامل وأساليبها وعملياتها",
+      "استخدام أدوات إدارة النطاق وأساليبها وعملياتها",
+      "إعداد التقديرات وتتبع الوقت بالأدوات والأساليب والعمليات الملائمة",
+      "إعداد التقديرات وتتبع التكلفة بالأدوات والأساليب والعمليات الملائمة",
+      "توظيف عملية ضبط التغيير لحفظ الجودة وضبطها",
+      "تطبيق أدوات إدارة الموارد البشرية وأساليبها وعملياتها",
+      "تحديد خطة إدارة الاتصال وتنفيذها",
+      "التنبؤ بمخاطر المشروع وإدارتها بالأدوات والأساليب والعمليات",
+      "تعريف إدارة المشتريات وشرحها",
+      "تحديد أصحاب المصلحة وإدارتهم عبر مراحل المشروع",
+      "توظيف الأدوات والأساليب والعمليات لإدارة أداء المشروع",
+      "تطبيق مبادئ الإدارة الرشيقة للمشاريع وأساليبها في الممارسة",
+      "تطبيق عملية التطوير بمنهجية سكرم",
+      "اختيار منهجية إدارة المشروع الملائمة بناءً على خصائصه"
+     ],
+     "l": [
+      "يشارك في فريق مشروع ويفهم أدواته.",
+      "يدير مشروعًا متوسطًا كاملًا حتى إغلاقه.",
+      "يدير محفظة مشاريع ويختار المنهجيات."
+     ],
+     "kt": [
+      "فهم (2)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "فهم (2)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Explain basic project management concepts and terms",
+      "Use integration management tools, techniques, and processes",
+      "Use scope management tools, techniques, and processes",
+      "Develop estimates and time tracking using appropriate tools, techniques, and processes",
+      "Develop estimates and cost tracking using appropriate tools, techniques, and processes",
+      "Utilize the change control process to maintain and control quality",
+      "Implement human resource management tools, techniques, and processes",
+      "Define and implement a communication management plan",
+      "Predict and manage project risk through the use of tools, techniques, and processes",
+      "Define and explain procurement management",
+      "Identify and manage stakeholders within the phases of a project",
+      "Utilize tools, techniques, and processes to manage project performance",
+      "Apply agile project management principles and methods in practice",
+      "Apply the Scrum development process",
+      "Select an appropriate project management methodology based on project characteristics"
+     ],
+     "dp": [
+      "هادف، مهني، مبادر",
+      "مبادر، مبتكر، ذاتي التوجه",
+      "مبادر، هادف، مهني",
+      "مبادر، مبتكر، ذاتي التوجه",
+      "مبادر، مبتكر، ذاتي التوجه",
+      "مهني، مبادر، دقيق",
+      "مبادر، مبتكر، ذاتي التوجه",
+      "مهني، متعاون، مبادر",
+      "مبادر، هادف، مهني",
+      "مبادر، هادف، مهني",
+      "مهني، مبادر، متعاون",
+      "مبادر، هادف، مهني",
+      "هادف، مهني، مبادر",
+      "هادف، مهني، مبادر",
+      "مبادر، مبتكر، ذاتي التوجه"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "IS Project Management",
+     "s_en": "Project Management",
+     "tag_en": "Required",
+     "def_en": "Planning, executing, monitoring and closing IS projects, and managing scope, time, cost, quality, risk and stakeholders, with traditional and agile methodologies.",
+     "l_en": [
+      "Takes part in a project team and understands its tools.",
+      "Manages a complete medium-sized project through to closure.",
+      "Manages a project portfolio and chooses methodologies."
+     ]
+    },
+    {
+     "n": "التطبيق العملي",
+     "s": "التطبيق العملي",
+     "tag": "إلزامي",
+     "def": "تجربة تكاملية (تدريب ميداني أو مشروع تخرج) يطبق فيها المتعلم كفايات العوالم كلها على مشكلة حقيقية لدى جهة فعلية.",
+     "k": [
+      "تطبيق دورة حياة تطوير النظم",
+      "توظيف منهجية لتطوير النظم والبرمجيات",
+      "توظيف أدوات إدارة العمليات البرمجية",
+      "توظيف أدوات التحكم في إصدارات الشيفرة والموارد",
+      "توظيف أدوات التعاون والتواصل في الفريق",
+      "توظيف أدوات التعاون والتواصل مع العميل",
+      "توظيف أدوات الاختبار (اختبار الوحدة والتكامل والقبول)",
+      "مواءمة مخططات UML ومخططات الكيانات والعلاقات وتصميم الأصناف والكائنات وتوظيفها",
+      "تطبيق المبادئ الكائنية في تصميم النظم والبرمجيات وتنفيذها",
+      "توظيف أدوات الربط الكائني العلائقي",
+      "تطبيق مبادئ تسليم النظم وصيانتها",
+      "توظيف التصميم المسبق لأمن النظام"
+     ],
+     "l": [
+      "يشارك في مشروع حقيقي تحت إشراف.",
+      "يقود جزءًا رئيسًا من مشروع حقيقي.",
+      "يقود مشروعًا متكاملًا ويقدم قيمة موثقة للجهة."
+     ],
+     "kt": [
+      "فهم (2)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "en": [
+      "Apply the SDLC",
+      "Utilize a systems/software development methodology",
+      "Utilize tools for software process management",
+      "Utilize tools for code and resource version control",
+      "Utilize tools for team collaboration and communication",
+      "Utilize tools for client collaboration and communication",
+      "Utilize tools for testing (unit, integration, acceptance)",
+      "Align and utilize UML, ERD, and Class/Object Design",
+      "Apply Object-Oriented principles in system/software design and implementation",
+      "Utilize Object-Relational Mapping tools",
+      "Apply principles of systems delivery and maintenance",
+      "Utilize upfront design for system security"
+     ],
+     "dp": [
+      "مهني، متعاون، مسؤول",
+      "مهني، متعاون، مسؤول",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، متعاون، ذاتي التوجه",
+      "ذاتي التوجه، مهني، مبادر",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "دقيق، ذاتي التوجه، هادف",
+      "هادف، مهني، مبادر"
+     ],
+     "ty": [
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية",
+      "كفاية"
+     ],
+     "n_en": "Practical Application",
+     "s_en": "Practical Application",
+     "tag_en": "Required",
+     "def_en": "An integrative experience (internship or capstone project) in which the learner applies the competencies of all realms to a real problem at an actual organisation.",
+     "l_en": [
+      "Takes part in a real project under supervision.",
+      "Leads a major part of a real project.",
+      "Leads an integrated project and delivers documented value to the organisation."
+     ]
+    }
+   ],
+   "n_en": "Integration",
+   "s_en": "Integration",
+   "def_en": "This realm brings all competencies together in application: IS project management, and the practical experience in which the learner applies what they have learned in a real context."
+  }
+ ],
+ "studies": [
+  {
+   "ref": "Leidig, P., & Salmela, H. (2022). The ACM/AIS IS2020 competency model for undergraduate programs in information systems: A joint ACM/AIS task force report. Communications of the Association for Information Systems, 50. https://doi.org/10.17705/1CAIS.05021",
+   "use": "النسخة المحكّمة المنشورة لنموذج IS2020 بقلم رئيسي فريق إعداده، وهي المرجع العلمي لبنية العوالم الستة والمجالات التسعة عشر المعتمدة في الدائرة.",
+   "use_en": "The peer-reviewed published version of the IS2020 model by the co-chairs of its task force; the scholarly reference for the structure of six realms and nineteen areas adopted in the wheel."
+  },
+  {
+   "ref": "Campion, M. A., Fink, A. A., Ruggeberg, B. J., Carr, L., Phillips, G. M., & Odman, R. B. (2011). Doing competencies well: Best practices in competency modeling. Personnel Psychology, 64(1), 225–262.",
+   "use": "اعتُمدت ممارساته في تنظيم الكفايات وعرضها: صياغة الكفاية بصيغة سلوكية قابلة للملاحظة، وربط كل مستوى إتقان بمؤشرات أداء.",
+   "use_en": "Its practices were adopted in organising and presenting competencies: wording each competency in observable behavioural form, and linking each proficiency level to performance indicators."
+  }
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 178 كفاية منقولة حرفيًا من الملحق الثالث لتقرير IS2020 مع ترجمتها، ومستوى بلوم لكل كفاية محسوب من أزواج المعرفة والمهارة في التقرير، ومعها نزعاتها الرئيسة.",
+ "tab_en": "Information Systems",
+ "t_en": "Information Systems Competency Framework",
+ "c_en": "Information|Systems",
+ "about_en": "This framework describes what an information systems specialist needs to bridge the organisation’s needs and technical solutions: understanding and managing data, building and developing systems, securing the technical infrastructure, and managing information systems strategically. The reference model defines competency as the graduate’s ability to apply knowledge (what they know), skills (how they work) and professional dispositions (why they work and how they behave) to perform a task effectively.",
+ "method_en": "The structure and items are taken from the joint ACM/AIS IS2020 model: six competency realms comprising 19 areas, 10 required and 9 elective. The items in each area are the full list in Appendix 3 of the report, faithfully translated with the original English text. The Bloom level shown for each item is the highest level found in the knowledge–skill pairs linked to it in the report (1 remember, 2 understand, 3 apply, 4 analyse, 5 evaluate, 6 create), and the professional dispositions shown under it are the main dispositions the report assigns to it. The indicators for the three levels in each area are editorial, built on this classification.",
+ "coverageNote_en": "Full: 178 items reproduced verbatim from Appendix 3 of the IS2020 report with their translation; the Bloom level of each item is derived from the report’s knowledge–skill pairs, together with its main dispositions.",
+ "src_en": [
+  "ACM/AIS (2020). IS2020: A Competency Model for Undergraduate Programs in Information Systems",
+  "ACM/AIS (2016). MSIS 2016: Global Competency Model for Graduate Degree Programs in Information Systems"
+ ]
+}

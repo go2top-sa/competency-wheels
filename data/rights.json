@@ -1,0 +1,312 @@
+[
+ {
+  "m": "(NOSF)",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "صفحة «حقوق الملكية الفكرية» في موقع سدايا: لا يجوز نسخ مواد الموقع أو إنشاء أعمال مشتقة منها للجمهور دون موافقة خطية مسبقة من الجهة المشرفة.",
+  "a": "طلب إذن خطي من سدايا قبل النشر العام لبنود دائرتي البيانات والذكاء الاصطناعي المنقولة منه.",
+  "st_en": "Permission required",
+  "b_en": "SDAIA “Intellectual Property Rights” page: site materials may not be copied or used to create derivative works for the public without prior written approval.",
+  "a_en": "Request written permission from SDAIA before public release of the data and AI items taken from it."
+ },
+ {
+  "m": "(NFCRM",
+  "c": "gov",
+  "st": "وثيقة حكومية عامة الإتاحة",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز تبادلها ونشرها في القنوات العامة، وصفحة «مبادئ الاستخدام» في موقع الهيئة خالية من قيد على إعادة النشر.",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة كما تنص الوثيقة.",
+  "st_en": "Public government document",
+  "b_en": "Classified “Public” with TLP: Clear, which allows exchange and publication on public channels; the NCA “Principles of Use” page sets no restriction on republication.",
+  "a_en": "Full attribution and a pointer to the latest version on the NCA site, as the document requires."
+ },
+ {
+  "m": "SCyWF، الإصدار",
+  "c": "gov",
+  "st": "وثيقة حكومية عامة الإتاحة",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear) التي تجيز نشرها في القنوات العامة.",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار في موقع الهيئة.",
+  "st_en": "Public government document",
+  "b_en": "Classified “Public” with TLP: Clear, which allows publication on public channels.",
+  "a_en": "Full attribution and a pointer to the latest version on the NCA site."
+ },
+ {
+  "m": "(SCyWF-CP)",
+  "c": "gov",
+  "st": "وثيقة حكومية عامة الإتاحة",
+  "b": "الوثيقة مصنفة «عام» بإشارة مشاركة «شفاف» (TLP: Clear).",
+  "a": "الإسناد الكامل، والإحالة إلى أحدث إصدار.",
+  "st_en": "Public government document",
+  "b_en": "Classified “Public” with TLP: Clear.",
+  "a_en": "Full attribution and a pointer to the latest version."
+ },
+ {
+  "m": "جامعة الملك خالد",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "«الشروط والأحكام» في موقع الجامعة: استخدام المحتوى لأغراض شخصية ومعلوماتية وغير تجارية، ونسخه بأي وسيلة يتطلب تصريحًا كتابيًا مسبقًا.",
+  "a": "طلب تصريح كتابي من الجامعة لبنود الدليل المنقولة إلى دائرتي القيادة والكفايات الإدارية.",
+  "st_en": "Permission required",
+  "b_en": "KKU “Terms and Conditions”: content is for personal, informational, non-commercial use, and copying it by any means requires prior written authorisation.",
+  "a_en": "Request written authorisation from KKU for the guide items used in the leadership and administrative wheels."
+ },
+ {
+  "m": "جامعة الملك سعود",
+  "c": "quote",
+  "st": "لا ترخيص صريح",
+  "b": "صفحة «حقوق النشر» في موقع الجامعة: المعلومات للأغراض العامة والتعليمية، دون ترخيص صريح بإعادة النشر ودون حظر صريح.",
+  "a": "الاستعمال تعليمي غير تجاري مع الإسناد، ونقل البنود بهذا الحجم يستحسن معه طلب إذن من كلية إدارة الأعمال.",
+  "st_en": "No explicit licence",
+  "b_en": "KSU “Copyright” page: information is provided for general and educational purposes, with neither an explicit reuse licence nor an explicit prohibition.",
+  "a_en": "Educational, non-commercial use with attribution; given the number of items, permission from the College of Business Administration is advisable."
+ },
+ {
+  "m": "هيئة الحكومة الرقمية",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "قسم «حقوق الملكية» في شروط موقع الهيئة: لا يجوز نسخ محتويات البوابة أو استنساخها أو إنشاء أعمال مشتقة منها للجمهور دون موافقة خطية مسبقة من إدارة الهيئة. ووثيقة المعايير مصنفة «عام»، وهي وثيقة تنظيمية ملزمة للجهات الحكومية قد تندرج في «الوثائق الرسمية» المستثناة في المادة الرابعة من نظام حماية حقوق المؤلف.",
+  "a": "طلب موافقة خطية من الهيئة لنقل معايير المحاور الخمسة في الدائرة العاشرة وما نُقل من المنهجية الوطنية للبنية المؤسسية.",
+  "st_en": "Permission required",
+  "b_en": "The “Proprietary rights” section of the DGA site terms: portal content may not be copied, reproduced or used for derivative works for the public without prior written approval. The standards document is classified “Public” and is a binding regulatory document that may fall under the official documents excluded by Article 4 of the Saudi Copyright Law.",
+  "a_en": "Request written approval from DGA for the five axes of standards in the tenth wheel and for the material taken from NORA."
+ },
+ {
+  "m": "وزارة التعليم",
+  "c": "gov",
+  "st": "لا قيد معلن",
+  "b": "«الشروط والأحكام» في بوابة الوزارة لا تتضمن قيدًا على إعادة نشر محتواها، والدليل وثيقة صادرة عن جهة حكومية قد تندرج في «الوثائق الرسمية» المستثناة من الحماية في المادة الرابعة من نظام حماية حقوق المؤلف.",
+  "a": "الإسناد الكامل، ومراعاة أحكام تداول الوثائق الرسمية.",
+  "st_en": "No stated restriction",
+  "b_en": "The Ministry portal’s terms set no restriction on republishing its content; the guide is a government-issued document that may fall under the “official documents” excluded from protection by Article 4 of the Saudi Copyright Law.",
+  "a_en": "Full attribution, observing the rules on circulating official documents."
+ },
+ {
+  "m": "AACSB",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "وثائق معايير الاعتماد الصادرة عن الجمعية تنص على أن نسخ أي جزء من المعايير يتطلب إذنًا كتابيًا من مسؤول الاعتماد.",
+  "a": "البنود المنقولة خمسة، ويُطلب إذن أو تُحوّل إلى وصف بالعبارة الخاصة مع الإسناد.",
+  "st_en": "Permission required",
+  "b_en": "AACSB standards documents state that replicating any portion of the standards requires written permission from AACSB’s accreditation officer.",
+  "a_en": "Five items are reproduced: request permission, or restate them in own words with attribution."
+ },
+ {
+  "m": "IS2020",
+  "c": "edu",
+  "st": "إذن معلن مشروط",
+  "b": "صفحة الحقوق في الوثيقة: يُؤذن باستخدام الإرشادات في تطوير المواد والبرامج التعليمية، وما عدا ذلك يتطلب إذنًا خاصًا.",
+  "a": "الاستخدام الحالي مادة تعليمية غير تجارية، ويُراسل قسم الأذونات في ACM لتأكيد شمول النشر المفتوح.",
+  "st_en": "Conditional stated permission",
+  "b_en": "The document’s rights page grants permission to use the guidelines to develop educational materials and programmes; other uses require specific permission.",
+  "a_en": "Current use is non-commercial educational material; confirm with the ACM Permissions Department that open publication is covered."
+ },
+ {
+  "m": "MSIS 2016",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "إشعار الحقوق في نسخة المجلة (CAIS): النسخ مأذون للاستخدام الشخصي والصفّي دون ربح، وإعادة النشر أو الإتاحة على الخوادم تتطلب إذنًا مسبقًا.",
+  "a": "طلب إذن من مكتب AIS أو ACM لإعادة نشر بنود نظم المعلومات المنقولة منه.",
+  "st_en": "Permission required",
+  "b_en": "Rights notice in the CAIS version: copies for personal or classroom use without profit are permitted; republishing or posting on servers requires prior permission.",
+  "a_en": "Request permission from AIS or ACM to republish the information-systems items taken from it."
+ },
+ {
+  "m": "ASQ",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "صفحة حقوق النشر في موقع ASQ: لا يجوز نسخ مواد ASQ أو نقلها بأي وسيلة دون إذن كتابي، وللإذن نموذج طلب.",
+  "a": "طلب إذن من ASQ لبنود دائرة التميز المنقولة من مجالات المعرفة.",
+  "st_en": "Permission required",
+  "b_en": "ASQ copyright page: ASQ material may not be reproduced or transmitted by any means without written permission; a request form is provided.",
+  "a_en": "Request permission from ASQ for the excellence items taken from the Body of Knowledge."
+ },
+ {
+  "m": "EFQM",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "إشعار الحقوق في منشورات النموذج: لا يجوز نسخه أو نقله بأي وسيلة دون إذن كتابي مسبق أو ترخيص من الناشر.",
+  "a": "النموذج مستعمل مرجعًا لتصنيف النماذج، ولا يُنقل نصه دون إذن.",
+  "st_en": "Permission required",
+  "b_en": "Rights notice in Model publications: no reproduction or transmission by any means without prior written permission or a licence from the publisher.",
+  "a_en": "The Model serves as a classification reference; its text is not reproduced without permission."
+ },
+ {
+  "m": "IAAP",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "مجالات المعرفة تُتاح بعد تسجيل بيانات الزائر، والموقع يحمل حقوق IAAP، ولا ترخيص معلن لإعادة النشر.",
+  "a": "طلب إذن من IAAP لمخرجات الأداء الأربعة عشر المنقولة.",
+  "st_en": "Permission required",
+  "b_en": "The Body of Knowledge is released after the visitor registers details; the site carries IAAP copyright and states no reuse licence.",
+  "a_en": "Request permission from IAAP for the fourteen performance outcomes reproduced."
+ },
+ {
+  "m": "NIST",
+  "c": "pd",
+  "st": "ملك عام",
+  "b": "منشورات NIST عمل للحكومة الأمريكية غير خاضع لحقوق المؤلف في الولايات المتحدة.",
+  "a": "الإسناد الكامل.",
+  "st_en": "Public domain",
+  "b_en": "NIST publications are US Government works not subject to copyright in the United States.",
+  "a_en": "Full attribution."
+ },
+ {
+  "m": "SFIA Foundation",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "الشروط العامة لترخيص SFIA: أي استخدام يتطلب ترخيصًا، وإعادة إنتاجه أو توزيعه بأي شكل ممنوعة ما لم يجزها الترخيص، وترجمته تتطلب إذنًا خاصًا.",
+  "a": "دائرة الحوكمة وجزء من دائرة التميز (75 بندًا) معلّقة على ترخيص من مؤسسة SFIA، وقد أُرجئ ذلك بقرار صاحبة العمل.",
+  "st_en": "Permission required",
+  "b_en": "SFIA General Terms: any use requires a licence; reproduction or distribution in any form is prohibited unless licensed, and translation needs specific permission.",
+  "a_en": "The governance wheel and part of the excellence wheel (75 items) depend on a licence from the SFIA Foundation; deferred by the author’s decision."
+ },
+ {
+  "m": "AI Competency Framework",
+  "c": "open",
+  "st": "ترخيص مفتوح CC BY-SA 3.0 IGO",
+  "b": "الوثيقة منشورة بترخيص المشاع الإبداعي «النسب والمشاركة بالمثل» 3.0 للمنظمات الحكومية الدولية، مع استثناء الصور الموسومة.",
+  "a": "الإسناد، وإتاحة ما يُشتق من نصها بترخيص متوافق مع «المشاركة بالمثل»، فلا يسري عليه قيد «غير تجاري» في ترخيص المبادرة.",
+  "st_en": "Open licence CC BY-SA 3.0 IGO",
+  "b_en": "Published under Creative Commons Attribution-ShareAlike 3.0 IGO, excluding marked images.",
+  "a_en": "Attribution, and release of material derived from its text under a ShareAlike-compatible licence, so the initiative’s NonCommercial term does not apply to it."
+ },
+ {
+  "m": "Broadband Commission",
+  "c": "open",
+  "st": "ترخيص مفتوح CC BY-SA 3.0 IGO",
+  "b": "صفحة الحقوق في التقرير: متاح في الوصول المفتوح بترخيص المشاع الإبداعي «النسب والمشاركة بالمثل» 3.0 للمنظمات الحكومية الدولية.",
+  "a": "الإسناد، وإتاحة الدائرة العاشرة المشتقة منه بترخيص متوافق مع «المشاركة بالمثل».",
+  "st_en": "Open licence CC BY-SA 3.0 IGO",
+  "b_en": "Report rights page: available in Open Access under Creative Commons Attribution-ShareAlike 3.0 IGO.",
+  "a_en": "Attribution, and release of the tenth wheel derived from it under a ShareAlike-compatible licence."
+ },
+ {
+  "m": "Office of Personnel",
+  "c": "pd",
+  "st": "ملك عام",
+  "b": "وثائق مكتب إدارة شؤون الموظفين الأمريكي عمل للحكومة الأمريكية غير خاضع لحقوق المؤلف في الولايات المتحدة.",
+  "a": "الإسناد الكامل.",
+  "st_en": "Public domain",
+  "b_en": "OPM documents are US Government works not subject to copyright in the United States.",
+  "a_en": "Full attribution."
+ },
+ {
+  "m": "Government Digital Service",
+  "c": "open",
+  "st": "ترخيص مفتوح OGL 3.0",
+  "st_en": "Open licence OGL 3.0",
+  "b": "تذييل موقع الإطار: المحتوى كله متاح برخصة الحكومة المفتوحة 3.0 ما لم يُذكر خلاف ذلك، وحقوقه للتاج البريطاني.",
+  "a": "الإسناد بالعبارة التي تشترطها الرخصة، ولا يلزم إذن.",
+  "b_en": "Framework site footer: all content is available under the Open Government Licence v3.0 except where otherwise stated; © Crown copyright.",
+  "a_en": "Attribution in the form the licence requires; no permission needed."
+ },
+ {
+  "m": "Long, D., & Magerko",
+  "c": "quote",
+  "st": "اقتباس محدود",
+  "b": "إشعار ACM في البحث: النسخ مأذون للاستخدام الشخصي والصفّي، وإعادة النشر تتطلب إذنًا.",
+  "a": "أربعة تعريفات منقولة بنصها مع الإسناد، في حدود الاقتباس المشروع (المادة الخامسة عشرة من نظام حماية حقوق المؤلف).",
+  "st_en": "Limited quotation",
+  "b_en": "ACM notice in the paper: copying is permitted for personal or classroom use; republication requires permission.",
+  "a_en": "Four definitions quoted verbatim with attribution, within lawful quotation (Article 15 of the Saudi Copyright Law)."
+ },
+ {
+  "m": "Samimi",
+  "c": "perm",
+  "st": "يلزم إذن",
+  "b": "المقالة منشورة لدى Elsevier بحقوق محفوظة، وبيانات Crossref تخلو من ترخيص مفتوح.",
+  "a": "ثلاثون بندًا منقولة بنصها تتجاوز الاقتباس المعتاد، فيُطلب إذن عبر خدمة الأذونات لدى Elsevier أو تُختصر إلى الشاهد مع الصياغة الخاصة.",
+  "st_en": "Permission required",
+  "b_en": "Published by Elsevier with rights reserved; Crossref metadata carries no open licence.",
+  "a_en": "Thirty verbatim items exceed customary quotation: request permission through Elsevier’s permissions service, or reduce to the evidence quote with own wording."
+ },
+ {
+  "m": "Almalki",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Boal",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Campion",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Fonseca",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Leidig",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Mumford",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Ng, D. T. K.",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Rubin",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ },
+ {
+  "m": "Ylinen",
+  "c": "meth",
+  "st": "مرجع منهجي",
+  "b": "لم يُنقل من نصه بند، واقتصر استعماله على المنهج أو الاستشهاد.",
+  "a": "الإسناد عند الإحالة إليه، ولا يلزم إذن.",
+  "st_en": "Methodological reference",
+  "b_en": "No item reproduces its text; it is used for method or citation only.",
+  "a_en": "Attribution when cited; no permission needed."
+ }
+]

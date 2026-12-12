@@ -1,0 +1,483 @@
+{
+ "id": "gr",
+ "tab": "الحوكمة والمخاطر والامتثال",
+ "t": "إطار كفايات الحوكمة والمخاطر والامتثال",
+ "c": "الحوكمة|والمخاطر|والامتثال",
+ "about": "يرسم هذا الإطار كفايات الحوكمة والمخاطر والامتثال على مستوى المنظمة: وضع أطر الحوكمة ومواءمتها مع الاستراتيجية، وإدارة المخاطر وفق شهية المنظمة لها، وضمان المعلومات، والتدقيق المستقل، والامتثال لتشريعات المعلومات والبيانات، واستمرارية الأعمال. وتقع حوكمة الأمن السيبراني وحوكمة البيانات وحوكمة الذكاء الاصطناعي في دوائرها المتخصصة.",
+ "method": "الدائرة منقولة من إطار المهارات للعصر الرقمي SFIA في إصداره التاسع: ست مهارات من فئة الحوكمة والمخاطر والامتثال، هي الحوكمة (GOVN)، وإدارة المخاطر (BURM)، وضمان المعلومات (INAS)، والتدقيق (AUDT)، وامتثال المعلومات والبيانات (PEDP)، وإدارة استمرارية الأعمال (COPL). وكفايات كل فرع هي الأنشطة المنصوص عليها في إرشادات المهارة بنصها الإنجليزي مع ترجمة أمينة، وتعريف الفرع هو تعريف المهارة. ومستويات الإتقان في كل فرع هي مستويات المسؤولية المعرّفة للمهارة في SFIA، مترجمة ترجمة مختصرة، ويقابل «أساسي» المستوى الرابع، و«متمكن» المستوى الخامس، و«خبير» المستويين السادس والسابع. واستُبعدت مهارات SFIA التي تغطيها دوائر أخرى، وهي أمن المعلومات، وإدارة المعلومات، وضمان الجودة. وعُرّفت المجالات الأربعة صياغةً تجمع مهاراتها، لأن SFIA لا يقسم هذه المهارات إلى مجالات. وفي السياق الوطني يحدد الإطار الوطني لإدارة مخاطر الأمن السيبراني (NFCRM 1:2025) الصادر عن الهيئة الوطنية للأمن السيبراني منهجية من أربع مراحل: التحديد، والتقييم، والمعالجة، والمتابعة، ومصفوفة تقييم للمخاطر من خمسة مستويات للأثر وخمسة للاحتمال، وهي منهجية تُطبَّق بها كفايات إدارة المخاطر في هذه الدائرة.",
+ "levels": [
+  {
+   "n": "أساسي",
+   "d": "يقابل المستوى الرابع في SFIA (التمكين): ينفذ أنشطة متنوعة ومعقدة باستقلال تحت توجيه عام، ويوجه غيره.",
+   "n_en": "Foundational",
+   "d_en": "Corresponds to SFIA level 4 (Enable): performs varied, complex activities independently under general direction and guides others."
+  },
+  {
+   "n": "متمكن",
+   "d": "يقابل المستوى الخامس (الضمان والمشورة): يقدم التوجيه المرجعي في مجاله، ويُسأل عن مخرجات عمل جوهرية.",
+   "n_en": "Proficient",
+   "d_en": "Corresponds to level 5 (Ensure, advise): provides authoritative guidance in their field and is accountable for significant work outcomes."
+  },
+  {
+   "n": "خبير",
+   "d": "يقابل المستويين السادس والسابع (المبادرة والتأثير، ووضع الاستراتيجية): يتخذ القرارات العليا، ويضع السياسات والاستراتيجيات، ويتحمل المساءلة على مستوى المنظمة.",
+   "n_en": "Expert",
+   "d_en": "Corresponds to levels 6 and 7 (Initiate and influence; Set strategy): makes high-level decisions, sets policy and strategy, and is accountable at organisational level."
+  }
+ ],
+ "src": [
+  "SFIA Foundation (2024). SFIA 9: The global skills and competency framework for a digital world، المهارات GOVN وBURM وINAS وAUDT وPEDP وCOPL",
+  "الهيئة الوطنية للأمن السيبراني (2025). الإطار الوطني لإدارة مخاطر الأمن السيبراني (NFCRM 1:2025)، منهجية إدارة المخاطر ومصفوفة تقييمها"
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 41 كفاية منقولة بنصها؛ الأنشطة المنصوص عليها لست مهارات من SFIA 9، مع مستويات المسؤولية المعرّفة لكل مهارة. وتعريفات المجالات الأربعة صياغة.",
+ "d": [
+  {
+   "n": "الحوكمة",
+   "s": "الحوكمة",
+   "def": "وضع أطر صنع القرار والسلطة والمساءلة في المنظمة، ومواءمتها مع استراتيجيتها والتزاماتها.",
+   "sub": [
+    {
+     "n": "الحوكمة",
+     "s": "الحوكمة",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها GOVN، ومستويات المسؤولية المعرّفة لها: 6، 7.",
+     "q": "تعريف أطر صنع القرار وإدارة المخاطر وعلاقات أصحاب المصلحة والامتثال للالتزامات التنظيمية والمؤسسية، وتشغيلها.",
+     "qen": "Defining and operating frameworks for decision-making, risk management, stakeholder relationships and compliance with organisational and regulatory obligations.",
+     "k": [
+      "تعريف منظومة القواعد والممارسات والعمليات التي تتخذ بها المنظمة قراراتها، وتدير علاقات أصحاب المصلحة، وتحدد السلطة المشروعة، وتشغيلها",
+      "دمج إدارة المخاطر في أطر الحوكمة لدعم اتخاذ القرار المستنير",
+      "تحديد طريقة توجيه أنشطة المنظمة وتقييمها ومراقبتها",
+      "تطوير الأطر والسياسات وآليات اتخاذ القرار وعمليات الأعمال والخطط الاستراتيجية والتشغيلية التي تلبي متطلبات أصحاب المصلحة، وتشغيلها",
+      "ضمان المواءمة بين ممارسات الحوكمة واستراتيجية المنظمة",
+      "إنشاء لجان الحوكمة وهياكل رفع التقارير والمحافظة عليها"
+     ],
+     "en": [
+      "defining and operating the system of rules, practices and processes by which an organisation makes decisions, manages stakeholders’ relationships and identifies legitimate authority",
+      "integrating risk management into governance frameworks to support informed decision-making",
+      "determining how to direct, evaluate and monitor an organisation’s activities",
+      "developing and operating strategic and operational frameworks, policies, decision-making, business processes and plans to meet stakeholder requirements",
+      "ensuring alignment between governance practices and organisational strategy",
+      "establishing and maintaining governance committees and reporting structures"
+     ],
+     "kt": [
+      "SFIA GOVN",
+      "SFIA GOVN",
+      "SFIA GOVN",
+      "SFIA GOVN",
+      "SFIA GOVN",
+      "SFIA GOVN"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "لا يعرّف SFIA هذا المستوى لهذه المهارة؛ لأن المهارة تتطلب استقلالًا وتأثيرًا أعلى مما يُتوقع فيه.",
+      "لا يعرّف SFIA هذا المستوى لهذه المهارة؛ لأن المهارة تتطلب استقلالًا وتأثيرًا أعلى مما يُتوقع فيه.",
+      "(المستويان 6 و7) يطبق إطار الحوكمة ويحدد متطلباتها في نطاق مسؤوليته وفق قيم المنظمة وأخلاقياتها وشهيتها للمخاطر، ويقود مراجعات مستقلة لممارسات الحوكمة، ويمثل المنظمة لدى الجهات التنظيمية. وفي أعلى المستويات يوجه تعريف إطار الحوكمة وتطبيقه ومراقبته للوفاء بالالتزامات النظامية والتعاقدية، ويدمج فيه إدارة المخاطر، ويوفر موارده، ويطمئن أصحاب المصلحة إلى قدرة المنظمة على الوفاء بالتزاماتها."
+     ],
+     "n_en": "Governance",
+     "s_en": "Governance",
+     "l_en": [
+      "SFIA does not define this level for this skill, as the skill requires greater autonomy and influence than this level implies.",
+      "SFIA does not define this level for this skill, as the skill requires greater autonomy and influence than this level implies.",
+      "(Levels 6 and 7) Implements the governance framework and sets governance requirements within their area in line with organisational values, ethics and risk appetite; leads independent reviews of governance practice and represents the organisation to regulators. At the highest level, directs the definition, implementation and monitoring of the governance framework to meet statutory and contractual obligations, integrates risk management into it, resources it, and assures stakeholders of the organisation’s ability to meet its obligations."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code GOVN; defined levels of responsibility: 6, 7.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    }
+   ],
+   "n_en": "Governance",
+   "s_en": "Governance",
+   "def_en": "Establishing the organisation’s frameworks for decision-making, authority and accountability, aligned with its strategy and obligations."
+  },
+  {
+   "n": "المخاطر والضمان",
+   "s": "المخاطر|والضمان",
+   "def": "إدارة المخاطر على مستوى المنظمة وفق شهيتها للمخاطر، وضمان حماية المعلومات ونظمها من المخاطر المرتبطة بها.",
+   "sub": [
+    {
+     "n": "إدارة المخاطر",
+     "s": "إدارة المخاطر",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها BURM، ومستويات المسؤولية المعرّفة لها: 2، 3، 4، 5، 6، 7.",
+     "q": "تخطيط عمليات إدارة المخاطر على مستوى المنظمة وتنفيذها، بما يتسق مع استراتيجية المنظمة وأطر حوكمتها.",
+     "qen": "Planning and implementing processes for managing risk across the enterprise, aligned with organisational strategy and governance frameworks.",
+     "k": [
+      "تحديد المخاطر وتصنيفها وترتيب أولوياتها وفق الأثر والاحتمال والمعالجة المطلوبة",
+      "تطوير استراتيجيات إدارة المخاطر المتسقة مع أهداف المنظمة وأطر حوكمتها وتنفيذها",
+      "دمج إدارة المخاطر في عمليات اتخاذ القرار لضمان اتساقها مع شهية المنظمة للمخاطر",
+      "تطوير أهداف المنظمة وأطر حوكمتها وتنفيذها",
+      "إبلاغ أصحاب المصلحة الرئيسيين بالمخاطر وإجراءات معالجتها ورفع التقارير عنها، بما يضمن الشفافية واتخاذ القرار المستنير",
+      "تكييف ممارسات إدارة المخاطر مع التغيرات في البيئة الداخلية للمنظمة وبيئتها الخارجية"
+     ],
+     "en": [
+      "identifying, classifying and prioritising risks based on impact and probability and required mitigation",
+      "developing and implementing risk management strategies that align with organisational goals and governance frameworks",
+      "integrating risk management into decision-making processes to ensure alignment with the organisation’s risk appetite",
+      "developing and implementing organisational goals and governance frameworks",
+      "communicating and reporting on risks and mitigation actions to key stakeholders, ensuring transparency and informed decision-making",
+      "adapting risk management practices to reflect changes in the organisational and external environment"
+     ],
+     "kt": [
+      "SFIA BURM",
+      "SFIA BURM",
+      "SFIA BURM",
+      "SFIA BURM",
+      "SFIA BURM",
+      "SFIA BURM"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) ينفذ أنشطة إدارة المخاطر في وظيفة أو مجال تقني أو مشروع متوسط التعقيد: يحدد المخاطر ونقاط الضعف، ويقيّم أثرها واحتمالها، ويطور استراتيجيات معالجتها، ويرفع تقاريرها.",
+      "(المستوى 5) يخطط أنشطة إدارة مخاطر معقدة وجوهرية وينفذها، ويؤسس عمليات وآليات تقارير متسقة مع أطر الحوكمة، ويقدم المشورة في منهج المنظمة لإدارة المخاطر.",
+      "(المستويان 6 و7) يقود تطبيق عمليات إدارة المخاطر على مستوى المنظمة في سياق مخاطر الأعمال وشهية المنظمة للمخاطر. وفي أعلى المستويات يضع استراتيجية المنظمة لإدارة المخاطر، ويحدد شهيتها للمخاطر ويبلغها، ويوفر الموارد، ويفوض صلاحيات التخطيط والتنفيذ."
+     ],
+     "n_en": "Risk management",
+     "s_en": "Risk management",
+     "l_en": [
+      "(Level 4) Carries out risk management activities within a function, technical area or project of medium complexity: identifies risks and vulnerabilities, assesses their impact and probability, develops mitigation strategies and reports on them.",
+      "(Level 5) Plans and implements complex and substantial risk management activities, establishes processes and reporting aligned with governance frameworks, and advises on the organisation’s approach to risk management.",
+      "(Levels 6 and 7) Leads the organisation-wide application of risk management processes in the context of business risk and risk appetite. At the highest level, sets the organisation’s risk management strategy, defines and communicates its risk appetite, provides resources and delegates authority for planning and implementation."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code BURM; defined levels of responsibility: 2, 3, 4, 5, 6, 7.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    },
+    {
+     "n": "ضمان المعلومات",
+     "s": "ضمان المعلومات",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها INAS، ومستويات المسؤولية المعرّفة لها: 2، 3، 4، 5، 6، 7.",
+     "q": "الحماية من المخاطر المتعلقة باستخدام البيانات ونظم المعلومات وتخزينها ونقلها، وإدارة تلك المخاطر.",
+     "qen": "Protecting against and managing risks related to the use, storage and transmission of data and information systems.",
+     "k": [
+      "إدارة المخاطر بطريقة عملية وفعالة من حيث التكلفة لضمان ثقة أصحاب المصلحة",
+      "الاعتماد والتصديق الرسمي للأنظمة",
+      "تقييم فاعلية ضوابط التشفير",
+      "التقييم والفحص التقني لتحديد فاعلية الضوابط"
+     ],
+     "en": [
+      "management of risk in a pragmatic and cost-effective manner to ensure stakeholder confidence",
+      "formal system certification and accreditation",
+      "assessing the effectiveness of cryptographic controls",
+      "technical assessment and evaluation to determine control effectiveness"
+     ],
+     "kt": [
+      "SFIA INAS",
+      "SFIA INAS",
+      "SFIA INAS",
+      "SFIA INAS"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يجري التقييم التقني والاعتماد للأنظمة المعقدة أو عالية المخاطر، ويحدد تدابير المعالجة الإضافية، ويسهم في تخطيط أنشطة الضمان والاعتماد وتطوير عملياتها.",
+      "(المستوى 5) يفسر سياسات الضمان والأمن ويطبقها لإدارة المخاطر، ويقدم المشورة لضمان الالتزام بمعماريات الضمان واستراتيجياته وسياساته ومعاييره، ويخطط أعمال الضمان والاعتماد في المجالات المعقدة وعبر سلسلة الإمداد.",
+      "(المستويان 6 و7) يطور سياسات ضمان المعلومات ومعاييره، ويسهم في استراتيجيات المنظمة لمواجهة المخاطر المتغيرة، ويقود الالتزام بها. وفي أعلى المستويات يوجه إعداد استراتيجية ضمان المعلومات للمنظمة ومراجعتها، ويضمن الاتساق بين استراتيجيات الأعمال وضمان المعلومات."
+     ],
+     "n_en": "Information assurance",
+     "s_en": "Information assurance",
+     "l_en": [
+      "(Level 4) Performs technical assessment and accreditation of complex or high-risk systems, identifies additional mitigation measures, and contributes to planning assurance and accreditation activities and improving their processes.",
+      "(Level 5) Interprets and applies assurance and security policies to manage risk, advises on compliance with assurance architectures, strategies, policies and standards, and plans assurance and accreditation work in complex areas and across the supply chain.",
+      "(Levels 6 and 7) Develops information assurance policies and standards, contributes to organisational strategies for evolving risks and leads compliance with them. At the highest level, directs the creation and review of the organisation’s information assurance strategy and ensures alignment between business and information assurance strategies."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code INAS; defined levels of responsibility: 2, 3, 4, 5, 6, 7.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    }
+   ],
+   "n_en": "Risk and Assurance",
+   "s_en": "Risk &|Assurance",
+   "def_en": "Managing enterprise risk within the organisation’s risk appetite, and assuring the protection of information and information systems against related risks."
+  },
+  {
+   "n": "التدقيق والامتثال",
+   "s": "التدقيق|والامتثال",
+   "def": "التحقق المستقل من فاعلية الضوابط والعمليات، والامتثال لتشريعات المعلومات والبيانات.",
+   "sub": [
+    {
+     "n": "التدقيق",
+     "s": "التدقيق",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها AUDT، ومستويات المسؤولية المعرّفة لها: 2، 3، 4، 5، 6، 7.",
+     "q": "تقديم تقييمات مستقلة قائمة على المخاطر لفاعلية عمليات المنظمة وضوابطها وبيئة الامتثال فيها.",
+     "qen": "Delivering independent, risk-based assessments of the effectiveness of processes, the controls and the compliance environment of an organisation.",
+     "k": [
+      "تخطيط التقييمات القائمة على المخاطر وتنفيذها",
+      "تقييم فاعلية الضوابط وتدابير الامتثال",
+      "توثيق نتائج التدقيق وتوصياته ورفع تقاريرها",
+      "تقديم الضمان بشأن سلامة العمليات والأنظمة",
+      "التعاون مع الإدارة في تطوير خطط الإجراءات التصحيحية",
+      "إجراء مراجعات المتابعة لضمان تنفيذ التوصيات",
+      "مواكبة الأنظمة والمعايير ذات الصلة"
+     ],
+     "en": [
+      "planning and conducting risk-based assessments",
+      "evaluating the effectiveness of controls and compliance measures",
+      "documenting and reporting audit findings and recommendations",
+      "providing assurance on the integrity of processes and systems",
+      "collaborating with management to develop corrective action plans",
+      "conducting follow-up reviews to ensure implementation of recommendations",
+      "staying current with relevant regulations and industry standards"
+     ],
+     "kt": [
+      "SFIA AUDT",
+      "SFIA AUDT",
+      "SFIA AUDT",
+      "SFIA AUDT",
+      "SFIA AUDT",
+      "SFIA AUDT",
+      "SFIA AUDT"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يسهم في تخطيط التدقيق القائم على المخاطر وتنفيذه، ويحدد المخاطر ويوثقها، ويحدد الأسباب الجذرية للمشكلات، ويجمع أدلة تطبيق الضوابط، ويعد التقارير لأصحاب المصلحة.",
+      "(المستوى 5) يخطط عمليات التدقيق في المجالات المعقدة والمتداخلة وعبر سلسلة الإمداد وينفذها، ويحدد مناهج التحقق، ويعرض نتائج فاعلية الضوابط وكفاءتها على الإدارة، ويقدم المشورة في التدقيق.",
+      "(المستويان 6 و7) يقود برامج التدقيق المعقدة، ويطور سياسات التدقيق ومعاييره، ويضمن موضوعيته وحياده، ويعتمد التقارير الرسمية. وفي أعلى المستويات يوجه تعريف وظيفة التدقيق في المنظمة، ويضع استراتيجيته ودوراته، ويرفع النتائج والتوصيات إلى أعلى مستويات الإدارة."
+     ],
+     "n_en": "Audit",
+     "s_en": "Audit",
+     "l_en": [
+      "(Level 4) Contributes to planning and executing risk-based audits, identifies and documents risks, determines root causes, gathers evidence of control implementation and prepares reports for stakeholders.",
+      "(Level 5) Plans and executes audits in complex, interrelated areas and across the supply chain, determines verification approaches, presents findings on control effectiveness and efficiency to management, and advises on audit.",
+      "(Levels 6 and 7) Leads complex audit programmes, develops audit policies and standards, ensures objectivity and independence, and approves formal reports. At the highest level, directs the definition of the organisation’s audit function, sets its strategy and cycles, and escalates findings and recommendations to the highest levels of management."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code AUDT; defined levels of responsibility: 2, 3, 4, 5, 6, 7.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    },
+    {
+     "n": "امتثال المعلومات والبيانات",
+     "s": "امتثال البيانات",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها PEDP، ومستويات المسؤولية المعرّفة لها: 4، 5، 6.",
+     "q": "تطبيق الامتثال لتشريعات إدارة المعلومات والبيانات وتعزيزه.",
+     "qen": "Implementing and promoting compliance with information and data management legislation.",
+     "k": [
+      "تقديم المشورة المتخصصة في السياسات والإجراءات والحوكمة",
+      "تصميم منتجات وخدمات وأنظمة تراعي الخصوصية وتحترم خصوصية العملاء وتدمج حماية البيانات",
+      "إجراء تقييمات الأثر، وتحديد المخاطر مع تمكين الاستخدام الرشيد للبيانات، ومعالجة مشكلات المنتجات والخدمات",
+      "الاستجابة للحوادث",
+      "متابعة التطورات التشريعية",
+      "بناء نماذج المخاطر وأطرها",
+      "العمل مع المتخصصين في مجالات منها القانون، والعلاقات العامة، والتعلم والتطوير، والمشتريات، والأمن، وإدارة البيانات ومعماريتها"
+     ],
+     "en": [
+      "providing expert advice on policies, procedures and governance",
+      "designing privacy-friendly products, services and systems that respect customer privacy and embed data protection",
+      "performing impact assessments, identify risks whilst enabling prudent use of data and addressing issues with products and services",
+      "responding to incidents",
+      "following legislative developments",
+      "creating risk models and frameworks",
+      "working with subject matter experts in areas such as, but not limited to, legal, public relations, learning and development, procurement, security, data management and architecture"
+     ],
+     "kt": [
+      "SFIA PEDP",
+      "SFIA PEDP",
+      "SFIA PEDP",
+      "SFIA PEDP",
+      "SFIA PEDP",
+      "SFIA PEDP",
+      "SFIA PEDP"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يدعم تطبيق السياسات والمعايير المتعلقة بتشريعات المعلومات والبيانات، ويراقب ضوابط التفويض والتدقيق الداخلي، ويرفع تقارير حالة الضوابط، ويحدد مخاطر استخدام البيانات الخاضعة لتشريعات خاصة.",
+      "(المستوى 5) يسهم في سياسات الامتثال ومعاييره، ويقدم المشورة في تطبيق ضوابط الامتثال في المنتجات والخدمات والأنظمة، ويحقق في الانتهاكات، ويحتفظ بسجل البيانات الخاضعة للتشريعات، ويعد التقارير للجهات المختصة.",
+      "(المستوى 6) يطور استراتيجيات الامتثال لتشريعات المعلومات والبيانات، ويضمن ملاءمة سياساته ومعاييره وتطبيقها الصحيح، ويمثل المنظمة لدى الجهات التنظيمية، ويكون مرجعها في تشريعات المعلومات والبيانات."
+     ],
+     "n_en": "Information and data compliance",
+     "s_en": "Data compliance",
+     "l_en": [
+      "(Level 4) Supports the application of policies and standards for information and data legislation, monitors authorisation and internal audit controls, reports on control status and identifies risks in using data subject to specific legislation.",
+      "(Level 5) Contributes to compliance policies and standards, advises on implementing compliance controls in products, services and systems, investigates breaches, maintains the register of regulated data and prepares reports for the relevant authorities.",
+      "(Level 6) Develops compliance strategies for information and data legislation, ensures policies and standards are appropriate and correctly applied, represents the organisation to regulators and acts as its authority on information and data legislation."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code PEDP; defined levels of responsibility: 4, 5, 6.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    }
+   ],
+   "n_en": "Audit and Compliance",
+   "s_en": "Audit &|Compliance",
+   "def_en": "Independent verification of the effectiveness of controls and processes, and compliance with information and data legislation."
+  },
+  {
+   "n": "استمرارية الأعمال والصمود",
+   "s": "الاستمرارية|والصمود",
+   "def": "ضمان استمرار الوظائف الحرجة واستعادة الخدمات بعد التعطل، وتنمية الصمود المؤسسي.",
+   "sub": [
+    {
+     "n": "إدارة استمرارية الأعمال",
+     "s": "استمرارية الأعمال",
+     "tag": "مهارة SFIA",
+     "def": "مهارة في إطار المهارات للعصر الرقمي SFIA، الإصدار التاسع، رمزها COPL، ومستويات المسؤولية المعرّفة لها: 2، 3، 4، 5، 6.",
+     "q": "تطوير إطار لاستمرارية الأعمال وتطبيقه واختباره.",
+     "qen": "Developing, implementing and testing a business continuity framework.",
+     "k": [
+      "تحديد التهديدات المحتملة وتقييم أثرها في الأعمال",
+      "تطوير الخطط والإجراءات للاستجابة للحوادث",
+      "ضمان استمرار وظائف الأعمال الحرجة بمستوى مخطط من التعطل",
+      "ضمان استعادة مستوى مقبول من الخدمة بعد التعطل",
+      "تنمية الصمود المؤسسي",
+      "ضمان تصميم الاستمرارية في الأنظمة والعمليات وأساليب العمل",
+      "تطبيق ممارسات إدارة الاستمرارية في الخدمات السحابية",
+      "تمكين التسليم والنشر والتكامل المستمر للتطبيقات والبنية التحتية دون أثر سلبي أو تعطيل للخدمة",
+      "التعاون مع الشركاء والموردين الخارجيين لضمان الاستمرارية عبر سلسلة الإمداد",
+      "استخدام التقنيات والأدوات لتعزيز تقييم المخاطر ومراقبتها واتخاذ القرار",
+      "التواصل المنتظم مع الموظفين وتدريبهم على أدوارهم ومسؤولياتهم في أحداث التعطل"
+     ],
+     "en": [
+      "identifying potential threats and assessing their business impact",
+      "developing plans and procedures to respond to an incident",
+      "ensuring critical business functions can continue with a planned level of disruption",
+      "ensuring an acceptable level of service can be restored after a disruption",
+      "developing organisational resilience",
+      "assuring that continuity is being designed into systems, processes and ways of working",
+      "implementing continuity management practices for cloud-based services",
+      "enabling continuous delivery, deployment and integration of applications and infrastructure without adverse impact or disruption to service",
+      "collaborating with external partners and suppliers to ensure continuity across the supply chain",
+      "using technologies and tools for enhanced risk assessment, monitoring and decision-making",
+      "regularly communicating and training staff on their roles and responsibilities during disruptive events"
+     ],
+     "kt": [
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL",
+      "SFIA COPL"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يسهم في تطوير خطط إدارة الاستمرارية، ويحدد أنظمة المعلومات والاتصال الداعمة للعمليات الحرجة، وينسق تحليل أثر الأعمال وتقييم المخاطر وتخطيط خطط الطوارئ واختبارها.",
+      "(المستوى 5) يدير تطوير خطط إدارة الاستمرارية وتطبيقها واختبارها، ويدير العلاقة مع أصحاب الصلاحية على العمليات الحرجة، ويقيّم المخاطر الحرجة ويحدد أولويات التحسين.",
+      "(المستوى 6) يضع استراتيجية إدارة الاستمرارية على مستوى المنظمة، ويحصل على التزام المنظمة وتمويلها ومواردها لها، ويقود تمارينها، ويبلغ سياستها وحوكمتها ونطاقها وأدوارها، ويملك صلاحية القرار فيها ومسؤوليته."
+     ],
+     "n_en": "Business continuity management",
+     "s_en": "Business continuity",
+     "l_en": [
+      "(Level 4) Contributes to developing continuity plans, identifies information and communication systems supporting critical operations, and coordinates business impact analysis, risk assessment and the planning and testing of contingency plans.",
+      "(Level 5) Manages the development, implementation and testing of continuity plans, manages relationships with owners of critical processes, assesses critical risks and prioritises improvements.",
+      "(Level 6) Sets the organisation-wide continuity management strategy, secures commitment, funding and resources for it, leads exercises, communicates its policy, governance, scope and roles, and holds decision authority and accountability for it."
+     ],
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, the Skills Framework for the Information Age, code COPL; defined levels of responsibility: 2, 3, 4, 5, 6.",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ]
+    }
+   ],
+   "n_en": "Business Continuity and Resilience",
+   "s_en": "Continuity &|Resilience",
+   "def_en": "Ensuring critical functions continue and services are restored after disruption, and developing organisational resilience."
+  }
+ ],
+ "t_en": "Governance, Risk and Compliance Competency Framework",
+ "tab_en": "Governance, Risk & Compliance",
+ "c_en": "Governance|Risk &|Compliance",
+ "about_en": "This framework maps organisation-level competencies in governance, risk and compliance: establishing governance frameworks aligned with strategy, managing risk within the organisation’s risk appetite, information assurance, independent audit, compliance with information and data legislation, and business continuity. Cybersecurity, data and AI governance are covered in their dedicated wheels.",
+ "method_en": "This wheel is transcribed from SFIA 9, the Skills Framework for the Information Age: six skills from its governance, risk and compliance category, namely Governance (GOVN), Risk management (BURM), Information assurance (INAS), Audit (AUDT), Information and data compliance (PEDP) and Business continuity management (COPL). The competencies of each branch are the activities listed in the skill’s guidance notes, verbatim, and each branch is defined by the skill’s own definition. Proficiency levels follow the levels of responsibility SFIA defines for each skill, condensed: Foundational corresponds to level 4, Proficient to level 5, and Expert to levels 6 and 7. SFIA skills covered by other wheels (information security, information management and quality assurance) are excluded. The four domains are an editorial grouping, since SFIA does not group these skills into domains. In the national context, the National Framework for Cybersecurity Risk Management (NFCRM 1:2025) issued by the National Cybersecurity Authority sets a four-phase methodology (identification, assessment, treatment and follow-up) and a five-by-five risk assessment matrix through which the risk management competencies of this wheel are applied.",
+ "coverageNote_en": "Complete: 41 competencies transcribed verbatim from the guidance activities of six SFIA 9 skills, with the levels of responsibility defined for each skill. The four domain definitions are editorial.",
+ "src_en": [
+  "SFIA Foundation (2024). SFIA 9: The global skills and competency framework for a digital world, skills GOVN, BURM, INAS, AUDT, PEDP and COPL",
+  "National Cybersecurity Authority (2025). National Framework for Cybersecurity Risk Management (NFCRM 1:2025): risk management methodology and assessment matrix"
+ ]
+}

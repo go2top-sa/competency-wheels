@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دوائر كفايات قيادة التحول الرقمي</title>
+<meta name="claude:search" content="دوائر كفايات قيادة التحول الرقمي المؤسسي: مرجع معرفي مفتوح بالعربية يجمع كفايات قائد التحول الرقمي من أطر وطنية ودولية موثقة عبر عشر دوائر تصنيف تفاعلية: القيادة الاستراتيجية، والكفايات الإدارية، وإدارة الأعمال، والتميز والبنية المؤسسية، والحوكمة والمخاطر والامتثال، ونظم المعلومات، والذكاء الاصطناعي، والبيانات، والأمن السيبراني. لكل دور مستواه: قيادي أو حوكمي أو تنفيذي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap">
+<style>
+/* VOICE: هادئ أكاديمي رسمي
+   IDEA: عجلة الأطر الوطنية للكفايات كما تطبعها الهيئات المهنية، بثلاث حلقات
+   PICTURE: دائرة متناسبة الأقواس، المجال المختار يتسع ويدور نحو لوحة التفاصيل
+   COLOUR and TYPE: عاجي فاتح، زيتوني وتيراكوتا وبرونزي ولافندر؛ Sakkal Majalla ثم Noto Naskh
+   LAYOUT: تبويب للدوائر، العجلة ولوحة التفاصيل، ثم الإطار كاملًا بقائمة مطوية */
+:root{color-scheme:light;--bg:#faf7f1;--card:#fffdf9;--ink:#2b2722;--mute:#6f675c;--rule:#e6dfd2;--acc:#7a6a3f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 "Sakkal Majalla","Noto Naskh Arabic","Amiri",serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#layer{display:flex;gap:6px 10px;justify-content:center;align-items:center;flex-wrap:wrap;max-width:1240px;margin:4px auto 0;padding:0 16px}#layer[hidden]{display:none}.lyl{font-size:14px;color:var(--mute)}.seg2{display:inline-flex;background:#f1ebdf;border-radius:10px;padding:3px}#layer .seg2 button{border:0;background:none;border-radius:8px;min-height:36px;padding:4px 14px;font-size:15px;color:#5b5247}#layer .seg2 button[aria-pressed=true]{background:#fffdf9;color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(60,50,30,.15)}#layer small{flex-basis:100%;text-align:center;color:#7d7366;font-size:13px;line-height:1.6}.tsep{flex:none;align-self:center;font-size:13px;color:var(--mute);padding-inline-start:10px;border-inline-start:1px solid var(--rule);margin-inline-start:4px}nav button.solo{border-style:dashed}nav{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}.lede{max-width:760px;line-height:1.7}.byline{margin:2px 0 6px;font-size:15px;color:#5b5348}.cite{background:#fbf8f2;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;font-size:16px;line-height:1.7}.cite.en{direction:ltr;text-align:left;font-family:Georgia,serif;font-size:14px}footer.own{max-width:1240px;margin:20px auto 30px;padding:12px max(4vw,16px) 0;font-size:14px;color:#6f675c;border-top:1px solid var(--rule)}.tag.lv{border-style:solid;display:inline-block;width:max-content;flex:none;align-self:center;vertical-align:middle}.tag.lv-q{background:#efe6d2;color:#5c4a24;border-color:#c9b98a}.tag.lv-h{background:#e7efe9;color:#2f5a4c;border-color:#a9c5b7}.tag.lv-t{background:#f1ebf3;color:#5b4766;border-color:#c9b5d3}
+
+.kfocus{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;background:#fffdf9;margin:6px 0 12px}
+.kfocus small{color:var(--mute);display:block;margin-bottom:4px}.kfocus h2{font-size:clamp(1.05em,4.6vw,1.35em);line-height:1.6;margin:0 0 8px}
+.kfocus .en{color:var(--mute);font-size:.92em;margin:8px 0 0}
+ol.k li[data-ci]{cursor:pointer;border-radius:8px;transition:background .2s}ol.k li[data-ci]:hover{background:#f6f0e3}
+.shh,.shx{display:none}
+@media(max-width:860px){
+ #panel.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;max-height:36vh;overflow:auto;overscroll-behavior:contain;border-radius:20px 20px 0 0;box-shadow:0 -10px 30px rgba(60,50,30,.18);padding:6px 18px 22px;background:#fffdf9;transition:max-height .35s cubic-bezier(.2,.8,.2,1);animation:sheetin .35s cubic-bezier(.2,.8,.2,1) both}
+ #panel.sheet.full{max-height:86vh}
+ @keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
+ #panel.sheet .shh{display:flex;justify-content:center;position:sticky;top:-6px;background:#fffdf9;padding:8px 0 6px;margin:0 -18px;z-index:2;cursor:pointer}
+ #panel.sheet .shh i{width:42px;height:5px;border-radius:9px;background:#d8cdb6}
+ #panel.sheet .shx{display:block;position:absolute;top:8px;inset-inline-start:12px;z-index:3;border:0;background:transparent;font-size:26px;line-height:1;color:var(--mute);padding:4px 8px}
+ body.hassheet{padding-bottom:38vh}
+}
+@media (prefers-reduced-motion:reduce){#panel.sheet{animation:none;transition:none}}
+.refs h2{margin-top:0}.refs h3{font-size:1.05em;color:var(--acc,#7a5c2e);margin:18px 0 8px}.refs ol{margin:0;padding-inline-start:1.4em}.refs li{margin:0 0 8px;line-height:1.7;overflow-wrap:anywhere}
+header{position:relative}
+html[lang=en] body{font-family:Georgia,"Times New Roman",serif}
+.langbtn{position:absolute;top:14px;inset-inline-end:14px;z-index:6;border:1px solid var(--rule);background:#fffdf9;border-radius:999px;padding:6px 14px;font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+html[lang=ar] .langbtn{font-family:Georgia,serif}
+@media(max-width:860px){.langbtn{position:static;display:block;margin:0 0 4px;margin-inline-start:auto;padding:4px 12px;font-size:14px}}
+.kmeta{display:inline-flex;gap:4px;flex-wrap:wrap;margin-inline-start:6px;vertical-align:middle}
+.kid{font:11px/1.6 ui-monospace,Menlo,monospace;color:#6f675c;background:#f3eee4;border-radius:6px;padding:0 6px;direction:ltr}
+.kty{font-size:12px;color:#5d5340;border:1px solid #e0d6c2;border-radius:999px;padding:0 8px;line-height:1.7}
+.kshr{background:#f6efe0}
+.ev2{display:block;font-size:.88em;color:var(--mute);border-inline-start:3px solid #e0d6c2;padding-inline-start:8px;margin:4px 0}
+.use{display:block;color:var(--mute);font-size:.85em;margin-top:2px}.use a{color:inherit}
+.rt{font-size:12px;border-radius:999px;padding:0 8px;background:#eef3e6;color:#3f5a2a;white-space:nowrap;display:inline-block}.rt.c-perm{background:#f7e9e2;color:#8a3f22}.rt.c-quote,.rt.c-edu{background:#f6efdc;color:#7a5c1e}.rt.c-meth{background:#f1efe9;color:#6f675c}.rt.c-open,.rt.c-pd{background:#e6f0ea;color:#2f5d43}.rb{font-size:12.5px;color:#5d5340;margin-top:3px;line-height:1.6}
+.rtab{width:100%;border-collapse:collapse;font-size:14px}.rtab td{border-bottom:1px solid var(--rule);padding:6px 4px;vertical-align:top}
+.tys{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}.tys li{border:1px solid var(--rule);border-radius:999px;padding:2px 10px;font-size:14px}
+</style>
+<style id="motion">
+.seg{transition:opacity .3s ease,filter .2s ease,transform .25s cubic-bezier(.2,.8,.2,1);transform-box:view-box;transform-origin:0 0}
+svg.hov .seg{opacity:.5}svg.hov .seg.h{opacity:1;filter:saturate(1.15) brightness(1.04);transform:scale(1.025)}
+.hole circle{transition:transform .3s ease}.hole:hover circle{transform:scale(1.04)}
+.ripple{fill:none;stroke:#fffdf9;stroke-width:3;pointer-events:none;animation:rip .6s ease-out forwards}
+@keyframes rip{from{r:4;opacity:.9}to{r:60;opacity:0}}
+#tip{position:fixed;z-index:50;pointer-events:none;background:#fffdf9;border:1px solid var(--rule);border-radius:10px;padding:6px 10px;box-shadow:0 6px 18px rgba(60,50,30,.14);font-size:15px;max-width:260px;line-height:1.5;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s}
+#tip.on{opacity:1;transform:none}#tip small{display:block;color:var(--mute);font-size:13px}
+.enter>*{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+.enter>*:nth-child(2){animation-delay:.04s}.enter>*:nth-child(3){animation-delay:.08s}.enter>*:nth-child(4){animation-delay:.12s}.enter>*:nth-child(5){animation-delay:.16s}.enter>*:nth-child(n+6){animation-delay:.2s}
+.enter ol.k li,.enter .dl button,.enter .subcard{animation:rise .4s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.12s + var(--i,0)*.035s)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+button{transition:background .2s,box-shadow .2s,transform .12s}button:active{transform:scale(.97)}
+.dl button:hover,.subcard:hover{box-shadow:0 4px 14px rgba(60,50,30,.10)}.subcard{transition:box-shadow .2s}
+nav button[aria-selected=true]{transition:background .3s,border-color .3s}
+.selbar{transition:opacity .25s}.selbar.fl{animation:rise .35s ease both}
+.rv{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+#about details>div{animation:rise .35s ease both}
+@media (prefers-reduced-motion:reduce){.enter>*,.enter ol.k li,.enter .dl button,.enter .subcard,.rv,.ripple{animation:none!important}.seg{transition:none}}
+.seg:focus{outline:none}.seg:focus-visible{outline:none;stroke:#2b2722;stroke-width:2}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px max(4vw,16px) 6px;max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.lede{margin:0;color:var(--mute);font-size:17px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(4vw,16px) 10px;max-width:1240px;margin:auto;scrollbar-width:thin}
+nav button{flex:none;min-height:44px;padding:6px 16px;border:1px solid var(--rule);background:var(--card);border-radius:22px;font-size:17px;white-space:nowrap}
+nav button[aria-selected=true]{background:#efe6cf;color:var(--ink);border-color:#b9a56f;font-weight:700}
+</style>
+<header>
+  <button type="button" id="langBtn" class="langbtn" lang="en">English</button>
+  <h1 id="h1">دوائر كفايات قيادة التحول الرقمي</h1>
+  <p class="byline" id="byline">مبادرة معرفية مفتوحة | إعداد: حنين الزكري | الإصدار 1.1 | ديسمبر 2026</p>
+  <p class="lede" id="lede">مرجع معرفي مفتوح لكفايات من يقود التحول الرقمي في المؤسسات، مبني على أطر وطنية ودولية موثقة، عبر عشر دوائر تصنيف متكاملة.</p>
+</header>
+<nav id="tabs" role="tablist" aria-label="الدوائر"></nav>
+<div id="layer" role="group" aria-label="طبقة العرض"><div class="seg2"><button type="button" data-l="lead" aria-pressed="true">الأدوار القيادية والحوكمية</button><button type="button" data-l="exec" aria-pressed="false">الأدوار التنفيذية</button></div></div>
+
+<style>
+main{max-width:1280px;margin:auto;padding:6px max(3vw,12px) 24px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.wheelbox{position:sticky;top:10px;z-index:3}
+.selbar{margin:6px auto 0;max-width:660px;text-align:center;font-size:17px;line-height:1.4;min-height:26px;color:var(--ink)}
+.selbar small{display:block;color:var(--mute);font-size:14px}
+.views{display:flex;gap:6px;background:#f1ece1;border-radius:12px;padding:4px;margin-bottom:12px}
+.views button{flex:1;min-height:42px;border:0;background:none;border-radius:9px;font-size:16px;color:var(--mute)}
+.views button[aria-selected=true]{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 2px rgba(60,40,10,.12)}
+.pane[hidden]{display:none}
+.rightcol{min-width:0}
+details.fold{border:1px solid var(--rule);border-radius:10px;background:#fff;margin:8px 0}
+details.fold summary{cursor:pointer;padding:8px 14px;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:var(--acc);list-style:none}
+details.fold summary::-webkit-details-marker{display:none}details.fold summary::after{content:'+';color:var(--mute)}details.fold[open] summary::after{content:'−'}
+details.fold>div{padding:0 14px 12px}
+.wheel{position:relative;aspect-ratio:1;width:100%;max-width:min(720px,calc(100vh - 40px));margin-inline:auto}
+.wheel svg{width:100%;height:100%;display:block;overflow:visible;touch-action:manipulation}
+.seg{cursor:pointer;stroke:#fffdf9;stroke-width:.8;transition:opacity .25s}
+.seg.dim{opacity:.42}.seg.quiet{opacity:.28;stroke-width:.3}.seg.quiet.dim{opacity:.14}.seg.sel{stroke:var(--ink);stroke-width:1.6}
+.seg:hover{filter:brightness(.95)}
+.lbl{pointer-events:none;font-family:"Sakkal Majalla","Noto Naskh Arabic",serif;fill:#2b2722}
+.lbl.dom{fill:#fff;font-weight:700;paint-order:stroke;stroke:rgba(40,30,15,.18);stroke-width:1.2px}.lbl.sub{font-weight:600}
+#labels{transition:opacity .45s ease .05s}#labels.hide{opacity:0;transition:none}
+.hole{cursor:pointer}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:20px 24px;min-height:420px}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px;font-size:15px;color:var(--mute);margin-bottom:6px}
+.crumbs button{border:0;background:none;padding:0;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.panel h2{font-size:28px;line-height:1.25;margin:0 0 8px;text-wrap:balance}
+.panel h3{font-size:21px;margin:22px 0 6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.panel h4,.fw h4{font-size:18px;margin:16px 0 6px;color:var(--acc)}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.panel p{margin:0 0 10px}
+.tag{font-size:13px;font-weight:600;border:1px solid var(--rule);border-radius:12px;padding:0 10px;color:var(--mute);white-space:nowrap}
+ol.k{margin:0;padding-inline-start:24px}ol.k li{margin-bottom:6px;padding:1px 6px;border-radius:6px}
+ol.k li.on{background:#f1e8cf}
+.ktag{font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:10px;padding:0 7px;margin-inline-start:6px;white-space:nowrap;unicode-bidi:plaintext}
+.en{display:block;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:#6d6457;line-height:1.5;margin-top:2px;text-align:left}
+.en[lang=ar]{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",serif;font-size:14px}
+.dp{display:block;font-size:14px;color:var(--mute)}
+.ev{font-size:16px;background:#f7f3ea;border-radius:8px;padding:6px 10px}
+.kd{font-size:12px;color:#9a5a3c;border:1px dashed #d9b9a8;border-radius:10px;padding:0 7px;margin-inline-start:6px;white-space:nowrap}
+.cov{border-radius:10px;padding:10px 14px;margin:8px 0 12px;font-size:16px;border:1px solid}
+.cov b{display:block}.cov.full{background:#eef3e4;border-color:#c9d6b0}.cov.mixed{background:#f6efdc;border-color:#e2d2a6}.cov.partial{background:#f8e9e2;border-color:#e6c4b4}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 14px}
+.stat{border:1px solid var(--rule);border-radius:10px;padding:6px 14px;text-align:center}
+.stat b{display:block;font-size:26px;line-height:1.1}.stat span{font-size:14px;color:var(--mute)}
+.lv{display:grid;gap:8px;margin-top:6px}
+.lv div{border:1px solid var(--rule);border-inline-start:5px solid var(--c);border-radius:10px;padding:8px 12px;background:#fff}
+.lv b{display:block;font-size:17px}.lv small{color:var(--mute);font-size:14px;display:block;line-height:1.5}
+.dl{display:grid;gap:8px}
+.dl button{display:flex;gap:10px;align-items:center;justify-content:space-between;text-align:start;min-height:44px;padding:8px 12px;border:1px solid var(--rule);background:#fff;border-radius:10px}
+.dl small{color:var(--mute);white-space:nowrap}
+.subcard{border-top:1px solid var(--rule);padding-top:4px}
+.more{border:1px solid var(--rule);background:#fff;border-radius:10px;min-height:40px;padding:4px 14px;font-size:16px;margin-top:4px}
+.refs{font-size:15px}.refs li{margin-bottom:10px}.refs cite{font-style:normal;display:block;direction:ltr;text-align:left;font-family:Georgia,serif;font-size:14px;color:var(--ink)}
+.refs cite.ar{direction:rtl;text-align:right;font-family:inherit;font-size:15px}
+.refs span{color:var(--mute);display:block}
+.src{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);margin-top:18px;padding-top:10px}
+.src ul{margin:4px 0 0;padding-inline-start:18px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tools button{min-height:44px;padding:6px 14px;border:1px solid var(--rule);background:#fff;border-radius:10px;font-size:16px}
+.hint{font-size:14px;color:var(--mute);text-align:center;margin-top:6px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:10px}.wheelbox{position:static;padding:6px 0 8px}.wheel{width:min(100%,58vh)}.hint{display:none}.panel{min-height:0;padding:16px}.fw{padding:0}}
+</style>
+<style>
+.fw{padding:0}
+.fw h2{font-size:clamp(26px,3.5vw,34px);margin:0 0 4px}
+.fw>p{color:var(--mute);margin:0 0 12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{min-height:40px;padding:4px 14px;border:1px solid var(--rule);background:#fff;border-radius:20px;font-size:16px;display:flex;gap:6px;align-items:center}
+.chips button[aria-pressed=true]{background:#efe6cf;color:var(--ink);border-color:#b9a56f;font-weight:700}
+.search{width:100%;max-width:520px;min-height:44px;font:16px "Noto Naskh Arabic",serif;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.count{font-size:15px;color:var(--mute);margin:8px 0 14px}
+.dom{margin-top:22px}.dom h3{font-size:23px;margin:0 0 2px;display:flex;gap:10px;align-items:center}
+.dom>p{margin:0 0 10px;color:var(--mute);font-size:16px}
+details.area{border:1px solid var(--rule);border-radius:12px;background:var(--card);margin-bottom:8px}
+details.area summary{cursor:pointer;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;list-style:none;min-height:48px}
+details.area summary::-webkit-details-marker{display:none}
+details.area summary::after{content:"+";font-size:22px;color:var(--mute);flex:none}
+details.area[open] summary::after{content:"−"}
+details.area summary b{font-size:18px}details.area summary small{color:var(--mute);white-space:nowrap;margin-inline-start:auto}
+.abody{padding:0 16px 14px}.abody p{margin:0 0 8px}
+mark{background:#efe3b8;color:inherit}
+</style>
+<main>
+  <section class="wheelbox">
+    <div class="wheel" id="wheel" aria-label="دائرة الكفايات"></div>
+    <div class="selbar" id="selbar" aria-live="polite"></div>
+    <p class="hint" id="ringhint">الداخلية: المجالات · الوسطى: الفروع · الخارجية: البنود</p>
+  </section>
+  <div class="rightcol">
+    <div class="views" id="views" role="tablist" aria-label="أقسام العرض">
+      <button role="tab" data-v="panel" aria-selected="true">التفاصيل</button>
+      <button role="tab" data-v="fw" aria-selected="false">الإطار كاملًا</button>
+      <button role="tab" data-v="about" aria-selected="false">عن الإطار</button>
+      <button role="tab" data-v="refs" aria-selected="false">المراجع</button>
+    </div>
+    <section class="panel pane" id="panel" role="tabpanel"><p>جارٍ تحميل الدوائر…</p></section>
+    <section class="fw pane" id="fw" hidden role="tabpanel">
+    <p id="fwhint">كل المجالات والمجالات الفرعية والكفايات ومستويات الإتقان. صفِّ حسب المجال أو ابحث.</p>
+  <div class="chips" id="chips"></div>
+  <input class="search" id="q" type="search" placeholder="ابحث في التعريفات والكفايات" aria-label="بحث">
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+</section>
+    <section class="panel pane" id="about" hidden role="tabpanel"></section>
+    <section class="panel pane" id="refs" hidden role="tabpanel"></section>
+  </div>
+</main>
+<footer class="own" id="foot">© 2026 حنين الزكري | دوائر كفايات قيادة التحول الرقمي، مبادرة معرفية مفتوحة | البناء والترجمات والمنهجية مرخصة برخصة CC BY-NC-SA 4.0، ونصوص الكفايات المنقولة لأصحابها.</footer>
+
+<script>
+{
+const IDS=['ld','admin','ba','ex','gr','is','ai','dt','cy','dtl'];
+const COLS=['#6f8a3e','#bf6a47','#a37b3b','#8571a6','#4f8a7a','#b0707f','#7f6a52','#9a8a3e','#8f5f7d','#5f7d63'];
+const LVC=['#c9b98a','#a8834a','#6e5a2e'],LVC5=['#d8cba3','#c2a774','#a8834a','#86683a','#5e4a26'];
+const NS='http://www.w3.org/2000/svg',TAU=Math.PI*2;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mix=(hex,k)=>{const n=parseInt(hex.slice(1),16);return 'rgb('+[n>>16,n>>8&255,n&255].map(v=>Math.round(v+(255-v)*k)).join(',')+')'};
+let F=[],cur=null,nodes=[],sel={d:null,s:null,c:null},ang=null,anim=null,q='',chip=null;
+const R=[[0,54],[56,132],[134,198],[200,298]];
+let LANG='ar';try{LANG=localStorage.getItem('wheelLang')==='en'?'en':'ar'}catch(e){}
+const EN=()=>LANG==='en',T=(a,e)=>EN()?e:a,AR=()=>EN()?'→':'←';
+const LVT={'قيادي':'Leadership','حوكمي':'Governance','تنفيذي':'Executive'};
+const KTW=[['جامعة الملك سعود','KSU'],['(وصف المقرر)','(course description)'],['عنصر من التعريف','Definition element'],['جدارة القيادة','Leadership competency'],['صياغة مبنية على','Editorial, based on'],['وHooijberg','and Hooijberg'],['اليونسكو للطلاب','UNESCO students'],['خاص بالذكاء الاصطناعي','AI-specific'],['مثال قيادي','Leadership example'],['مسؤولية','Responsibility'],['قدرة','Capability'],['تعريف','Definition'],['أساسي','Basic'],['متوسط','Intermediate'],['متقدم','Advanced'],['وظيفة','Function'],['تذكر','Remember'],['فهم','Understand'],['تطبيق','Apply'],['تحليل','Analyse'],['تقويم','Evaluate'],['إبداع','Create'],['صياغة','Editorial']];
+const ktE=t=>{if(!t)return t;let r=t;KTW.forEach(([a,b])=>{r=r.split(a).join(b)});return r.replace(/\s+/g,' ').trim()};
+const DPW={'ذاتي التوجه':'self-directed','مبتكر':'inventive','هادف':'purpose-driven','مهني':'professional','دقيق':'meticulous','مسؤول':'responsible','مبادر':'proactive','متعاون':'collaborative','مرن':'adaptable','شغوف':'passionate','مستجيب':'responsive'};
+const dpE=t=>t?t.split('،').map(w=>DPW[w.trim()]||w.trim()).join(', '):t;
+function locF(f){if(!EN())return f;const o=Object.assign({},f);
+ ['t','tab','c','about','method','coverageNote','levelNote'].forEach(k=>{if(f[k+'_en'])o[k]=f[k+'_en']});
+ o.levels=(f.levels||[]).map(v=>({n:v.n_en||v.n,d:v.d_en||v.d}));if(f.src_en)o.src=f.src_en;if(f.studies)o.studies=f.studies.map(x=>Object.assign({},x,{use:x.use_en||x.use}));if(f.levels5)o.levels5=f.levels5.map(v=>({n:v.n_en||v.n,d:v.d_en||v.d}));
+ o.d=f.d.map(d=>Object.assign({},d,{n:d.n_en||d.n,s:d.s_en||d.s,def:d.def_en||d.def,sub:d.sub.map(s=>{const x=Object.assign({},s,{n:s.n_en||s.n,s:s.s_en||(s.n_en?s.n_en:s.s),def:s.def_en||s.def,tag:s.tag_en||s.tag,tag_ar:s.tag,l:s.l_en||s.l,ev:s.ev_en||s.ev,kt:s.kt?s.kt.map(ktE):s.kt,dp:s.dp?s.dp.map(dpE):s.dp});
+  if(f.t_en&&s.en&&s.en.some(Boolean)){x.k=s.k.map((k,i)=>s.en[i]||k);x.ar=s.tre?s.k.map((k,i)=>s.tre[i]?k:''):null;x.en=null}
+  if(f.t_en&&s.qen){x.q=s.qen;x.qen=''}return x})}));
+ o.trans=!!f.t_en;o.uniq=f.uniq;return o}
+
+/* ---------- measuring text */
+const cv=document.createElement('canvas').getContext('2d');
+const mw=(s,fs,w)=>{cv.font=(w||400)+' '+fs+'px '+(document.documentElement.lang==='en'?'Georgia,serif':'"Noto Naskh Arabic",serif');return cv.measureText(s).width};
+function fit(text,fs,max){if(mw(text,fs)<=max)return text;const w=text.split(/\s+/);while(w.length>1&&mw(w.join(' ')+' …',fs)>max)w.pop();let t=w.join(' ');if(w.length===1&&mw(t+'…',fs)>max){while(t.length>2&&mw(t+'…',fs)>max)t=t.slice(0,-1)}return t.replace(/[\s،,.]+$/,'')+' …'}
+function wrap(text,fs,max,lines,w){const ws=text.split(/\s+/),out=[];let line='';
+ for(const x of ws){const tr=line?line+' '+x:x;if(mw(tr,fs,w)<=max){line=tr}else{if(line)out.push(line);line=x}}
+ if(line)out.push(line);if(out.length>lines){const keep=out.slice(0,lines);keep[lines-1]=fit(out.slice(lines-1).join(' '),fs,max);return keep}
+ return out.map(l=>mw(l,fs,w)>max?fit(l,fs,max):l)}
+
+/* ---------- geometry */
+const P=(r,a)=>(r*Math.sin(a)).toFixed(2)+','+(-r*Math.cos(a)).toFixed(2);
+function arcPath(r0,r1,a0,a1){if(a1-a0<1e-4)return '';const b=(a1-a0)>Math.PI?1:0;
+ return 'M'+P(r1,a0)+'A'+r1+','+r1+' 0 '+b+' 1 '+P(r1,a1)+'L'+P(r0,a1)+'A'+r0+','+r0+' 0 '+b+' 0 '+P(r0,a0)+'Z'}
+function buildNodes(){nodes=[];cur.total=0;cur.d.forEach((d,di)=>{d.col=COLS[di%COLS.length];d.cnt=d.sub.reduce((a,s)=>a+s.k.length,0);cur.total+=d.cnt;
+ nodes.push({depth:1,di,name:d.n,color:d.col});
+ d.sub.forEach((s,si)=>{nodes.push({depth:2,di,si,name:s.n,short:s.s,color:mix(d.col,.28+.12*(si%2))});
+  s.k.forEach((k,ci)=>nodes.push({depth:3,di,si,ci,name:dkT(s,ci)||k,color:mix(d.col,.6+.08*(ci%2))}))})})}
+function layout(){const f=cur,out=[];let a=0;
+ const sh=f.d.map(d=>sel.d==null?d.cnt/f.total:(d===f.d[sel.d]?.6:.4*d.cnt/(f.total-f.d[sel.d].cnt)));
+ f.d.forEach((d,di)=>{const S=sh[di]*TAU,d0=a;out.push([d0,d0+S]);
+  const ss=d.sub.map((s,si)=>(sel.d===di&&sel.s!=null&&d.sub.length>1)?(si===sel.s?.6:.4*s.k.length/(d.cnt-d.sub[sel.s].k.length)):s.k.length/d.cnt);
+  let b=d0;d.sub.forEach((s,si)=>{const A=ss[si]*S;out.push([b,b+A]);
+   const cs=s.k.map((k,ci)=>(sel.d===di&&sel.s===si&&sel.c!=null&&s.k.length>1)?(ci===sel.c?.45:.55/(s.k.length-1)):1/s.k.length);
+   let cb=b;s.k.forEach((k,ci)=>{out.push([cb,cb+cs[ci]*A]);cb+=cs[ci]*A});b+=A});a+=S});
+ let rot=0;if(sel.d!=null){const idx=nodes.findIndex(n=>sel.c!=null?(n.depth===3&&n.di===sel.d&&n.si===sel.s&&n.ci===sel.c):sel.s!=null?(n.depth===2&&n.di===sel.d&&n.si===sel.s):(n.depth===1&&n.di===sel.d));
+  const m=(out[idx][0]+out[idx][1])/2;rot=Math.PI*1.5-m}
+ return out.map(x=>[x[0]+rot,x[1]+rot])}
+
+let gS,gL;
+function buildSvg(){const w=$('#wheel');w.innerHTML='';const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','-300 -300 600 600');svg.setAttribute('role','img');svg.setAttribute('aria-label',cur.t);
+ gS=document.createElementNS(NS,'g');gL=document.createElementNS(NS,'g');gL.id='labels';
+ nodes.forEach(n=>{const p=document.createElementNS(NS,'path');p.setAttribute('class','seg');p.setAttribute('fill',n.color);p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',n.name);
+  const t=document.createElementNS(NS,'title');t.textContent=n.name;p.appendChild(t);
+  p.addEventListener('click',e=>{e.stopPropagation();act(n)});p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act(n)}});n.el=p;gS.appendChild(p)});
+ const hole=document.createElementNS(NS,'g');hole.setAttribute('class','hole');hole.setAttribute('tabindex','0');hole.setAttribute('role','button');hole.setAttribute('aria-label',T('العودة إلى نظرة الإطار','Back to framework overview'));
+ hole.innerHTML='<circle r="'+(R[0][1]-1)+'" fill="#fffdf9" stroke="#e6dfd2" stroke-width="1.5"/><g id="holeT"></g>';
+ hole.addEventListener('click',reset);hole.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reset()}});
+ svg.append(gS,hole,gL);w.appendChild(svg)}
+function holeText(){const g=$('#holeT');const f=cur;let t,s;
+ if(sel.d==null){t=f.c.split('|');s=nB(f.total)}else{const d=f.d[sel.d];t=wrap(sel.s!=null?d.sub[sel.s].n:d.n,13,104,4,700);s=T('اضغط للعودة','Tap to go back')}
+ const lh=16,y0=-(t.length*lh)/2+6;
+ g.innerHTML=t.map((x,i)=>`<text class="lbl" x="0" y="${y0+i*lh}" text-anchor="middle" font-size="${sel.d==null?17:13}" font-weight="700">${esc(x)}</text>`).join('')+`<text class="lbl" x="0" y="${y0+t.length*lh+6}" text-anchor="middle" font-size="11" fill="#6f675c">${esc(s)}</text>`}
+let GROW=1;
+function draw(a){nodes.forEach((n,i)=>{const r=R[n.depth],pad=Math.min(n.depth===3?.0018:.003,(a[i][1]-a[i][0])*.12);
+ const gk=Math.max(0,Math.min(1,GROW*1.6-(n.depth-1)*.3)),r1=r[0]+(r[1]-r[0])*gk;n.el.setAttribute('d',gk>0?arcPath(r[0],r1,a[i][0]+pad,a[i][1]-pad):'');
+ const on=n.depth===1?(sel.d===n.di&&sel.s==null):n.depth===2?(sel.d===n.di&&sel.s===n.si&&sel.c==null):(sel.d===n.di&&sel.s===n.si&&sel.c===n.ci);
+ n.el.classList.toggle('sel',on);n.el.classList.toggle('dim',sel.d!=null&&n.di!==sel.d);if(n.depth===3)n.el.classList.toggle('quiet',sel.s==null||n.di!==sel.d||n.si!==sel.s)})}
+
+function radial(a0,a1,r0,r1,text,maxFs,minFs,cls,lines,w){const m=(a0+a1)/2,len=r1-r0-8,width=(a1-a0)*(r0+2);if(width<minFs*1.1)return;
+ let fs=Math.min(maxFs,width/1.15),ls;for(;fs>=minFs;fs-=.5){const ml=Math.max(1,Math.min(lines,Math.floor(width/(fs*1.15))));ls=wrap(text,fs,len,ml,w);if(ls.join('').indexOf('…')<0)break}
+ if(fs<minFs)fs=minFs;const ml=Math.max(1,Math.min(lines,Math.floor(width/(fs*1.15))));ls=wrap(text,fs,len,ml,w);
+ const deg=m*180/Math.PI,right=Math.sin(m)>=0,rm=(r0+r1)/2,lh=fs*1.15,el=document.createElementNS(NS,'g');
+ el.setAttribute('transform','rotate('+(right?deg-90:deg+90).toFixed(2)+')');
+ ls.forEach((s,i)=>{const t=document.createElementNS(NS,'text');t.setAttribute('class','lbl '+cls);t.setAttribute('font-size',fs.toFixed(1));t.setAttribute('text-anchor','middle');t.setAttribute('direction',EN()?'ltr':'rtl');t.setAttribute('x',(right?rm:-rm).toFixed(1));t.setAttribute('y',((i-(ls.length-1)/2)*lh+fs*.34).toFixed(1));t.textContent=s;el.appendChild(t)});gL.appendChild(el)}
+let cpi=0;
+function curved(a0,a1,r0,r1,text){const r=(r0+r1)/2,mid=(a0+a1)/2,len=(a1-a0)*r-10,nm=((mid%TAU)+TAU)%TAU,bottom=nm>Math.PI/2&&nm<Math.PI*1.5;
+ let fs=Math.min(19,(r1-r0)*.26);while(fs>=10&&mw(text,fs,700)>len)fs-=.5;if(mw(text,fs,700)>len)return false;
+ const id='cp'+(cpi++),b=(a1-a0)>Math.PI?1:0,p=document.createElementNS(NS,'path');p.id=id;p.setAttribute('fill','none');
+ p.setAttribute('d',bottom?'M'+P(r,a1)+'A'+r+','+r+' 0 '+b+' 0 '+P(r,a0):'M'+P(r,a0)+'A'+r+','+r+' 0 '+b+' 1 '+P(r,a1));gL.appendChild(p);
+ const el=document.createElementNS(NS,'text');el.setAttribute('class','lbl dom');el.setAttribute('font-size',fs.toFixed(1));el.setAttribute('dy',(fs*.36).toFixed(1));
+ const tp=document.createElementNS(NS,'textPath');tp.setAttribute('href','#'+id);tp.setAttribute('startOffset','50%');tp.setAttribute('text-anchor','middle');tp.textContent=text;el.appendChild(tp);gL.appendChild(el);return true}
+function labels(a){gL.innerHTML='';cpi=0;nodes.forEach((n,i)=>{const r=R[n.depth],x=a[i];
+ if(n.depth===1){const t=cur.d[n.di].s.replace('|',' ');radial(x[0],x[1],r[0],r[1],t,17,8,'dom',3,700)}
+ else if(n.depth===2)radial(x[0],x[1],r[0],r[1],n.short||n.name,15,8,'sub',3,600);
+ else if(sel.s!=null&&n.di===sel.d&&n.si===sel.s)radial(x[0],x[1],r[0],r[1],n.name,(sel.c!=null&&n.ci===sel.c)?15:13.5,9,'comp',4,400)});holeText()}
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+function go(ms){const to=layout(),from=ang||to,t0=performance.now();if(anim)cancelAnimationFrame(anim);
+ if(RM||!ang){ang=to;draw(ang);labels(ang);return}gL.classList.add('hide');
+ (function step(now){const k=Math.min(1,(now-t0)/ms),e=ease(k);ang=to.map((x,i)=>[from[i][0]+(x[0]-from[i][0])*e,from[i][1]+(x[1]-from[i][1])*e]);draw(ang);
+  if(k<1)anim=requestAnimationFrame(step);else{anim=null;ang=to;draw(ang);labels(ang);gL.classList.remove('hide')}})(t0)}
+
+/* ---------- panel */
+const TYE={'مهمة':'Task','نشاط مهني':'Professional activity','مخرج تعلم':'Learning outcome','موضوع معرفي':'Knowledge topic','كفاية':'Competency','كفاية مشتقة':'Derived competency','مؤشر سلوكي':'Behavioural indicator','وصف بحثي':'Research description','صياغة':'Editorial','عنصر تعريف':'Definition element','مخرج أداء':'Performance outcome','بند معيار':'Standard item'};
+const nB=n=>EN()?`${n} item${n===1?'':'s'}`:n===1?'بند واحد':n===2?'بندان':(n>=3&&n<=10)?`${n} بنود`:`${n} بندًا`;
+const tyL=t=>EN()?(TYE[t]||t):t;
+const dkT=(s,ci)=>s.dk&&s.dk[ci]?(EN()&&s.dk_en&&s.dk_en[ci]?s.dk_en[ci]:s.dk[ci]):'';
+const metaH=(s,ci)=>`<span class="kmeta">${s.ids?`<span class="kid">${s.ids[ci]}</span>`:''}${s.ty&&s.ty[ci]?`<span class="kty">${esc(tyL(s.ty[ci]))}</span>`:''}${s.shared&&s.shared[ci]>1?`<span class="kty kshr">${T(`مشتركة بين ${s.shared[ci]} أدوار`,`Shared by ${s.shared[ci]} roles`)}</span>`:''}</span>`;
+const kI=(s,ci,txt)=>{const dk=dkT(s,ci);return (dk?esc(dk)+`<span class="ev2">${T('الشاهد من المصدر','Source evidence')}: ${txt}</span>`:txt)+metaH(s,ci)+(s.kt&&s.kt[ci]?`<span class="ktag">${esc(s.kt[ci])}</span>`:'')+(s.ko&&s.ko[ci]===0?`<span class="kd">${T('صياغة','editorial')}</span>`:'')+(s.en&&s.en[ci]&&!(s.tre&&s.tre[ci])?`<span class="en" lang="en" dir="ltr">${esc(s.en[ci])}</span>`:'')+(s.ar&&s.ar[ci]?`<span class="en" lang="ar" dir="rtl">${esc(s.ar[ci])}</span><span class="kd">Translated by the initiative</span>`:'')+(s.dp&&s.dp[ci]?`<span class="dp">${T('النزعات المهنية','Professional dispositions')}: ${esc(s.dp[ci])}</span>`:'')};
+const evH=s=>(s.ev?`<p class="ev"><b>${T('الشواهد المعتمدة','Accepted evidence')}:</b> ${esc(s.ev)}</p>`:'')+(s.q?`<div class="ev"><b>${T('النص المرجعي في المصدر','Reference text in the source')}:</b> ${esc(s.q)}${s.qen?`<span class="en" lang="en" dir="ltr">${esc(s.qen)}</span>`:''}</div>`:'');
+const COVN={full:'تغطية كاملة من المصدر',mixed:'كاملة في أجزاء ومختارة في أخرى',partial:'دائرة مختارة غير كاملة'};
+const COVE={full:'Complete coverage from the source',mixed:'Complete in parts, selected in others',partial:'Selected wheel, not complete'};
+const covH=f=>f.coverage?`<div class="cov ${f.coverage}"><b>${(EN()?COVE:COVN)[f.coverage]}</b>${esc(f.coverageNote||'')}</div>`:'';
+const LVI={'اكتساب':0,'فهم':0,'تعميق':1,'تطبيق':1,'ابتكار':2,'إبداع':2};
+const sLv=(f,s)=>{if(s.l)return lvH(f,s.l);const x=LVI[s.tag_ar||s.tag];if(x==null)return `<p class="ev">${esc(f.levelNote||T('مستوى كل كفاية في هذا الفرع مثبت بجانبها وفق تصنيف بلوم، والمستويات الثلاثة تقابلها كما يلي.','Each competency in this branch is tagged with its Bloom level; the three levels correspond as follows.'))}</p>${lvH(f)}`;return `<p class="ev">${T(`يقع هذا الفرع في مستوى «${esc(f.levels[x].n)}» من مستويات التدرج، والتدرج في هذه الدائرة يكون بين الفروع لا داخل الفرع الواحد.`,`This branch sits at the “${esc(f.levels[x].n)}” level; progression in this wheel runs across branches.`)}</p><div class="lv">${f.levels.map((v,i)=>`<div style="--c:${LVC[i]};${i===x?'':'opacity:.45'}"><b>${esc(v.n)}${i===x?T(' (مستوى هذا الفرع)',' (this branch)'):''}</b><small>${esc(v.d)}</small></div>`).join('')}</div>`};
+const LVK={'قيادي':'q','حوكمي':'h','تنفيذي':'t'};const tagH=s=>(s.tag?`<span class="tag">${esc(s.tag)}</span>`:'')+(s.lv?` <span class="tag lv lv-${LVK[s.lv]}">${EN()?esc(LVT[s.lv])+' role':'دور '+esc(s.lv)}</span>`:'');
+const lvH=(f,l,five)=>{const L=(five||(l&&l.length===5))&&f.levels5?f.levels5:f.levels,C=L.length===5?LVC5:LVC;return `<div class="lv">${L.map((v,i)=>`<div style="--c:${C[i]}"><b>${esc(v.n)}</b>${l?esc(l[i]):`<small>${esc(v.d)}</small>`}</div>`).join('')}</div>`};
+const refsH=f=>f.studies?`<h4>${T('الدراسات المحكّمة التي روجعت بها الدائرة','Peer-reviewed studies used to review this wheel')}</h4><ol class="refs">${f.studies.map(s=>`<li><cite class="${/[؀-ۿ]/.test(s.ref.slice(0,6))?'ar':''}">${esc(s.ref)}</cite><span>${esc(s.use)}</span></li>`).join('')}</ol>`:'';
+function about(){const f=cur;$('#about').innerHTML=`<h2>${esc(f.t)}</h2>${covH(f)}<p>${esc(f.about)}</p>
+ <details class="fold" open><summary>${T('مستويات الإتقان','Proficiency levels')}</summary><div>${lvH(f)}${f.levels5?`<h4>${T('مستويات الدليل الخمسة','The guide’s five levels')}</h4>${lvH(f,null,1)}`:''}</div></details>
+ <details class="fold"><summary>${T('منهجية البناء','Methodology')}</summary><div><p>${esc(f.method)}</p></div></details>
+ ${f.studies?`<details class="fold"><summary>${T('الدراسات المحكّمة','Peer-reviewed studies')} (${f.studies.length})</summary><div>${refsH(f).replace(/<h4>.*?<\/h4>/,'')}</div></details>`:''}
+ <details class="fold"><summary>${T('الأطر والوثائق المرجعية','Reference frameworks and documents')} (${f.src.length})</summary><div><ul>${f.src.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div></details>
+ <details class="fold"><summary>${T('الاستشهاد بهذا العمل','How to cite this work')}</summary><div>${EN()?'':`<p class="cite" id="citeAr">الزكري، حنين. (2026). ${esc(f.t)}. ضمن: دوائر كفايات قيادة التحول الرقمي: إطار مرجعي معرفي تكاملي، الإصدار 1.1. Zenodo. https://doi.org/10.5281/zenodo.25114356</p>`}<p class="cite en" id="citeEn">Al Zakari, H. (2026). ${EN()?esc(f.t)+'. In: ':''}Digital Transformation Leadership Competency Wheels: An Integrative Knowledge Reference Framework (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25114356</p><p class="hint">${T('المعرّف الدائم لجميع الإصدارات','Concept DOI for all versions')}: <a href="https://doi.org/10.5281/zenodo.25114356" target="_blank" rel="noopener">10.5281/zenodo.25114356</a></p><div class="tools">${EN()?'':`<button data-cp="citeAr">نسخ الصيغة العربية</button>`}<button data-cp="citeEn">${T('نسخ الصيغة الإنجليزية','Copy English citation')}</button></div></div></details>
+ <details class="fold"><summary>${T('الترخيص والحقوق','Licence and rights')}</summary><div>${EN()?'<p>The wheels’ structure, role classification, translations, methodology and interface were prepared by Haneen Al Zakari and are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0): you may copy, quote and adapt them for non-commercial purposes, crediting the author and sharing adaptations under the same licence.</p><p>Transcribed competency texts remain the property of their owners, are tagged with their sources in each wheel, and are subject to those sources’ terms.</p><p>Material derived from sources under Creative Commons Attribution-ShareAlike (the tenth wheel and the UNESCO items in the AI wheel) is released under the compatible CC BY-SA 4.0 licence, as the ShareAlike condition requires. The source rights register is under “Initiative”.</p></div>':`<p>بناء الدوائر وتصنيف أدوارها وترجماتها ومنهجيتها وواجهتها من إعداد حنين الزكري، ومرخصة برخصة المشاع الإبداعي «نسب المصنف، غير تجاري، المشاركة بالمثل» (CC BY-NC-SA 4.0): يجوز النقل والاقتباس والتعديل لأغراض غير تجارية مع ذكر اسم المعدّة ونشر المعدَّل بالرخصة نفسها.</p><p>نصوص الكفايات المنقولة ملك لأصحابها، وهي موسومة بمصادرها داخل كل دائرة، ويخضع استخدامها لشروط تلك المصادر.</p><p>ويُتاح ما اشتُق من مصادر منشورة بترخيص «النسب والمشاركة بالمثل»، وهو الدائرة العاشرة وبنود اليونسكو في دائرة الذكاء الاصطناعي، بترخيص CC BY-SA 4.0 المتوافق معه التزامًا بشرط المشاركة بالمثل. وسجل حقوق المصادر في قسم «المبادرة».</p></div>`}</details>
+ <details class="fold"><summary>${T('سجل الإصدارات','Version history')}</summary><div><ul>${EN()?'<li><b>1.1, December 2026 (under review):</b> a tenth wheel on leading and managing digital transformation; item types and fixed identifiers; academic prose for every wheel; a verified source rights register; a complete English version.</li><li><b>1.0-draft, 12 December 2026:</b> first draft deposited on Zenodo, DOI <a href="https://doi.org/10.5281/zenodo.25114357" target="_blank" rel="noopener">10.5281/zenodo.25114357</a>.</li><li><b>1.0, December 2026:</b> nine competency wheels for digital transformation leadership, built on the texts of their national and international sources, with original text and translation, each competency tagged with its source, and job roles classified as leadership, governance and executive.</li>':`<li><b>1.1، ديسمبر 2026 (قيد المراجعة):</b> الدائرة العاشرة لقيادة التحول الرقمي وإدارته، ووسم نوع كل بند ومعرّفاته الثابتة، والكتابة الأكاديمية لكل دائرة، وسجل حقوق المصادر المحقق، والنسخة الإنجليزية الكاملة.</li><li><b>1.0-draft، 12 ديسمبر 2026:</b> إيداع المسودة الأولى في Zenodo برقم <a href="https://doi.org/10.5281/zenodo.25114357" target="_blank" rel="noopener">10.5281/zenodo.25114357</a>.</li><li><b>1.0، ديسمبر 2026:</b> تسع دوائر لكفايات قيادة التحول الرقمي، مبنية على نصوص مصادرها الوطنية والدولية، مع النص الأصلي والترجمة ووسم كل كفاية بمصدرها، وتصنيف الأدوار الوظيفية إلى قيادية وحوكمية وتنفيذية.</li>`}</ul></div></details>
+ <div class="tools"><button data-copy="1">${T('نسخ محتوى الدائرة نصًا','Copy wheel content as text')}</button></div>`}
+function selbar(){const f=cur,b=$('#selbar');if(sel.d==null){b.innerHTML=`<b>${esc(f.tab)}</b><small>${T('اضغط على أي قوس لعرض تفاصيله','Tap any arc to see its details')}</small>`;return}const d=f.d[sel.d];let t=`<b>${esc(d.n)}</b>`;if(sel.s!=null){const s=d.sub[sel.s];t=`<small>${esc(d.n)}</small><b>${esc(s.n)}</b>`;if(sel.c!=null)t+=`<small>${esc(s.k[sel.c])}</small>`}b.innerHTML=t}
+let view='panel';
+function setView(v){view=v;document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));['panel','fw','about','refs'].forEach(x=>{$('#'+x).hidden=x!==v})}
+function toTop(){const m=matchMedia('(max-width:860px)').matches;const el=document.querySelector('.rightcol');const off=0;const y=el.getBoundingClientRect().top;if(m)return;if(y<off||y>innerHeight*.9)scrollTo({top:scrollY+y-off-4,behavior:'auto'})}
+function panel(){selbar();const f=cur,p=$('#panel');let h='';const home=`<button data-go="1">${esc(f.tab)}</button>`;
+ const nS=f.d.reduce((a,d)=>a+d.sub.length,0);
+ if(sel.d==null){
+  h=`<h2>${esc(f.t)}</h2>
+  <div class="stats"><div class="stat"><b>${f.d.length}</b><span>${T('مجالات','domains')}</span></div><div class="stat"><b>${nS}</b><span>${T('مجالًا فرعيًا','branches')}</span></div><div class="stat"><b>${f.total}</b><span>${T('بندًا مرجعيًا','reference items')}</span>${f.uniq&&f.uniq<f.total?`</div><div class="stat"><b>${f.uniq}</b><span>${T('بندًا فريدًا','unique items')}</span>`:''}</div><div class="stat"><b>${(f.studies||[]).length}</b><span>${T('دراسات محكّمة','studies')}</span></div></div>
+  <h4>${T('المجالات','Domains')}</h4><div class="dl">${f.d.map((d,di)=>`<button data-d="${di}"><span style="display:flex;gap:8px;align-items:center"><i class="dot" style="background:${d.col}"></i>${esc(d.n)}</span><small>${nB(d.cnt)}</small></button>`).join('')}</div>
+  <p class="hint" style="text-align:start">${T('التعريف بالإطار ومنهجيته ومراجعه في قسم «عن الإطار».','The framework, its methodology and references are under “About”.')}${EN()&&!f.trans?'<p class="ev">The English version of this wheel is in preparation; its names are shown in Arabic.</p>':''}</p>`;
+ }else if(sel.s==null){const d=f.d[sel.d];
+  h=`<div class="crumbs">${home}<span>${AR()}</span><span>${esc(d.n)}</span></div><h2>${esc(d.n)}</h2><p>${esc(d.def)}</p>`+
+   d.sub.map((s,si)=>`<div class="subcard"><h3><i class="dot" style="background:${d.col}"></i>${esc(s.n)} ${tagH(s)}</h3><p>${esc(s.def)}</p><button class="more" data-d="${sel.d}" data-s="${si}">${T('البنود ومستويات الإتقان','Items and proficiency levels')} (${s.k.length})</button></div>`).join('');
+ }else if(sel.c!=null){const d=f.d[sel.d],s=d.sub[sel.s],ci=sel.c;
+  h=`<div class="crumbs">${home}<span>${AR()}</span><button data-d="${sel.d}">${esc(d.n)}</button><span>${AR()}</span><button data-d="${sel.d}" data-s="${sel.s}">${esc(s.n)}</button></div>
+   <div class="kfocus"><small>${T(`البند ${ci+1} من ${s.k.length} في فرع «${esc(s.n)}»`,`Item ${ci+1} of ${s.k.length} in “${esc(s.n)}”`)}</small><h2>${esc(dkT(s,ci)||s.k[ci])}</h2>${dkT(s,ci)?`<p class="ev2">${T('الشاهد من المصدر','Source evidence')}: ${esc(s.k[ci])}</p>`:''}
+   ${metaH(s,ci)}${s.kt&&s.kt[ci]?`<span class="ktag">${esc(s.kt[ci])}</span>`:''}${s.ko&&s.ko[ci]===0?`<span class="kd">${T('صياغة','editorial')}</span>`:''}
+   ${s.en&&s.en[ci]&&!(s.tre&&s.tre[ci])?`<p class="en" lang="en" dir="ltr">${esc(s.en[ci])}</p>`:''}${s.ar&&s.ar[ci]?`<p class="en" lang="ar" dir="rtl">${esc(s.ar[ci])}</p><span class="kd">Translated by the initiative</span>`:''}${s.dp&&s.dp[ci]?`<p class="dp">${T('النزعات المهنية','Professional dispositions')}: ${esc(s.dp[ci])}</p>`:''}</div>
+   <div class="tools"><button data-kc="-1">${T('البند السابق','Previous')}</button><button data-d="${sel.d}" data-s="${sel.s}">${T('بنود الفرع','Branch items')} (${s.k.length})</button><button data-kc="1">${T('البند التالي','Next')}</button></div>`;
+ }else{const d=f.d[sel.d],s=d.sub[sel.s];
+  h=`<div class="crumbs">${home}<span>${AR()}</span><button data-d="${sel.d}">${esc(d.n)}</button><span>${AR()}</span><span>${esc(s.n)}</span></div>
+   <h2>${esc(s.n)} ${tagH(s)}</h2><p>${esc(s.def)}</p>${evH(s)}
+   <h4>${T('البنود','Items')}</h4><ol class="k">${s.k.map((k,ci)=>`<li class="${sel.c===ci?'on':''}" data-ci="${ci}" tabindex="0">${kI(s,ci,esc(k))}</li>`).join('')}</ol>
+   <h4>${T('مستويات الإتقان','Proficiency levels')}</h4>${sLv(f,s)}
+   <div class="tools"><button data-nav="-1">${T('السابق','Previous')}</button><button data-nav="1">${T('التالي','Next')}</button></div>`}
+ const mob=matchMedia('(max-width:860px)').matches,sh=mob&&sel.d!=null;p.classList.toggle('sheet',sh);if(!sh)p.classList.remove('full');document.body.classList.toggle('hassheet',sh);
+ p.innerHTML=(sh?'<div class="shh" role="button" aria-label="'+T('توسيع','Expand')+'"><i></i></div><button class="shx" aria-label="'+T('إغلاق','Close')+'">×</button>':'')+h}
+
+/* ---------- full list */
+function chips(){const c=$('#chips');c.innerHTML=`<button aria-pressed="${chip==null}" data-c="">${T('جميع المجالات','All domains')}</button>`+cur.d.map((d,di)=>`<button aria-pressed="${chip===di}" data-c="${di}"><i class="dot" style="background:${d.col}"></i>${esc(d.n)}</button>`).join('')}
+function hl(t){t=esc(t);if(!q)return t;const k=esc(q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return t.replace(new RegExp(k,'g'),m=>`<mark>${m}</mark>`)}
+function list(){const f=cur;let h='',shown=0;
+ f.d.forEach((d,di)=>{if(chip!=null&&chip!==di)return;let body='';
+  d.sub.forEach((s,si)=>{const hay=[s.n,s.def,...s.k,...(s.l||[]),...(s.en||[])].join(' ');if(q&&!hay.includes(q)&&!d.n.includes(q))return;shown+=s.k.length;
+   body+=`<details class="area"${q||chip!=null?' open':''}><summary><b>${hl(s.n)}</b>${tagH(s)}<small>${nB(s.k.length)}</small></summary><div class="abody"><p>${hl(s.def)}</p>${evH(s)}<ol class="k">${s.k.map((k,ci)=>`<li>${kI(s,ci,hl(k))}</li>`).join('')}</ol><h4>${T('مستويات الإتقان','Proficiency levels')}</h4>${sLv(f,s)}</div></details>`});
+  if(body)h+=`<div class="dom"><h3><i class="dot" style="background:${d.col}"></i>${esc(d.n)}</h3><p>${esc(d.def)}</p>${body}</div>`});
+ $('#list').innerHTML=covH(f)+(h||`<p>${T('لا توجد نتائج مطابقة.','No matching results.')}</p>`);$('#count').textContent=T(`عرض ${shown} من ${f.total} بندًا`,`Showing ${shown} of ${f.total} items`)}
+
+/* ---------- actions */
+function act(n){const s0=JSON.stringify(sel);
+ if(n.depth===1)sel=(sel.d===n.di&&sel.s==null)?{d:null,s:null,c:null}:{d:n.di,s:null,c:null};
+ else if(n.depth===2)sel=(sel.d===n.di&&sel.s===n.si&&sel.c==null)?{d:n.di,s:null,c:null}:{d:n.di,s:n.si,c:null};
+ else sel=(sel.c===n.ci&&sel.s===n.si&&sel.d===n.di)?{d:n.di,s:n.si,c:null}:{d:n.di,s:n.si,c:n.ci};
+ selbar();if(view!=='panel')setView('panel');if(JSON.stringify(sel)!==s0)go(600);panel();toTop()}
+function reset(){if(sel.d==null)return;sel={d:null,s:null,c:null};go(600);panel();toTop()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')reset()});
+$('#panel').addEventListener('click',e=>{if(e.target.closest('.shx')){reset();return}if(e.target.closest('.shh')){$('#panel').classList.toggle('full');return}const li=e.target.closest('li[data-ci]');if(li&&!e.target.closest('button')){sel={d:sel.d,s:sel.s,c:+li.dataset.ci};go(600);panel();return}const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.go){reset();return}if(b.dataset.copy){copy(b);return}
+ if(b.dataset.kc){const n=cur.d[sel.d].sub[sel.s].k.length;sel={d:sel.d,s:sel.s,c:(sel.c+(+b.dataset.kc)+n)%n}}
+ else if(b.dataset.nav){const flat=[];cur.d.forEach((d,di)=>d.sub.forEach((s,si)=>flat.push([di,si])));let i=flat.findIndex(x=>x[0]===sel.d&&x[1]===sel.s);i=(i+(+b.dataset.nav)+flat.length)%flat.length;sel={d:flat[i][0],s:flat[i][1],c:null}}
+ else if(b.dataset.d!=null)sel={d:+b.dataset.d,s:b.dataset.s!=null?+b.dataset.s:null,c:null};
+ go(600);panel();toTop()});
+$('#about').addEventListener('click',e=>{const b=e.target.closest('button[data-copy]');if(b)copy(b);const c=e.target.closest('button[data-cp]');if(c){navigator.clipboard&&navigator.clipboard.writeText($('#'+c.dataset.cp).textContent);c.textContent=T('نُسخ','Copied')}});
+$('#views').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setView(b.dataset.v);toTop()}});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;chip=b.dataset.c===''?null:+b.dataset.c;chips();list();
+ sel=chip==null?{d:null,s:null,c:null}:{d:chip,s:null,c:null};go(600);panel()});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim();list()});
+function copy(b){const f=cur;let t=f.t+'\n\n'+(f.coverageNote?(EN()?COVE:COVN)[f.coverage]+': '+f.coverageNote+'\n\n':'')+f.about+'\n\n'+T('منهجية البناء','Methodology')+': '+f.method+'\n\n'+T('مستويات الإتقان','Proficiency levels')+':\n'+f.levels.map(v=>`- ${v.n}: ${v.d}`).join('\n')+'\n';
+ f.d.forEach((d,i)=>{t+=`\n${i+1}. ${d.n}\n${d.def}\n`;d.sub.forEach((s,j)=>{t+=`\n  ${i+1}.${j+1} ${s.n}${s.tag?' ('+s.tag+')':''}\n  ${s.def}\n${s.ev?'  '+T('الشواهد المعتمدة','Accepted evidence')+': '+s.ev+'\n':''}${s.q?'  '+T('النص المرجعي','Reference text')+': '+s.q+'\n'+(s.qen?'  '+s.qen+'\n':''):''}  ${T('البنود','Items')}:\n`;s.k.forEach((k,m)=>t+=`   ${i+1}.${j+1}.${m+1} ${k}${s.kt&&s.kt[m]?' ['+s.kt[m]+']':''}${s.ko&&s.ko[m]===0?T(' (صياغة)',' (editorial)'):''}\n${s.en&&s.en[m]&&!(s.tre&&s.tre[m])?'      '+s.en[m]+'\n':''}`);t+=!s.l?'':'  '+T('مستويات الإتقان','Proficiency levels')+':\n'+s.l.map((x,m)=>`   ${(s.l.length===5&&f.levels5?f.levels5:f.levels)[m].n}: ${x}`).join('\n')+'\n'})});
+ if(f.studies)t+='\n'+T('الدراسات المحكّمة','Peer-reviewed studies')+':\n'+f.studies.map(s=>'- '+s.ref+'\n  '+s.use).join('\n');
+ t+='\n\n'+T('الأطر والوثائق المرجعية','Reference frameworks and documents')+':\n'+f.src.map(s=>'- '+s).join('\n');
+ navigator.clipboard.writeText(t).then(()=>{b.textContent=T('نُسخ المحتوى','Content copied')},()=>{b.textContent=T('تعذّر النسخ في هذا العرض','Copy is not available in this view')})}
+
+const tabs=$('#tabs');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)location.hash=b.dataset.id});
+let LAYER='lead';try{LAYER=localStorage.getItem('wheelLayer')==='exec'?'exec':'lead'}catch(e){}
+function viewOf(f){let hid=0;const d=f.d.map(x=>{const sub=x.sub.filter(s=>{const h=LAYER==='lead'?s.lv==='تنفيذي':(s.lv&&s.lv!=='تنفيذي');if(h)hid++;return !h});return Object.assign({},x,{sub})}).filter(x=>x.sub.length);return Object.assign({},f,{d,orig:f,hid})}
+function layerUI(){document.querySelectorAll('#layer button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LAYER));const f=cur&&cur.orig,n=f?f.d.reduce((a,x)=>a+x.sub.filter(s=>s.lv==='تنفيذي').length,0):0,roles=f?f.d.some(x=>x.sub.some(s=>s.lv)):false;
+ $('#layer').hidden=!roles}
+document.getElementById('layer').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.l===LAYER)return;LAYER=b.dataset.l;try{localStorage.setItem('wheelLayer',LAYER)}catch(x){}openF(cur.orig)});
+function openF(f){cur=viewOf(locF(f));cur.orig=f;sel={d:null,s:null,c:null};ang=null;chip=null;q='';$('#q').value='';
+ tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===f.id));
+ buildNodes();buildSvg();go(0);panel();about();chips();list();setView('panel');
+ const t=tabs.querySelector('[aria-selected=true]');t&&t.scrollIntoView({block:'nearest',inline:'nearest'});layerUI()}
+function route(){const f=F.find(x=>x.id===location.hash.slice(1))||F[0];if(!cur||f!==cur.orig)openF(f)}
+
+function buildTabs(){tabs.innerHTML=F.map(f=>`<button role="tab" data-id="${f.id}">${esc(locF(f).tab)}</button>`).join('')}
+const ST={h1:['دوائر كفايات قيادة التحول الرقمي','Digital Transformation Leadership Competency Wheels'],byline:['مبادرة معرفية مفتوحة | إعداد: حنين الزكري | الإصدار 1.1 | ديسمبر 2026','Open knowledge initiative | Prepared by Haneen Al Zakari | Version 1.1 | December 2026'],
+ lede:['مرجع معرفي مفتوح لكفايات من يقود التحول الرقمي في المؤسسات، مبني على أطر وطنية ودولية موثقة، عبر عشر دوائر تصنيف متكاملة.','An open knowledge resource on the competencies of those who lead digital transformation in organisations, built on documented national and international frameworks across ten integrated classification wheels.'],
+ ringhint:['الداخلية: المجالات · الوسطى: الفروع · الخارجية: البنود','Inner: domains · Middle: branches · Outer: items'],
+ fwhint:['كل المجالات والمجالات الفرعية والكفايات ومستويات الإتقان. صفِّ حسب المجال أو ابحث.','All domains, branches, competencies and proficiency levels. Filter by domain or search.'],
+ foot:['© 2026 حنين الزكري | دوائر كفايات قيادة التحول الرقمي، مبادرة معرفية مفتوحة | البناء والترجمات والمنهجية مرخصة برخصة CC BY-NC-SA 4.0، ونصوص الكفايات المنقولة لأصحابها.','© 2026 Haneen Al Zakari | Digital Transformation Leadership Competency Wheels, an open knowledge initiative | Structure, translations and methodology licensed under CC BY-NC-SA 4.0; transcribed competency texts belong to their owners.']};
+const VW={panel:['التفاصيل','Details'],fw:['الإطار كاملًا','Full framework'],about:['عن الإطار','About'],refs:['المبادرة','Initiative']};
+function applyStatic(){const h=document.documentElement;h.lang=LANG;h.dir=EN()?'ltr':'rtl';document.title=ST.h1[EN()?1:0];
+ Object.entries(ST).forEach(([id,v])=>{const e=document.getElementById(id);if(e)e.textContent=v[EN()?1:0]});
+ document.querySelectorAll('#views button').forEach(b=>b.textContent=VW[b.dataset.v][EN()?1:0]);
+ const L=document.querySelectorAll('#layer button');L[0].textContent=T('الأدوار القيادية والحوكمية','Leadership & governance roles');L[1].textContent=T('الأدوار التنفيذية','Executive roles');
+ $('#q').placeholder=T('ابحث في التعريفات والكفايات','Search definitions and competencies');
+ const lb=$('#langBtn');lb.textContent=EN()?'العربية':'English';lb.lang=EN()?'ar':'en';
+ if(window.REFS)renderRefs()}
+$('#langBtn').addEventListener('click',()=>{LANG=EN()?'ar':'en';try{localStorage.setItem('wheelLang',LANG)}catch(e){}applyStatic();buildTabs();const f=cur&&cur.orig;if(f)openF(f)});
+/* ---------- motion layer */
+const tip=document.createElement('div');tip.id='tip';document.body.appendChild(tip);
+const _buildSvg=buildSvg;buildSvg=function(){_buildSvg();const svg=$('#wheel svg');
+ nodes.forEach(n=>{const t=n.el.querySelector('title');t&&t.remove();
+  n.el.addEventListener('pointerenter',e=>{if(e.pointerType==='touch'||anim)return;svg.classList.add('hov');nodes.forEach(m=>m.el.classList.toggle('h',m.di===n.di&&(n.depth===1||m.depth===1||(m.si===n.si&&(n.depth===2||m.depth===2||m.ci===n.ci)))));
+   const cnt=n.depth===1?cur.d[n.di].cnt:n.depth===2?cur.d[n.di].sub[n.si].k.length:null;tip.innerHTML=`${esc(n.name)}${cnt?`<small>${nB(cnt)}</small>`:''}`;tip.classList.add('on')});
+  n.el.addEventListener('pointermove',e=>{const w=tip.offsetWidth;let x=e.clientX-w-14;if(x<8)x=e.clientX+14;tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+  n.el.addEventListener('pointerleave',()=>{svg.classList.remove('hov');n.el.classList.remove('h');tip.classList.remove('on')});
+  n.el.addEventListener('click',e=>{svg.classList.remove('hov');nodes.forEach(m=>m.el.classList.remove('h'));tip.classList.remove('on');if(RM)return;const pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;const q=pt.matrixTransform(svg.getScreenCTM().inverse());const c=document.createElementNS(NS,'circle');c.setAttribute('cx',q.x);c.setAttribute('cy',q.y);c.setAttribute('r',4);c.setAttribute('class','ripple');svg.appendChild(c);setTimeout(()=>c.remove(),650)})})};
+function countUp(){if(RM)return;document.querySelectorAll('#panel .stat b').forEach(b=>{const N=+b.textContent;if(!N)return;const t0=performance.now();(function st(now){const k=Math.min(1,(now-t0)/700);b.textContent=Math.round(N*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)})(t0)})}
+const _panel=panel;panel=function(){_panel();const p=$('#panel');p.classList.remove('enter');void p.offsetWidth;p.classList.add('enter');
+ p.querySelectorAll('.stat').forEach(x=>{if(x.querySelector('b').textContent==='0')x.remove()});p.querySelectorAll('ol.k li,.dl button,.subcard').forEach((el,i)=>el.style.setProperty('--i',Math.min(i,14)));countUp();const b=$('#selbar');b.classList.remove('fl');void b.offsetWidth;b.classList.add('fl')};
+const _openF=openF;openF=function(f){_openF(f);
+ if(!RM){const to=layout(),t0=performance.now();gL.classList.add('hide');GROW=0;if(anim)cancelAnimationFrame(anim);
+ (function st(now){const k=Math.min(1,(now-t0)/1500),e=1-Math.pow(1-k,3);GROW=e;const sp=(1-e)*-Math.PI*.6;ang=to.map(x=>[x[0]*e+sp,x[1]*e+sp]);draw(ang);
+  if(k<1)anim=requestAnimationFrame(st);else{anim=null;GROW=1;ang=to;draw(ang);labels(ang);gL.classList.remove('hide')}})(t0)}};
+document.querySelectorAll('header h1,header .byline,header .lede,#tabs').forEach((el,i)=>{el.classList.add('rv');el.style.animationDelay=(i*.08)+'s'});
+
+const RG={'المراجع الوطنية':'National references','الأطر والمعايير الدولية':'International frameworks and standards','الدراسات العلمية':'Scholarly studies'};
+const USE=[['NOSF',{kt:/^(D-|AI-)/}],['الإطار الوطني لإدارة مخاطر',{w:['gr']}],['(سيوف)',{w:['cy'],all:1}],['التدرج الوظيفي',{w:['cy']}],['جامعة الملك خالد',{kt:/عنصر من التعريف/,w:['ld']}],['قسم التسويق',{kt:/MKT/}],['قسم المالية',{kt:/FIN/}],['قسم المحاسبة',{kt:/ACCT/}],['Program Handbook',{w:['ba']}],['مسار الإدارة',{kt:/(BUS|MGT) \d+ CLO/}],['NORA',{w:['ex']}],['وزارة التعليم',{w:['admin']}],
+ ['AACSB',{kt:/^AACSB/,w:['ba']}],['MSIS',{w:['is']}],['IS2020: A',{w:['is'],all:1}],['ASQ',{kt:/\(/,only:'ex'}],['EFQM (2024)',{w:['ex']}],['IAAP',{kt:/^CAP/}],['NIST',{w:['cy']}],['SFIA Foundation',{kt:/^SFIA/}],['for Students',{kt:/اليونسكو للطلاب/}],['for Teachers',{kt:/^LO/}],['Office of Personnel',{kt:/^OPM/}],
+ ['Almalki',{}],['Boal',{kt:/Boal/}],['Campion',{w:['admin','is']}],['Fonseca',{w:['ex']}],['Leidig',{w:['is']}],['Long, D.',{kt:/^Long/}],['Mumford',{w:['ld','ba']}],['Ng, D.',{w:['ai']}],['Rubin',{w:['ba']}],['Samimi',{kt:/^Samimi/}],['Ylinen',{w:['ex']}]];
+let RIGHTS=[];fetch('data/rights.json').then(r=>r.json()).then(x=>{RIGHTS=x;renderRefs()}).catch(()=>{});
+const RCL={pd:'ملك عام',open:'ترخيص مفتوح',gov:'وثيقة حكومية عامة',edu:'إذن معلن مشروط',quote:'اقتباس أو بلا ترخيص صريح',perm:'يلزم إذن',meth:'مرجع منهجي'},RCLE={pd:'Public domain',open:'Open licence',gov:'Public government document',edu:'Conditional permission',quote:'Quotation / no explicit licence',perm:'Permission required',meth:'Methodological reference'};
+function rightOf(x){return RIGHTS.find(v=>x.startsWith(v.m))||RIGHTS.find(v=>x.includes(v.m))}
+function useOf(x){const m=USE.find(u=>x.startsWith(u[0]))||USE.find(u=>x.includes(u[0]));if(!m)return '';const u=m[1],out=[];
+ F.forEach(f=>{let n=0;if(u.kt&&!(u.only&&u.only!==f.id))f.d.forEach(d=>d.sub.forEach(s=>(s.kt||[]).forEach(t=>{if(u.kt.test(t||''))n++})));
+  if(u.all&&u.w&&u.w.includes(f.id))n=f.d.reduce((a,d)=>a+d.sub.reduce((b,s)=>b+s.k.length,0),0);
+  if(n)out.push(`<a href="#${f.id}">${esc(locF(f).tab)} (${nB(n)})</a>`);else if(u.w&&u.w.includes(f.id))out.push(`<a href="#${f.id}">${esc(locF(f).tab)}</a>`)});
+ return out.length?`<small class="use">${T('موضع الاستفادة','Used in')}: ${out.join('، ')}</small>`:`<small class="use">${T('مرجع منهجي عام','General methodological reference')}</small>`}
+function rightsOf(x){const r=rightOf(x);return r?`<span class="rt c-${r.c}">${esc(EN()?r.st_en:r.st)}</span>`:''}
+const INIT={ar:[
+['عن المبادرة',`<p>دوائر كفايات قيادة التحول الرقمي مبادرة معرفية مستقلة تنظّم المعرفة المهنية متعددة التخصصات المرتبطة بالقيادة والإدارة والتميز المؤسسي والتقنيات الرقمية والحوكمة، وتقدمها في بنية تصنيفية وبصرية تعين القيادات والممارسين والباحثين والمهتمين بالتطوير المهني على تكوين صورة متكاملة عن هذه المجالات.</p><p>يستند المشروع إلى أطر ومعايير وطنية ودولية ودراسات علمية مختارة، مع توثيق مصدر كل بند وبيان نوع المعالجة التي أجريت عليه. ويضم الإصدار عشرة أطر موزعة على 58 مجالًا و188 فرعًا، فيها 1,638 بندًا مرجعيًا تتنوع بين الكفايات والمهام المهنية ومخرجات التعلم والموضوعات المعرفية والمؤشرات السلوكية.</p><p>والقيمة المضافة للمشروع تنظيم هذه المرجعيات وربطها في بنية معرفية وبصرية موحدة، تيسّر استكشافها وفهم العلاقات بين مجالاتها والإفادة منها في التخطيط للتطوير المهني.</p>`],
+['المنهجية العامة',`<p><b>اختيار المصادر:</b> تُقدَّم الأطر الوطنية الصادرة عن جهات سعودية رسمية، وتكملها أطر دولية معتمدة ودراسات محكّمة. ولا يُدرج مصدر إلا بعد قراءة نصه.</p><p><b>الاستخراج:</b> تُنقل البنود بنصها من مصادرها، مع ترجمة أمينة عند الحاجة. وما صيغ صياغة يُوسم بذلك، وما اشتُق من نص المصدر يُعرض مع نصه الأصلي شاهدًا.</p><p><b>التصنيف:</b> لكل دائرة ثلاث حلقات: المجالات، ثم الفروع، ثم البنود. ويتبع التصنيف بنية المصدر حين يكون له بنية، ويُجمع تحريريًا حين لا يكون.</p><p><b>نوع البند:</b> يحمل كل بند وسمًا بنوعه، لأن المصادر تختلف في وحدتها: فبعضها يقدّم مهام وظيفية، وبعضها مخرجات تعلم، وبعضها موضوعات معرفية أو مؤشرات سلوكية. وهذه البنود مكونات للكفاية المهنية بمفهومها الواسع، وليست كلها كفايات مستقلة.</p><p><b>المعرّفات:</b> لكل بند معرّف ثابت من رمز الدائرة ورقم المجال والفرع والبند، مثل GR-2.1-03، للاستشهاد به.</p><p><b>مستويات الإتقان ومستوى الدور:</b> مستوى الإتقان يصف عمق الأداء في البند، ومستوى الدور (قيادي أو حوكمي أو تنفيذي) يصف موقع الدور في المنظمة. وهما بعدان مستقلان: قد يبلغ صاحب دور تنفيذي مستوى «خبير» في بند ما. ومستويات المصادر غير متكافئة، فمستويات SFIA مستويات مسؤولية، ومستويات اليونسكو مستويات تعلم، فلا تُقارن مستويات دائرة بأخرى آليًا.</p><p><b>التداخل:</b> المهمة المشتركة بين أكثر من دور تبقى في كل دور كما وردت في المصدر، وتُوسم بعدد الأدوار المشتركة فيها، ويُعرض عدد البنود الفريدة إلى جانب العدد الكلي.</p>`],
+['حدود الاستخدام',`<p>يقدّم هذا الإصدار إطارًا مرجعيًا معرفيًا تكامليًا قابلًا للمراجعة والتطوير. وهو ليس اعتمادًا مهنيًا ولا معيارًا وطنيًا رسميًا ولا أداة قياس ثبت صدقها وثباتها تجريبيًا.</p><p>ولا يُستعمل منفردًا في قرارات التوظيف أو الترقية أو تقييم الأداء أو منح الاعتمادات المهنية دون التحقق والمواءمة مع السياق التنظيمي والوظيفي. ولا يعني إدراج أي إطار أو معيار اعتماد المشروع أو المصادقة عليه من الجهة المصدرة.</p><p>ولم تُطابق بعدُ بنود الإصدار كلها مطابقة حرفية مستقلة بمصادرها، ولم تُحكّم من خبراء مستقلين. والملاحظات العلمية والمهنية مرحب بها لتطوير الإصدارات اللاحقة.</p>`],
+['كيف تستخدم هذا العمل',`<p><b>استخدامات مناسبة:</b> استكشاف مجالات المعرفة المهنية لقيادة التحول الرقمي، والتخطيط للتطوير المهني الفردي، وإعداد خطط تدريب أولية، والمقارنة بين الأطر المرجعية، والانطلاق منه في البحث العلمي.</p><p><b>استخدامات تحتاج مواءمة:</b> بناء نماذج كفايات مؤسسية، وتحليل الاحتياجات التدريبية، ووصف الوظائف. وتحتاج هذه إلى اختيار البنود الملائمة وتحويلها إلى مؤشرات سلوكية قابلة للقياس.</p><p><b>استخدامات غير مناسبة:</b> اتخاذ قرارات توظيف أو ترقية أو تقييم أداء بالاعتماد عليه وحده، أو تقديمه على أنه معيار رسمي معتمد.</p>`],
+['الحقوق والترخيص',`<p>© 2026 حنين الزكري. تمثل دوائر كفايات قيادة التحول الرقمي مبادرة معرفية مستقلة تشمل بناءً تصنيفيًا وتنظيمًا معرفيًا وتصميمًا بصريًا يجمع مرجعيات علمية ومهنية وطنية ودولية.</p><p>تخضع الإسهامات الأصلية التي تملك المؤلفة حقوقها لترخيص المشاع الإبداعي «نسب المصنَّف، غير تجاري، المشاركة بالمثل 4.0 دولي» (CC BY-NC-SA 4.0). وتشمل هذه الإسهامات البناء والتصنيف والمنهجية والصياغات المستحدثة والتصميم.</p><p>أما النصوص المقتبسة أو المترجمة أو المشتقة من مصادر أخرى، فلا يشملها هذا الترخيص إلا بالقدر الذي تسمح به تراخيصها الأصلية أو الأذونات المتعلقة بها، وتظل حقوقها محفوظة لأصحابها. ولا يعني إدراج أي مصدر مصادقة الجهة المصدرة على هذا العمل.</p><p>ويُستثنى من الترخيص غير التجاري ما اشتُق من مصادر منشورة بترخيص «النسب والمشاركة بالمثل» (CC BY-SA 3.0 IGO)، وهي الدائرة العاشرة وبنود اليونسكو في دائرة الذكاء الاصطناعي، فتُتاح بترخيص CC BY-SA 4.0 الدولي المتوافق معه، التزامًا بشرط المشاركة بالمثل.</p>`]],
+en:[
+['About the initiative',`<p>The Digital Transformation Leadership Competency Wheels are an independent knowledge initiative that organises multidisciplinary professional knowledge in leadership, management, organisational excellence, digital technologies and governance into a classification and visual structure, helping leaders, practitioners, researchers and those interested in professional development form an integrated picture of these fields.</p><p>The project draws on selected national and international frameworks and standards and peer-reviewed studies, documenting the source of every item and the treatment applied to it. This release comprises ten frameworks across 58 domains and 188 branches, with 1,638 reference items spanning competencies, professional tasks, learning outcomes, knowledge topics and behavioural indicators.</p><p>Its added value lies in organising and connecting these references in one knowledge and visual structure that makes them easier to explore, to see how their fields relate, and to use in planning professional development.</p>`],
+['General methodology',`<p><b>Source selection:</b> national frameworks issued by official Saudi bodies come first, complemented by recognised international frameworks and peer-reviewed studies. A source is included only after its text has been read.</p><p><b>Extraction:</b> items are transcribed verbatim from their sources, with a faithful translation where needed. Editorial wording is labelled as such, and items derived from a source text are shown with the original as evidence.</p><p><b>Classification:</b> each wheel has three rings: domains, branches and items. The classification follows the source’s own structure where it has one, and is grouped editorially where it does not.</p><p><b>Item type:</b> every item is tagged with its type, because sources differ in their unit: some provide job tasks, others learning outcomes, knowledge topics or behavioural indicators. These items are components of professional competency in its broad sense; not all of them are stand-alone competencies.</p><p><b>Identifiers:</b> each item has a stable identifier made of the wheel code and the domain, branch and item numbers, such as GR-2.1-03, for citation.</p><p><b>Proficiency and role level:</b> proficiency describes depth of performance in an item; role level (leadership, governance or executive) describes the role’s place in the organisation. They are independent: an executive-level role holder may be an expert in a given item. Source levels are not equivalent (SFIA levels are levels of responsibility, UNESCO levels are learning levels), so levels are not compared across wheels automatically.</p><p><b>Overlap:</b> a task shared by several roles stays under each role as the source lists it, is tagged with the number of roles sharing it, and the number of unique items is shown beside the total.</p>`],
+['Limits of use',`<p>This release offers an integrative reference framework open to review and development. It is not a professional accreditation, an official national standard, or an assessment tool with established validity and reliability.</p><p>It should not be used on its own for hiring, promotion, performance appraisal or professional certification decisions without verification and adaptation to the organisational and job context. Including any framework or standard does not imply endorsement of this project by its issuer.</p><p>Not all items have yet been independently checked word for word against their sources, and the work has not been reviewed by independent experts. Scholarly and professional feedback is welcome for future releases.</p>`],
+['How to use this work',`<p><b>Suitable uses:</b> exploring the professional knowledge areas of digital transformation leadership, planning individual professional development, drafting initial training plans, comparing reference frameworks, and as a starting point for research.</p><p><b>Uses that need adaptation:</b> building organisational competency models, training needs analysis and job descriptions. These require selecting the relevant items and turning them into measurable behavioural indicators.</p><p><b>Unsuitable uses:</b> making hiring, promotion or performance decisions on this work alone, or presenting it as an official accredited standard.</p>`],
+['Rights and licence',`<p>© 2026 Haneen Al Zakari. The Digital Transformation Leadership Competency Wheels are an independent knowledge initiative comprising a classification structure, knowledge organisation and visual design that bring together national and international scholarly and professional references.</p><p>Original contributions owned by the author are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). They include the structure, classification, methodology, new wording and design.</p><p>Texts quoted, translated or derived from other sources are not covered by this licence except as far as their original licences or related permissions allow, and their rights remain with their owners. Including any source does not imply that its issuer endorses this work.</p><p>Material derived from sources published under Creative Commons Attribution-ShareAlike (CC BY-SA 3.0 IGO), namely the tenth wheel and the UNESCO items in the AI wheel, is excluded from the NonCommercial licence and is released under the compatible CC BY-SA 4.0 International licence, as the ShareAlike condition requires.</p>`]]};
+INIT.ar.splice(2,0,...[["الرؤية والرسالة والأهداف", "<p><b>الرؤية:</b> مرجعية معرفية متكاملة ومتجددة للقدرات اللازمة لقيادة المؤسسات في العصر الرقمي، تدعم تنمية الكفاءات البشرية وتربط القيادة بالإدارة والتقنية والحوكمة.</p><p><b>الرسالة:</b> تنظيم المعرفة المهنية متعددة التخصصات المتصلة بقيادة التحول الرقمي في بنية علمية وبصرية واضحة تستند إلى مصادر موثقة، وإتاحتها للتعلم والتطوير المهني والتخطيط المؤسسي والبحث العلمي.</p><p><b>الأهداف:</b> تسعى المبادرة إلى تقديم صورة كلية للمجالات المهنية المرتبطة بقيادة التحول الرقمي، وتنظيم مكونات الكفاية ومصادرها في بنية تصنيفية واضحة، والربط بين المرجعيات الوطنية والدولية، وتيسير الوصول إلى الأطر والمعايير والدراسات. وتسعى أيضًا إلى دعم التخطيط للتطوير المهني الفردي والمؤسسي، وتوفير أساس لاستكشاف الفجوات والاحتياجات التطويرية، ومساندة الباحثين والممارسين في بناء نماذج أكثر تخصصًا، وإثراء المحتوى المهني العربي في القيادة والتحول الرقمي، مع بنية قابلة للتحديث كلما تطورت المهن والتقنيات والمعايير.</p><p><b>الفئات المستفيدة:</b> القيادات الاستراتيجية والتنفيذية، وقيادات التحول الرقمي ومديرو برامجه، وقيادات الموارد البشرية والتطوير التنظيمي، وقيادات التميز والجودة والبنية المؤسسية، وقيادات التقنية والبيانات والذكاء الاصطناعي والأمن السيبراني والحوكمة، والمختصون والممارسون، والباحثون والأكاديميون، ومصممو البرامج التعليمية والتطويرية، والمهتمون بالتخطيط للمسار الوظيفي.</p>"], ["المفاهيم والمصطلحات الحاكمة", "<p>تختلف المرجعيات في استعمال مصطلحات الكفاية والجدارة والمهارة والمهمة، فتعتمد المبادرة التعريفات الإجرائية الآتية لأغراض التنظيم والتصنيف، وتبقى التعريفات المعتمدة في كل مصدر مرجعًا لنصوصه.</p><ul><li><b>الكفاية المهنية (Competency):</b> قدرة متكاملة على توظيف المعرفة والمهارة والسلوك والحكم المهني لتحقيق أداء ملائم في سياق محدد.</li><li><b>الجدارة:</b> قدرة أو خاصية سلوكية أو مهنية ترتبط بالأداء الفعال، بالتعريف الوارد في المرجعية التي تستعمل المصطلح.</li><li><b>المهارة (Skill):</b> القدرة على تنفيذ نشاط أو إجراء أو معالجة مشكلة بأساليب وأدوات ملائمة.</li><li><b>المهمة المهنية (Task):</b> نشاط أو مسؤولية محددة يُتوقع تنفيذها ضمن دور أو مهنة.</li><li><b>مخرج التعلم (Learning outcome):</b> وصف لما يُتوقع أن يعرفه المتعلم أو يقدر عليه بعد عملية تعلم محددة.</li><li><b>المؤشر السلوكي (Behavioural indicator):</b> سلوك قابل للملاحظة يُستدل به على ممارسة كفاية أو مستوى منها.</li><li><b>مستوى الإتقان (Proficiency level):</b> درجة تمكن الفرد من ممارسة كفاية بالنظر إلى جودة الأداء والاستقلالية وتعقيد المواقف.</li><li><b>المستوى التنظيمي:</b> موقع الدور في الهيكل التنظيمي ونطاق صلاحياته ومسؤولياته.</li><li><b>المجال والفرع:</b> المجال نطاق رئيس يجمع قدرات مترابطة، والفرع تقسيم داخله قد يمثل كفاية أو مهارة أو تخصصًا أو دورًا مهنيًا بحسب المصدر.</li><li><b>البند المرجعي (Reference item):</b> وحدة المحتوى المدرجة في الدائرة، وتشمل الكفايات والمعارف والمهارات والمهام ومخرجات التعلم وغيرها.</li></ul><p>ويدل مصطلح «الكفايات» في عنوان المبادرة على الغاية العامة التي تخدمها الدوائر، ويُستعمل مصطلح «البنود المرجعية» عند عدّ وحدات المحتوى المختلفة.</p>"], ["البنية المعرفية وطبقات القدرات", "<p>تتدرج بنية المبادرة في ستة مستويات: المنظومة المعرفية التي تضم الدوائر كلها، ثم الإطار المعرفي الذي تمثله كل دائرة، ثم المجال، ثم الفرع، ثم البند المرجعي، ثم المكونات التطويرية من مستويات إتقان ومؤشرات وشواهد حيث يتيحها المصدر أو تقترحها المبادرة موسومة بذلك. وتحتفظ كل دائرة بطبيعة مرجعياتها، فالفروع والبنود غير متماثلة بالضرورة بين الدوائر.</p><p>ويمكن قراءة الدوائر في أربع طبقات من القدرات: المعرفة والوعي المهني بالمفاهيم والاتجاهات والمخاطر، والممارسة التخصصية التي تنفذ المهام وتبني الحلول، والحوكمة والإشراف التي تضع الضوابط وتدير المخاطر وتتابع الامتثال، والقيادة والاستراتيجية التي تحدد التوجهات وتخصص الموارد وتحقق القيمة المؤسسية. وهذه الطبقات تصنيف تكاملي للمبادرة، والمرجعيات الأصلية لا تتبنى جميعها التصنيف نفسه.</p><p>ويميز العمل بين ثلاثة أبعاد مستقلة: مستوى الإتقان في البند، والمستوى التنظيمي للدور، ونوع الدور قياديًا أو حوكميًا أو تنفيذيًا. وارتفاع المستوى التنظيمي لا يستلزم الإتقان في كل البنود، والإتقان التخصصي لا يستلزم شغل دور قيادي. وتُحفظ المستويات الأصلية لكل مصدر كما وردت، وأي مواءمة بين مستويات مصادر مختلفة مواءمة إرشادية تيسر الفهم ولا تثبت تكافؤًا معياريًا.</p><p>ولا يدل حجم القطاع في الدائرة أو لونه أو موضعه على وزن الكفاية أو أولويتها، فحجمه تابع لعدد بنوده.</p>"], ["أنواع معالجة المصادر", "<p>تأخذ معالجة النصوص في الدوائر إحدى الصور الآتية، ويُوسم كل بند بما يدل على صورته:</p><ul><li><b>النقل المباشر:</b> إيراد النص الأصلي دون تعديل جوهري، ويظهر بلغته مع ترجمته.</li><li><b>الترجمة:</b> نقل المعنى بين العربية والإنجليزية مع مراعاة المصطلح والسياق، والترجمة التي أعدتها المبادرة موسومة بذلك، ولا تُقدَّم ترجمةً رسمية للجهة المصدرة.</li><li><b>التلخيص:</b> عرض مضمون المصدر بإيجاز دون ادعاء المطابقة الحرفية، كما في تعريفات بعض الفروع.</li><li><b>الاشتقاق:</b> بناء كفاية من مضمون مرجعي بصياغة المبادرة، ويظهر النص الأصلي تحتها «شاهدًا من المصدر».</li><li><b>الصياغة:</b> عناصر تطويرية تقدمها المبادرة، موسومة بأنها صياغة، ولا تُنسب إلى أي مصدر.</li><li><b>التركيب المعرفي:</b> الربط بين عناصر من مرجعيات متعددة في بنية تصنيفية واحدة، وهو إسهام المبادرة في البنية.</li></ul><p>وعند الاشتقاق تُحدد القدرة المهنية التي يدل عليها النص، وتُصاغ أداءً مهنيًا مرغوبًا يراعي المتطلبات الأخلاقية والنظامية، ويُتجنب تحويل الأوصاف البحثية لسلوك غير مرغوب إلى كفايات، ويُوثق المصدر الذي استند إليه الاشتقاق.</p>"], ["إسهام الدوائر في قيادة التحول الرقمي", "<p>تسهم كل دائرة في جانب من قيادة التحول المؤسسي. دائرة القيادة الاستراتيجية والتنفيذية تحدد الاتجاه وتتخذ القرارات وتقود التغيير والموارد والنتائج. ودائرة الكفايات الإدارية تدعم كفاءة العمل الإداري والتواصل والمساءلة. ودائرة إدارة الأعمال تبني فهم خلق القيمة والعمليات والمالية والأسواق. ودائرة التميز والبنية المؤسسية تحسّن الأداء وتواءم الاستراتيجية مع العمليات والبيانات والتطبيقات والتقنية. ودائرة الحوكمة والمخاطر والامتثال تضبط القرارات والمسؤوليات والمخاطر والالتزام واستمرارية الأعمال.</p><p>ودائرة نظم المعلومات تبني فهم الأنظمة والتقنيات التي تقوم عليها البيئة الرقمية. ودائرة الذكاء الاصطناعي تتناول فهم تطبيقاته وقيادتها وحوكمتها وتوظيفها بمسؤولية. ودائرة البيانات تدير البيانات موردًا مؤسسيًا وتدعم جودتها وحمايتها. ودائرة الأمن السيبراني تحمي الأصول الرقمية وتعزز الصمود المؤسسي. ودائرة قيادة التحول الرقمي وإدارته تجمع ما سبق في المعايير الوطنية للتحول، ودور القائد التنفيذي للرقمنة، وكفايات الموظفين في التخطيط والبيانات والتنفيذ.</p><p>وهذه الدوائر أساس معرفي متعدد التخصصات يُبنى عليه، ولا تحصر كفايات قيادة التحول الرقمي كلها.</p>"], ["الإسهام المعرفي وإدارة الإصدارات", "<p>يتمثل الإسهام الخاص بالمبادرة في بناء المنظومة التصنيفية التكاملية للدوائر، والربط بين الحقول المهنية المتعددة، وتقديم نموذج بصري موحد للمحتوى، وتنظيم العلاقة بين المجالات والفروع والبنود، والصياغات والتوصيفات التطويرية الموسومة. وتبقى الكفايات والمعايير والنظريات المنقولة منسوبة إلى أصحابها.</p><p>وتُعامل المبادرة مشروعًا معرفيًا قابلًا للتحديث، وتشمل مسارات تطويرها مراجعة دقة الإحالات والترجمات، وتحديث المرجعيات وإصداراتها، ومعالجة التداخل بين البنود المتشابهة، والمراجعة من خبراء متخصصين، وتطوير مؤشرات الأداء وأدوات التقييم والتحقق من خصائصها القياسية. ويُوثق كل إصدار بتاريخه ونطاقه ومصادره والتغييرات الجوهرية فيه.</p>"]]);INIT.en.splice(2,0,...[["Vision, mission and objectives", "<p><b>Vision:</b> an integrated, evolving knowledge reference for the capabilities needed to lead organisations in the digital age, supporting human capability development and connecting leadership with management, technology and governance.</p><p><b>Mission:</b> to organise multidisciplinary professional knowledge related to leading digital transformation in a clear scholarly and visual structure based on documented sources, and to make it available for learning, professional development, organisational planning and research.</p><p><b>Objectives:</b> to give an overall picture of the professional fields related to digital transformation leadership; to organise the components of competency and their sources in a clear classification; to connect national and international references; to ease access to frameworks, standards and studies; to support individual and organisational development planning; to provide a basis for exploring gaps and development needs; to support researchers and practitioners in building more specialised models; and to enrich Arabic professional content in leadership and digital transformation, within a structure that can be updated as occupations, technologies and standards evolve.</p><p><b>Beneficiaries:</b> strategic and executive leaders; digital transformation leaders and programme managers; leaders in human resources and organisational development; leaders in excellence, quality and enterprise architecture; leaders in technology, data, AI, cybersecurity and governance; specialists and practitioners; researchers and academics; designers of educational and development programmes; and those planning their career paths.</p>"], ["Governing concepts and terms", "<p>References differ in how they use the terms competency, skill and task, so the initiative adopts the following working definitions for organisation and classification; each source’s own definitions remain the reference for its texts.</p><ul><li><b>Professional competency:</b> an integrated ability to apply knowledge, skill, behaviour and professional judgement to achieve suitable performance in a given context.</li><li><b>Competency, in the behavioural sense:</b> a behavioural or professional capability or attribute associated with effective performance, as defined by the reference that uses the term.</li><li><b>Skill:</b> the ability to carry out an activity or procedure, or to address a problem, with suitable methods and tools.</li><li><b>Professional task:</b> a specific activity or responsibility expected within a role or occupation.</li><li><b>Learning outcome:</b> a statement of what a learner is expected to know or be able to do after a defined learning process.</li><li><b>Behavioural indicator:</b> observable behaviour from which the practice of a competency, or one of its levels, can be inferred.</li><li><b>Proficiency level:</b> the degree to which a person can practise a competency, in terms of quality of performance, autonomy and complexity of situations.</li><li><b>Organisational level:</b> the position of a role in the organisational structure and the scope of its authority and responsibility.</li><li><b>Domain and branch:</b> a domain is a main area grouping related capabilities; a branch is a division within it, which may represent a competency, a skill, a specialism or a professional role depending on the source.</li><li><b>Reference item:</b> a unit of content in a wheel, including competencies, knowledge, skills, tasks, learning outcomes and other elements.</li></ul><p>“Competencies” in the initiative’s title denotes the general purpose the wheels serve; “reference items” is used when counting the different units of content.</p>"], ["Knowledge structure and capability layers", "<p>The initiative’s structure has six levels: the knowledge system comprising all wheels; the knowledge framework represented by each wheel; the domain; the branch; the reference item; and the developmental components (proficiency levels, indicators and evidence) where the source provides them or the initiative proposes them with a label. Each wheel keeps the nature of its references, so branches and items are not necessarily alike across wheels.</p><p>The wheels can be read in four capability layers: professional knowledge and awareness of concepts, trends and risks; specialist practice that carries out tasks and builds solutions; governance and oversight that set controls, manage risk and monitor compliance; and leadership and strategy that set direction, allocate resources and create organisational value. These layers are an integrative classification of the initiative; not all original references adopt it.</p><p>The work distinguishes three independent dimensions: proficiency in an item, the organisational level of a role, and the type of role (leadership, governance or executive). A higher organisational level does not imply proficiency in every item, and specialist proficiency does not imply a leadership role. Each source’s original levels are kept as stated, and any alignment between levels of different sources is indicative, to aid understanding, without establishing normative equivalence.</p><p>The size, colour or position of a segment in a wheel does not indicate the weight or priority of a competency; its size follows the number of its items.</p>"], ["Types of source treatment", "<p>Texts in the wheels are treated in one of the following ways, and each item is labelled accordingly:</p><ul><li><b>Direct reproduction:</b> the original text without substantive change, shown in its language with a translation.</li><li><b>Translation:</b> rendering meaning between Arabic and English with attention to terminology and context; translations prepared by the initiative are labelled as such and are not presented as official translations by the issuing body.</li><li><b>Summary:</b> presenting a source’s content concisely without claiming literal correspondence, as in some branch definitions.</li><li><b>Derivation:</b> building a competency from source content in the initiative’s own wording, with the original text shown under it as “Source evidence”.</li><li><b>Editorial wording:</b> developmental elements offered by the initiative, labelled as editorial and attributed to no source.</li><li><b>Knowledge synthesis:</b> linking elements from multiple references in a single classification, which is the initiative’s contribution to the structure.</li></ul><p>In derivation, the professional capability indicated by the text is identified and worded as desirable professional performance that respects ethical and regulatory requirements; research descriptions of undesirable behaviour are not turned into competencies, and the source of each derivation is documented.</p>"], ["How the wheels contribute to leading digital transformation", "<p>Each wheel contributes to one aspect of leading organisational transformation. Strategic and executive leadership sets direction, takes decisions and leads change, resources and results. Administrative competencies support efficient administrative work, communication and accountability. Business administration builds an understanding of value creation, operations, finance and markets. Excellence and enterprise architecture improve performance and align strategy with processes, data, applications and technology. Governance, risk and compliance regulate decisions, responsibilities, risk, compliance and business continuity.</p><p>Information systems build an understanding of the systems and technologies underlying the digital environment. Artificial intelligence covers understanding, leading, governing and responsibly using its applications. Data manages data as an organisational resource and supports its quality and protection. Cybersecurity protects digital assets and strengthens organisational resilience. Leading and managing digital transformation brings these together in the national transformation standards, the executive role of the digital leader, and civil servants’ competencies in planning, data and execution.</p><p>The wheels are a multidisciplinary knowledge base to build on; they do not exhaust all competencies of digital transformation leadership.</p>"], ["Contribution and version management", "<p>The initiative’s own contribution lies in building the integrative classification of the wheels, connecting multiple professional fields, offering a unified visual model, organising the relationships between domains, branches and items, and the labelled developmental wording and descriptions. Transcribed competencies, standards and theories remain attributed to their owners.</p><p>The initiative is treated as an updatable knowledge project. Its development paths include checking the accuracy of references and translations, updating references and their versions, consolidating overlapping items, review by specialist experts, and developing performance indicators and assessment tools and validating their measurement properties. Each release is documented with its date, scope, sources and substantive changes.</p>"]]);
+
+function renderRefs(){const R=window.REFS;if(!R||!F.length)return;
+ const types={};F.forEach(f=>f.d.forEach(d=>d.sub.forEach(s=>(s.ty||[]).forEach(t=>types[t]=(types[t]||0)+1))));
+ const tyH=`<ul class="tys">${Object.entries(types).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<li><b>${esc(tyL(t))}</b> ${n}</li>`).join('')}</ul>`;
+ const secs=INIT[EN()?'en':'ar'].map(([h,b],i)=>`<details class="fold"${i===0?' open':''}><summary>${h}</summary><div>${b}${i===1?`<h4>${T('توزيع البنود حسب النوع','Items by type')}</h4>`+tyH:''}</div></details>`).join('');
+ const all=Object.values(R).flat(),cnt={};all.forEach(x=>{const r=rightOf(x);if(r)cnt[r.c]=(cnt[r.c]||0)+1});
+ const regSum=`<ul class="tys">${['perm','open','gov','pd','edu','quote','meth'].filter(c=>cnt[c]).map(c=>`<li><b>${EN()?RCLE[c]:RCL[c]}</b> ${cnt[c]}</li>`).join('')}</ul>`;
+ const reg=all.map(x=>{const r=rightOf(x);const xd=EN()&&window.REFS_EN&&REFS_EN[x]?REFS_EN[x]:x;const lat=/^[A-Za-z]/.test(xd);return `<tr><td${lat?' dir="ltr"':''}>${esc(xd.length>110?xd.slice(0,110)+'…':xd)}</td><td>${rightsOf(x)}${r?`<div class="rb"><b>${T('المقروء','Read')}:</b> ${esc(EN()?r.b_en:r.b)}</div><div class="rb"><b>${T('المعالجة','Action')}:</b> ${esc(EN()?r.a_en:r.a)}</div>`:''}</td></tr>`}).join('');
+ const refs=Object.entries(R).map(([g,L0])=>{const L=EN()&&window.REFS_EN?L0.map(x=>REFS_EN[x]||x):L0;const lat=/^[A-Za-z]/.test(L[0]);return `<h3>${esc(EN()?RG[g]:g)}</h3><ol${lat?' dir="ltr" style="text-align:left"':''}>${L.map(x=>`<li>${(lat?esc(x):esc(x).replace(/(\(?[A-Za-z][A-Za-z0-9 ()&:,.\-]*[A-Za-z0-9)])/g,'<bdi>$1</bdi>')).replace(/(https?:\/\/\S+?)(?=[.)]?$|\s)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')}${useOf(window.REFS_EN&&EN()?(Object.keys(REFS_EN).find(k=>REFS_EN[k]===x)||x):x)}</li>`).join('')}</ol>`}).join('');
+ $('#refs').innerHTML=`<div class="refs"><h2>${T('عن المبادرة ومراجعها','About the initiative and its references')}</h2>${secs}
+ <details class="fold"><summary>${T('سجل حقوق المصادر','Source rights register')}</summary><div><p class="ev">${T('قُرئت شروط النشر أو الترخيص المعلنة لكل مصدر في وثيقته أو في موقع الجهة المصدرة بتاريخ 12 ديسمبر 2026، وصُنّف المصدر بحسبها، وحُدد ما يلزم لنشر ما نُقل منه. والسجل وصف للحالة وليس رأيًا قانونيًا.','The stated publication or licence terms of each source were read in the source document or on the issuer’s website on 12 December 2026; each source is classified accordingly, with what its reuse requires. The register describes status and is not legal advice.')}</p>${regSum}<table class="rtab">${reg}</table></div></details>
+ <details class="fold"><summary>${T('ملحق المصادر والمراجع','Appendix: Sources and References')}</summary><div>${refs}</div></details></div>`}
+fetch('data/refs.json').then(r=>r.json()).then(R=>{window.REFS=R;renderRefs()}).catch(()=>{});fetch('data/refs_en.json').then(r=>r.json()).then(R=>{window.REFS_EN=R;renderRefs()}).catch(()=>{});
+addEventListener('hashchange',()=>{if(view==='refs')setView('panel')});
+Promise.all(IDS.map(id=>fetch(`data/${id}.json`).then(r=>{if(!r.ok)throw new Error(id);return r.json()}))).then(all=>{
+ F=all;const CODE={ld:'LD',admin:'AD',ba:'BA',ex:'EX',gr:'GR',is:'IS',ai:'AI',dt:'DT',cy:'CY',dtl:'DTL'};
+ F.forEach(f=>{const cnt={};f.d.forEach(d=>d.sub.forEach(s=>s.k.forEach(k=>cnt[k]=(cnt[k]||0)+1)));f.uniq=Object.keys(cnt).length;
+  f.d.forEach((d,di)=>d.sub.forEach((s,si)=>{s.ids=s.k.map((k,ci)=>`${CODE[f.id]||f.id}-${di+1}.${si+1}-${String(ci+1).padStart(2,'0')}`);if(f.uniq<f.d.reduce((a,x)=>a+x.sub.reduce((b,y)=>b+y.k.length,0),0))s.shared=s.k.map(k=>cnt[k])}))});
+ buildTabs();applyStatic();renderRefs();
+ addEventListener('hashchange',route);
+ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(route);
+}).catch(()=>{$('#panel').innerHTML='<p>تعذّر تحميل بيانات الدوائر. أعد تحميل الصفحة.</p>'});
+}
+
+</script>
+<style>@media(min-width:900px){nav{flex-wrap:wrap;justify-content:center;overflow:visible;-webkit-mask-image:none;mask-image:none}}@media(max-width:640px){header{padding-top:14px}h1{font-size:26px}.lede{font-size:15px;line-height:1.6}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-top:10px}nav button{min-height:40px;padding:4px 6px;font-size:14.5px;white-space:normal;line-height:1.3;border-radius:12px}.tsep{display:none}nav button.solo{grid-column:1/-1}}</style>
+</body>
+</html>

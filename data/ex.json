@@ -1,0 +1,1197 @@
+{
+ "id": "ex",
+ "tab": "التميز والبنية المؤسسية",
+ "t": "إطار كفايات التميز المؤسسي والبنية المؤسسية",
+ "c": "التميز|والبنية|المؤسسية",
+ "about": "يجمع هذا الإطار حقلين يحتاجهما قائد التميز والتحول. الأول التميز المؤسسي وإدارة الجودة: القيادة، والتخطيط الاستراتيجي ونشره، وعناصر الإدارة، وأدوات الجودة، والتمحور حول العميل، وسلسلة الإمداد، والتدريب. والثاني البنية المؤسسية: مواءمة الاستراتيجية التقنية مع رسالة المنظمة وعملياتها، وبنية الحلول، وإدارة البيانات، وتصميم البنية التحتية. أما كفايات القيادة الاستراتيجية فلها دائرة مستقلة.",
+ "method": "المجالات الستة الأولى منقولة من جسم المعرفة لشهادة مدير الجودة والتميز المؤسسي (CMQ/OE) الصادر عن الجمعية الأمريكية للجودة ASQ في إصدار 2026: أقسامه السبعة وأقسامها الفرعية وموضوعاتها بأسمائها، مع النص الإنجليزي وأعلى مستوى معرفي تُختبر عنده كل موضوع وفق تصنيف بلوم المعدّل (2001). وجُمع القسمان السادس والسابع في مجال واحد لأن موضوعاتهما غير مقسمة فرعيًا. ونماذج التميز المؤسسي مثل EFQM تقع في هذا الجسم ضمن «نماذج الجودة ونظرياتها». والمجال السابع منقول من إطار المهارات للعصر الرقمي SFIA في إصداره التاسع: أربع مهارات، كفايات كل منها هي الأنشطة المنصوص عليها في إرشاداتها بنصها، ومستويات الإتقان فيها هي أعلى ثلاثة مستويات مسؤولية معرّفة للمهارة، مترجمة ترجمة مختصرة. أما تعريفات فروع المجالات الستة الأولى فتلخيص لمضمون موضوعاتها، لأن النص التفصيلي للجسم لم يُنقل.",
+ "levels": [
+  {
+   "n": "أساسي",
+   "d": "يقابل مستويي التذكر والفهم في تصنيف بلوم، وفي SFIA أدنى المستويات الثلاثة المعرّفة للمهارة: يعرف المفاهيم ويشرحها ويعمل بتوجيه.",
+   "n_en": "Foundational",
+   "d_en": "Corresponds to the Remember and Understand levels of Bloom’s taxonomy, and in SFIA to the lowest of the three levels defined for the skill: knows and explains concepts and works under guidance."
+  },
+  {
+   "n": "متمكن",
+   "d": "يقابل مستويي التطبيق والتحليل، وفي SFIA المستوى الأوسط: يطبق الأساليب باستقلال ويحلل المواقف ويختار الأدوات الملائمة.",
+   "n_en": "Proficient",
+   "d_en": "Corresponds to the Apply and Analyse levels, and in SFIA to the middle level: applies methods independently, analyses situations and chooses suitable tools."
+  },
+  {
+   "n": "خبير",
+   "d": "يقابل مستويي التقويم والإبداع، وفي SFIA أعلى المستويات الثلاثة: يقيّم البدائل ويصمم الأنظمة والحلول ويضع السياسات ويقود غيره.",
+   "n_en": "Expert",
+   "d_en": "Corresponds to the Evaluate and Create levels, and in SFIA to the highest of the three levels: evaluates alternatives, designs systems and solutions, sets policy and leads others."
+  }
+ ],
+ "d": [
+  {
+   "n": "القيادة",
+   "def": "يتناول هذا المجال قيادة المنظمة وفرقها: الهياكل التنظيمية، وأدوار القادة والمديرين، وإدارة التغيير والتمكين، وبناء الفرق، وحوكمة الأعمال وأخلاقياتها.",
+   "sub": [
+    {
+     "n": "الهياكل التنظيمية وتحديات القيادة",
+     "s": "الهياكل وتحديات القيادة",
+     "def": "فهم أنماط الهياكل التنظيمية وأثرها، والتمييز بين أدوار القائد والمدير، وقيادة التغيير والتمكين.",
+     "k": [
+      "الهياكل التنظيمية",
+      "أدوار القادة ومسؤولياتهم",
+      "أدوار المديرين ومسؤولياتهم",
+      "إدارة التغيير",
+      "أساليب القيادة",
+      "التمكين"
+     ],
+     "en": [
+      "Organizational Structures",
+      "Roles and responsibilities of leaders",
+      "Roles and responsibilities of managers",
+      "Change management",
+      "Leadership techniques",
+      "Empowerment"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تحليل (4)",
+      "تقويم (5)",
+      "إبداع (6)",
+      "تحليل (4)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "A. Organizational Structures; B. Leadership Challenges",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Organisational Structures and Leadership Challenges",
+     "s_en": "Structures and Leadership Challenges",
+     "tag_en": "CMQ/OE",
+     "def_en": "Understanding types of organisational structure and their effects, distinguishing the roles of leader and manager, and leading change and empowerment."
+    },
+    {
+     "n": "الفرق وعملياتها",
+     "s": "الفرق وعملياتها",
+     "def": "بناء الفرق وإدارتها عبر مراحل نموها، وتوزيع أدوارها، وتقييم أدائها.",
+     "k": [
+      "أنواع الفرق",
+      "مراحل تطور الفريق",
+      "أساليب بناء الفريق",
+      "أدوار أعضاء الفريق ومسؤولياتهم",
+      "أداء الفريق وتقييمه"
+     ],
+     "en": [
+      "Types of teams",
+      "Stages of team development",
+      "Team-building techniques",
+      "Team roles and responsibilities",
+      "Team performance and evaluation"
+     ],
+     "kt": [
+      "فهم (2)",
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "C. Teams and Team Processes",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Teams and Team Processes",
+     "s_en": "Teams and Team Processes",
+     "tag_en": "CMQ/OE",
+     "def_en": "Building and managing teams through their stages of development, assigning roles and evaluating performance."
+    },
+    {
+     "n": "حوكمة الأعمال والأخلاقيات والامتثال",
+     "s": "الحوكمة والأخلاقيات",
+     "def": "الالتزام بمدونة الأخلاقيات المهنية، والامتثال للأنظمة، وحفظ السرية.",
+     "k": [
+      "مدونة الأخلاقيات المهنية للجمعية الأمريكية للجودة",
+      "الامتثال",
+      "السرية"
+     ],
+     "en": [
+      "ASQ code of ethics",
+      "Compliance",
+      "Confidentiality"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "D. Business Governance, Ethics and Compliance",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Business Governance, Ethics and Compliance",
+     "s_en": "Governance and Ethics",
+     "tag_en": "CMQ/OE",
+     "def_en": "Adhering to the code of professional ethics, complying with regulations and maintaining confidentiality."
+    }
+   ],
+   "s": "القيادة",
+   "n_en": "Leadership",
+   "s_en": "Leadership",
+   "def_en": "This domain covers leading the organisation and its teams: organisational structures, the roles of leaders and managers, change management and empowerment, team building, and business governance and ethics."
+  },
+  {
+   "n": "تطوير الخطة الاستراتيجية ونشرها",
+   "def": "يتناول هذا المجال بناء الخطة الاستراتيجية بتحليل بيئة الأعمال، ونشرها في خطط تكتيكية وموارد ومؤشرات أداء.",
+   "sub": [
+    {
+     "n": "نماذج التخطيط وتحليل بيئة الأعمال",
+     "s": "نماذج التخطيط والبيئة",
+     "def": "استخدام نماذج التخطيط الاستراتيجي، وتحليل المخاطر وقوى السوق وأصحاب المصلحة والتقنية والقدرات الداخلية والعوامل التنظيمية.",
+     "k": [
+      "نماذج التخطيط الاستراتيجي",
+      "تحليل المخاطر",
+      "قوى السوق",
+      "تحليل أصحاب المصلحة",
+      "التقنية",
+      "تحليل القدرات الداخلية",
+      "العوامل القانونية والتنظيمية والقطاعية"
+     ],
+     "en": [
+      "Strategic Planning Models",
+      "Risk analysis",
+      "Market forces",
+      "Stakeholder analysis",
+      "Technology",
+      "Internal capability analysis",
+      "Legal, regulatory and industry factors"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تحليل (4)",
+      "تحليل (4)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "A. Strategic Planning Models; B. Business Environment Analysis",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Strategic Planning Models and Business Environment Analysis",
+     "s_en": "Planning Models and Environment",
+     "tag_en": "CMQ/OE",
+     "def_en": "Using strategic planning models and analysing risks, market forces, stakeholders, technology, internal capabilities and regulatory factors."
+    },
+    {
+     "n": "نشر الخطة الاستراتيجية",
+     "s": "نشر الخطة الاستراتيجية",
+     "def": "تحويل الخطة إلى خطط تكتيكية، وتخصيص الموارد، وقياس الأداء المؤسسي، وإدماج الجودة في التنفيذ.",
+     "k": [
+      "الخطط التكتيكية",
+      "تخصيص الموارد ونشرها",
+      "قياس الأداء المؤسسي",
+      "الجودة في النشر الاستراتيجي"
+     ],
+     "en": [
+      "Tactical plans",
+      "Resource allocation and deployment",
+      "Organizational performance measurement",
+      "Quality in strategic deployment"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "إبداع (6)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "C. Strategic Plan Deployment",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Strategic Plan Deployment",
+     "s_en": "Strategic Plan Deployment",
+     "tag_en": "CMQ/OE",
+     "def_en": "Translating the plan into tactical plans, allocating resources, measuring organisational performance and integrating quality into execution."
+    }
+   ],
+   "s": "الخطة الاستراتيجية",
+   "n_en": "Strategic Plan Development and Deployment",
+   "s_en": "Strategic Plan",
+   "def_en": "This domain covers building the strategic plan by analysing the business environment and deploying it into tactical plans, resources and performance measures."
+  },
+  {
+   "n": "عناصر الإدارة وأساليبها",
+   "def": "يتناول هذا المجال المهارات الإدارية والتواصلية، وإدارة المشاريع، وبناء نظام الجودة، ونماذج الجودة ونظرياتها ومنها نماذج التميز.",
+   "sub": [
+    {
+     "n": "المهارات والقدرات الإدارية",
+     "s": "المهارات الإدارية",
+     "def": "توظيف مبادئ الإدارة ونظرياتها، وفهم ترابط الوظائف، وإدارة الموارد البشرية والمالية والمخاطر والمعرفة.",
+     "k": [
+      "مبادئ الإدارة",
+      "نظريات الإدارة وأنماطها",
+      "الترابط بين المجالات الوظيفية",
+      "إدارة الموارد البشرية",
+      "الإدارة المالية",
+      "إدارة المخاطر",
+      "إدارة المعرفة"
+     ],
+     "en": [
+      "Principles of management",
+      "Management theories and styles",
+      "Interdependence of functional areas",
+      "Human resources management",
+      "Financial management",
+      "Risk management",
+      "Knowledge management"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تطبيق (3)",
+      "فهم (2)",
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "A. Management Skills and Abilities",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Management Skills and Abilities",
+     "s_en": "Management Skills",
+     "tag_en": "CMQ/OE",
+     "def_en": "Applying management principles and theories, understanding the interdependence of functions, and managing human and financial resources, risk and knowledge."
+    },
+    {
+     "n": "مهارات التواصل وقدراته",
+     "s": "التواصل",
+     "def": "اختيار أساليب التواصل الملائمة، وتوظيف المهارات الشخصية، والتواصل في بيئة عالمية وعبر التقنية.",
+     "k": [
+      "أساليب التواصل",
+      "المهارات الشخصية",
+      "التواصل في الاقتصاد العالمي",
+      "التواصل والتقنية"
+     ],
+     "en": [
+      "Communication techniques",
+      "Interpersonal skills",
+      "Communications in a global economy",
+      "Communications and technology"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تحليل (4)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "B. Communication Skills and Abilities",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Communication Skills and Abilities",
+     "s_en": "Communication",
+     "tag_en": "CMQ/OE",
+     "def_en": "Choosing suitable communication methods, using interpersonal skills, and communicating in a global environment and through technology."
+    },
+    {
+     "n": "إدارة المشاريع",
+     "s": "إدارة المشاريع",
+     "def": "تخطيط المشاريع وتقديرها، ورصد أنشطتها وقياسها، وتوثيقها.",
+     "k": [
+      "أساسيات إدارة المشاريع",
+      "أدوات تخطيط المشاريع وتقديرها",
+      "قياس أنشطة المشروع ورصدها",
+      "توثيق المشروع"
+     ],
+     "en": [
+      "Project management basics",
+      "Project planning and estimation tools",
+      "Measure and monitor project activity",
+      "Project documentation"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تطبيق (3)",
+      "تقويم (5)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "C. Project Management",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Project Management",
+     "s_en": "Project Management",
+     "tag_en": "CMQ/OE",
+     "def_en": "Planning and estimating projects, monitoring and measuring their activities, and documenting them."
+    },
+    {
+     "n": "نظام الجودة",
+     "s": "نظام الجودة",
+     "def": "صياغة رسالة الجودة وسياستها، وتخطيط نظام الجودة ونشره وتوثيقه، وتقييم فاعليته.",
+     "k": [
+      "رسالة الجودة وسياستها",
+      "تخطيط الجودة ونشرها وتوثيقها",
+      "فاعلية نظام الجودة"
+     ],
+     "en": [
+      "Quality mission and policy",
+      "Quality planning, deployment, and documentation",
+      "Quality system effectiveness"
+     ],
+     "kt": [
+      "إبداع (6)",
+      "إبداع (6)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "D. Quality System",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Quality System",
+     "s_en": "Quality System",
+     "tag_en": "CMQ/OE",
+     "def_en": "Formulating the quality mission and policy, planning, deploying and documenting the quality system, and evaluating its effectiveness."
+    },
+    {
+     "n": "نماذج الجودة ونظرياتها",
+     "s": "نماذج الجودة ونظرياتها",
+     "def": "تطبيق معايير إدارة الجودة ومنهجياتها وفلسفاتها، ومنها نماذج التميز المؤسسي.",
+     "k": [
+      "معايير إدارة الجودة",
+      "منهجيات الجودة الأخرى",
+      "فلسفات الجودة"
+     ],
+     "en": [
+      "Quality management standards",
+      "Other quality methodologies",
+      "Quality philosophies"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "تطبيق (3)",
+      "تطبيق (3)"
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "E. Quality Models and Theories",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Quality Models and Theories",
+     "s_en": "Quality Models and Theories",
+     "tag_en": "CMQ/OE",
+     "def_en": "Applying quality management standards, methodologies and philosophies, including organisational excellence models."
+    }
+   ],
+   "s": "عناصر الإدارة",
+   "n_en": "Management Elements and Methods",
+   "s_en": "Management Elements",
+   "def_en": "This domain covers management and communication skills, project management, building the quality system, and quality models and theories, including excellence models."
+  },
+  {
+   "n": "أدوات إدارة الجودة",
+   "def": "يتناول هذا المجال أدوات حل المشكلات، وإدارة العمليات والإنتاج الرشيق، والقياس الإحصائي وتحليل التباين والقدرة.",
+   "sub": [
+    {
+     "n": "أدوات حل المشكلات",
+     "s": "أدوات حل المشكلات",
+     "def": "توظيف أدوات الجودة السبع وأدوات الإدارة والتخطيط والتحسين والابتكار، وتكاليف الجودة.",
+     "k": [
+      "أدوات الجودة السبع التقليدية",
+      "أدوات الإدارة والتخطيط الأساسية",
+      "أدوات تحسين العمليات",
+      "أدوات الابتكار والإبداع",
+      "تكلفة الجودة"
+     ],
+     "en": [
+      "The seven classic quality tools",
+      "Basic management and planning tools",
+      "Process improvement tools",
+      "Innovation and creativity tools",
+      "Cost of quality"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تطبيق (3)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "A. Problem-Solving Tools",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Problem-solving Tools",
+     "s_en": "Problem-solving Tools",
+     "tag_en": "CMQ/OE",
+     "def_en": "Using the seven basic quality tools and management, planning, improvement and innovation tools, and the cost of quality."
+    },
+    {
+     "n": "إدارة العمليات",
+     "s": "إدارة العمليات",
+     "def": "تحديد أهداف العمليات وتحليلها، وتطبيق أدوات الإنتاج الرشيق، وفهم نظرية القيود.",
+     "k": [
+      "أهداف العمليات",
+      "تحليل العمليات",
+      "أدوات الإنتاج الرشيق",
+      "نظرية القيود"
+     ],
+     "en": [
+      "Process goals",
+      "Process analysis",
+      "Lean tools",
+      "Theory of constraints"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تقويم (5)",
+      "تطبيق (3)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "B. Process Management",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Process Management",
+     "s_en": "Process Management",
+     "tag_en": "CMQ/OE",
+     "def_en": "Setting and analysing process goals, applying lean tools and understanding the theory of constraints."
+    },
+    {
+     "n": "القياس: التقييم والمؤشرات",
+     "s": "القياس والمؤشرات",
+     "def": "استخدام الإحصاء والمعاينة وتحليل أنظمة القياس والاتجاهات والتباين والقدرة والموثوقية.",
+     "k": [
+      "الاستخدام الأساسي للإحصاء",
+      "المعاينة",
+      "التحليل الإحصائي",
+      "تحليل أنظمة القياس",
+      "تحليل الاتجاهات والأنماط",
+      "تباين العمليات",
+      "قدرة العملية",
+      "مصطلحات الموثوقية"
+     ],
+     "en": [
+      "Basic statistical use",
+      "Sampling",
+      "Statistical analysis",
+      "Measurement systems analysis",
+      "Trend and pattern analysis",
+      "Process variation",
+      "Process capability",
+      "Reliability terminology"
+     ],
+     "kt": [
+      "تطبيق (3)",
+      "فهم (2)",
+      "تقويم (5)",
+      "فهم (2)",
+      "تقويم (5)",
+      "تحليل (4)",
+      "فهم (2)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "C. Measurement: Assessment and Metrics",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Measurement: Assessment and Metrics",
+     "s_en": "Measurement and Metrics",
+     "tag_en": "CMQ/OE",
+     "def_en": "Using statistics, sampling, measurement system analysis, trends, variation, capability and reliability."
+    }
+   ],
+   "s": "أدوات الجودة",
+   "n_en": "Quality Management Tools",
+   "s_en": "Quality Tools",
+   "def_en": "This domain covers problem-solving tools, process management and lean production, and statistical measurement and analysis of variation and capability."
+  },
+  {
+   "n": "المنظمات المتمحورة حول العميل",
+   "def": "يتناول هذا المجال تحديد العملاء الداخليين والخارجيين وتقسيمهم، وإدارة العلاقة معهم ورضاهم وولائهم.",
+   "sub": [
+    {
+     "n": "تحديد العملاء وتقسيمهم",
+     "s": "تحديد العملاء وتقسيمهم",
+     "def": "تحديد العملاء الداخليين والخارجيين وتقسيمهم، والتقييم النوعي لاحتياجاتهم.",
+     "k": [
+      "العملاء الداخليون",
+      "العملاء الخارجيون",
+      "تقسيم العملاء",
+      "التقييم النوعي"
+     ],
+     "en": [
+      "Internal customers",
+      "External customers",
+      "Customer segmentation",
+      "Qualitative assessment"
+     ],
+     "kt": [
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تحليل (4)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "A. Customer Identification and Segmentation",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Customer Identification and Segmentation",
+     "s_en": "Customer Identification and Segmentation",
+     "tag_en": "CMQ/OE",
+     "def_en": "Identifying and segmenting internal and external customers and qualitatively assessing their needs."
+    },
+    {
+     "n": "إدارة العلاقة مع العملاء",
+     "s": "إدارة العلاقة مع العملاء",
+     "def": "تحليل احتياجات العملاء، وبناء رضاهم وولائهم، وتطبيق مبادئ خدمتهم، وإدارة العملاء المتعددين والمتنوعين.",
+     "k": [
+      "احتياجات العملاء",
+      "رضا العملاء وولاؤهم",
+      "مبادئ خدمة العملاء",
+      "إدارة العملاء المتعددين والمتنوعين"
+     ],
+     "en": [
+      "Customer needs",
+      "Customer satisfaction and loyalty",
+      "Customer service principles",
+      "Multiple and diverse customer management"
+     ],
+     "kt": [
+      "تحليل (4)",
+      "إبداع (6)",
+      "تطبيق (3)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "B. Customer Relationship Management",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Customer Relationship Management",
+     "s_en": "Customer Relationship Management",
+     "tag_en": "CMQ/OE",
+     "def_en": "Analysing customer needs, building satisfaction and loyalty, applying customer service principles and managing multiple and diverse customers."
+    }
+   ],
+   "s": "التمحور حول العميل",
+   "n_en": "Customer-focused Organisations",
+   "s_en": "Customer Focus",
+   "def_en": "This domain covers identifying and segmenting internal and external customers and managing relationships with them, their satisfaction and their loyalty."
+  },
+  {
+   "n": "سلسلة الإمداد والتدريب والتطوير",
+   "def": "يتناول هذا المجال إدارة الموردين ومخاطرهم وأدائهم وشراكاتهم، وتخطيط التدريب وتحليل احتياجاته وتقييم فاعليته.",
+   "sub": [
+    {
+     "n": "إدارة سلسلة الإمداد",
+     "s": "إدارة سلسلة الإمداد",
+     "def": "اختيار الموردين واعتمادهم، وإدارة مخاطرهم وأدائهم وتحسينه، وبناء الشراكات، ولوجستيات قبول المواد.",
+     "k": [
+      "اختيار الموردين واعتمادهم",
+      "إدارة مخاطر الموردين",
+      "التواصل مع الموردين",
+      "أداء الموردين",
+      "تحسين الموردين",
+      "اعتماد الموردين والشراكات والتحالفات",
+      "لوجستيات الموردين وقبول المواد"
+     ],
+     "en": [
+      "Supplier Selection and Approval",
+      "Supplier Risk Management",
+      "Supplier Communications",
+      "Supplier Performance",
+      "Supplier Improvement",
+      "Supplier Certification, Partnerships, and Alliances",
+      "Supplier Logistics and Material Acceptance"
+     ],
+     "kt": [
+      "تحليل (4)",
+      "تقويم (5)",
+      "تطبيق (3)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "تقويم (5)",
+      "فهم (2)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "VI. Supply Chain Management",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Supply Chain Management",
+     "s_en": "Supply Chain Management",
+     "tag_en": "CMQ/OE",
+     "def_en": "Selecting and certifying suppliers, managing and improving their risk and performance, building partnerships, and logistics for receiving materials."
+    },
+    {
+     "n": "التدريب والتطوير",
+     "s": "التدريب والتطوير",
+     "def": "إعداد خطط التدريب، وتحليل الاحتياجات، وتطوير المواد وتقديمها، وتقييم فاعلية التدريب.",
+     "k": [
+      "خطط التدريب",
+      "تحليل الاحتياجات التدريبية",
+      "مواد التدريب وتطويرها وتقديمها",
+      "فاعلية التدريب وتقييمه"
+     ],
+     "en": [
+      "Training Plans",
+      "Training Needs Analysis",
+      "Training Materials, Development, and Delivery",
+      "Training Effectiveness and Evaluation"
+     ],
+     "kt": [
+      "إبداع (6)",
+      "تقويم (5)",
+      "تطبيق (3)",
+      "تقويم (5)"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tag": "CMQ/OE",
+     "src_en": "VII. Training and Development",
+     "ty": [
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي",
+      "موضوع معرفي"
+     ],
+     "n_en": "Training and Development",
+     "s_en": "Training and Development",
+     "tag_en": "CMQ/OE",
+     "def_en": "Preparing training plans, analysing needs, developing and delivering materials, and evaluating training effectiveness."
+    }
+   ],
+   "s": "الإمداد والتدريب",
+   "n_en": "Supply Chain, Training and Development",
+   "s_en": "Supply and Training",
+   "def_en": "This domain covers managing suppliers, their risks, performance and partnerships, and planning training, analysing its needs and evaluating its effectiveness."
+  },
+  {
+   "n": "البنية المؤسسية",
+   "def": "يتناول هذا المجال البنية المؤسسية بطبقاتها: مواءمة الاستراتيجية التقنية مع الأعمال، وبنية الحلول، وإدارة البيانات، وتصميم البنية التحتية، كما يحددها إطار SFIA.",
+   "sub": [
+    {
+     "n": "بنية المؤسسة والأعمال",
+     "s": "بنية المؤسسة والأعمال",
+     "def": "مهارة من إطار SFIA في إصداره التاسع، رمزها STPL، معرّفة في المستويات 5، 6، 7.",
+     "q": "مواءمة الاستراتيجية التقنية للمنظمة مع رسالتها واستراتيجيتها وعملياتها، وتوثيق ذلك بالنماذج المعمارية.",
+     "qen": "Aligning an organisation's technology strategy with its business mission, strategy and processes and documenting this using architectural models.",
+     "k": [
+      "ترجمة استراتيجيات الأعمال وأهدافها إلى نموذج تشغيلي",
+      "تقييم القدرات الحالية وتحديد التغييرات اللازمة لتحقيق الأهداف",
+      "تطوير خرائط الطريق وتحديثها لتوجيه الانتقال إلى الوضع المستقبلي",
+      "وصف العلاقات المتبادلة بين الأفراد والمنظمة والخدمات والعمليات والبيانات والمعلومات والتقنية والبيئة الخارجية",
+      "بناء النماذج والمناظير المعمارية التي تجسد المبادئ الرئيسة لمستقبل المنظمة وتطورها، وتحديثها وصيانتها",
+      "تطبيق ممارسات البنية المؤسسية الداعمة للعمل التكراري والرشيق",
+      "تفسير أهداف الأعمال ومحركاتها",
+      "توثيق القيود والمعايير والمبادئ التوجيهية اللازمة لتحديد التطور المطلوب وضمانه وحوكمته، وإيصالها",
+      "توظيف النماذج والعمليات المعمارية لتيسير التغيير في هيكل المنظمة وعملياتها ومعلوماتها وبياناتها ونظمها وبنيتها التحتية",
+      "بيان مواضع إفادة المؤسسة من الخدمات السحابية وأسبابها"
+     ],
+     "en": [
+      "translating business strategies and objectives into an operating model",
+      "assessing current capabilities and identifying required changes to achieve objectives",
+      "developing and maintaining roadmaps to guide the transition from the current state to the future state",
+      "describing the interrelationships between people, organisation, services, processes, data, information, technology and the external environment",
+      "creating, iterating and maintaining architectural models and views that embody key principles for the organisation's future state and evolution",
+      "implementing enterprise architecture working practices to support and enable iterative/agile working",
+      "interpreting business goals and drivers",
+      "documenting and communicating constraints, standards and guiding principles necessary to define, assure and govern the required evolution",
+      "using architectural models and processes to facilitate changes in the organisation's structure, business processes, information or data, business systems and infrastructure",
+      "describing where and why the enterprise will benefit from cloud-based services."
+     ],
+     "kt": [
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL",
+      "SFIA STPL"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 5) يطور النماذج والخطط لتنفيذ استراتيجية الأعمال مستثمرًا فرص تحسين أدائها، ويسهم في إعداد استراتيجية قدرات النظم ومراجعتها، ويبني خرائط الطريق ويحدثها، ويحدد المتطلبات ويصف عمليات أعمال فعالة بتحسين التقنية وممارسات البيانات والتنظيم والأدوار والإجراءات والتجهيزات.",
+      "(المستوى 6) يطور بنية وعمليات على مستوى المؤسسة تُدمج بها إدارة التغيير الاستراتيجي، ويقود إعداد استراتيجية قدرات النظم ومراجعتها، ويطور خرائط طريق البنية المؤسسية بتأييد أصحاب المصلحة، ويرصد اتجاهات السوق والبيئة ويرتبها ويحدد الاستراتيجيات البديلة، ويعد دراسات الجدوى للمبادرات الكبرى، ويضع الاستراتيجيات والسياسات والمعايير التي تضمن الاتساق بين استراتيجيات الأعمال والتقنية والتحول.",
+      "(المستوى 7) يوجه تطوير بنية وعمليات على مستوى المؤسسة تُدمج بها التطبيقات الاستراتيجية للتغيير في إدارة المنظمة، ويوجه إعداد استراتيجية قدرات المؤسسة ومراجعتها، ويشرف على خرائط طريق التحول طويل المدى، ويحدد منافع الاستراتيجيات البديلة، ويضمن الاتساق بين استراتيجيات الأعمال وأنشطة التحول وتوجهات التقنية."
+     ],
+     "tag": "مهارة SFIA",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ],
+     "n_en": "Enterprise and Business Architecture",
+     "s_en": "Enterprise and Business Architecture",
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, code STPL, defined at levels 5, 6 and 7.",
+     "l_en": [
+      "(Level 5) Develops models and plans to execute the business strategy, taking opportunities to improve its performance; contributes to developing and reviewing the systems capability strategy; builds and updates roadmaps; identifies requirements and describes effective business processes by improving technology, data practices, organisation, roles, procedures and equipment.",
+      "(Level 6) Develops enterprise-level architecture and processes that embed strategic change management; leads the development and review of the systems capability strategy; develops enterprise architecture roadmaps with stakeholder support; tracks and prioritises market and environmental trends and identifies alternative strategies; prepares business cases for major initiatives; and sets strategies, policies and standards that ensure consistency between business, technology and transformation strategies.",
+      "(Level 7) Directs the development of enterprise-level architecture and processes that embed the strategic application of change in the organisation’s management; directs the development and review of the enterprise capability strategy; oversees long-term transformation roadmaps; determines the benefits of alternative strategies; and ensures consistency between business strategies, transformation activities and technology direction."
+     ]
+    },
+    {
+     "n": "بنية الحلول",
+     "s": "بنية الحلول",
+     "def": "مهارة من إطار SFIA في إصداره التاسع، رمزها ARCH، معرّفة في المستويات 4، 5، 6.",
+     "q": "تطوير بنية حلول متعددة الأبعاد وإيصالها لتحقيق نتائج الأعمال المتفق عليها.",
+     "qen": "Developing and communicating a multi-dimensional solution architecture to deliver agreed business outcomes.",
+     "k": [
+      "تحديد التشغيل والصيانة المخططين للحل في بيئة الإنتاج، ومنها التغييرات في الخدمات والعمليات والتنظيم ونماذج التشغيل والتقنية",
+      "ضمان توافق مكونات الحل القائمة والمخططة مع البنى والاستراتيجيات والسياسات والمعايير والممارسات ذات الصلة",
+      "مراعاة متطلبات الأمن والخصوصية واختبار الحلول",
+      "مراعاة البنى والاستراتيجيات والسياسات والمعايير والممارسات ذات الصلة",
+      "تحديد الخدمات السحابية الملائمة، وتقييم آثارها في التكلفة، وتحسين كفاءة التكلفة",
+      "تطوير خرائط طريق لنقل المكونات إلى الخدمات السحابية",
+      "تطوير خريطة طريق التنفيذ وإيصالها",
+      "تقديم التوجيه والحوكمة المبنية على المخاطر لدعم تنفيذ الحل، ومنها إدارة طلبات التغيير والانحراف عن المواصفات"
+     ],
+     "en": [
+      "defining the planned operation and maintenance of the solution within a production environment, including changes to services, processes, organisation and operating models as well as technology",
+      "ensuring existing and planned solution components are compatible with relevant architectures, strategies, policies, standards and practices",
+      "considering requirements for security, privacy and testing of solutions",
+      "taking account of relevant architectures, strategies, policies, standards and practices",
+      "identifying appropriate cloud services, evaluating their cost implications and optimising for cost-efficiency",
+      "developing roadmaps to migrate components to cloud services",
+      "developing and communicating an implementation roadmap",
+      "providing guidance and risk-based governance to support solution implementation including managing requests for changes and deviations from specifications."
+     ],
+     "kt": [
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH",
+      "SFIA ARCH"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يسهم في تطوير بنى الحلول في مجالات أعمال أو بنية تحتية أو وظائف محددة، ويحدد البنى البديلة ويقيّم مفاضلاتها في التكلفة والأداء وقابلية التوسع، ويوثق القرارات المعمارية الجوهرية، ويعد مواصفات المكونات والطبقات والواجهات، ويواءم الحلول مع معايير البنية المؤسسية وبنية الحلول ومنها الأمن.",
+      "(المستوى 5) يقود تطوير بنى الحلول في مجالات محددة، ويقود إعداد الخطط التقنية ويضمن توافر الموارد والأدوات والأساليب، ويقدم التوجيه والحوكمة التقنية لتطوير الحلول وتكاملها، ويقيّم طلبات التغيير والانحراف ويوصي بالإجراء، ويضمن التطبيق الصحيح للاستراتيجيات والسياسات والمعايير التقنية ومنها الأمن وإدارة التكلفة.",
+      "(المستوى 6) يقود تطوير بنى الحلول المعقدة بما يتسق مع المتطلبات المتفق عليها، ويضع سياسات اختيار مكونات بنية الحلول ومبادئه وممارساته، ويدير المفاضلات بين المتطلبات الوظيفية وجودة الخدمة وكفاءة التكلفة وإدارة النظم في مجال كبير من المنظمة، وينسق البنية المستهدفة ويديرها عبر مشاريع متعددة ويحافظ على استقرارها واتساقها."
+     ],
+     "tag": "مهارة SFIA",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ],
+     "n_en": "Solution Architecture",
+     "s_en": "Solution Architecture",
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, code ARCH, defined at levels 4, 5 and 6.",
+     "l_en": [
+      "(Level 4) Contributes to developing solution architectures in specific business, infrastructure or functional areas; identifies alternative architectures and evaluates their trade-offs in cost, performance and scalability; documents significant architectural decisions; prepares specifications for components, layers and interfaces; and aligns solutions with enterprise and solution architecture standards, including security.",
+      "(Level 5) Leads the development of solution architectures in specific areas; leads the preparation of technical plans and ensures resources, tools and methods are available; provides technical guidance and governance for solution development and integration; evaluates change and deviation requests and recommends action; and ensures the correct application of technical strategies, policies and standards, including security and cost management.",
+      "(Level 6) Leads the development of complex solution architectures consistent with agreed requirements; sets policies, principles and practices for selecting solution architecture components; manages trade-offs between functional requirements, quality of service, cost efficiency and systems management across a large area of the organisation; and coordinates and manages the target architecture across multiple projects, maintaining its stability and consistency."
+     ]
+    },
+    {
+     "n": "إدارة البيانات",
+     "s": "إدارة البيانات",
+     "def": "مهارة من إطار SFIA في إصداره التاسع، رمزها DATM، معرّفة في المستويات 4، 5، 6.",
+     "q": "تطوير الخطط والسياسات والممارسات التي تضبط الأصول البيانية وتحميها وتعظم قيمتها وحوكمتها، وتطبيقها.",
+     "qen": "Developing and implementing plans, policies and practices that control, protect and optimise the value and governance of data assets.",
+     "k": [
+      "تطوير سياسات حوكمة البيانات وإنفاذها لضمان جودة البيانات والامتثال والاستخدام الأخلاقي",
+      "تطوير الخطط والسياسات والممارسات في مجالات منها التصنيف والتخزين والأمن والجودة والمشاركة والإتاحة والاسترجاع والاحتفاظ والنشر",
+      "إدارة البيانات بجميع أشكالها بما يتوافق مع أهداف الأعمال والمتطلبات التنظيمية",
+      "تحليل هياكل المعلومات، ومنها التحليل المنطقي للتصنيفات والأنطولوجيات والبيانات والبيانات الوصفية والبيانات المرجعية للقطاع",
+      "ضمان تخزين البيانات وأرشفتها على النحو الملائم وفق التشريعات ذات الصلة",
+      "تطبيق ممارسات إدارة البيانات في الخدمات السحابية",
+      "تطبيق المبادئ الأخلاقية في التعامل مع البيانات",
+      "تطوير طرق مبتكرة لإدارة الأصول البيانية",
+      "تكامل البيانات من مصادر متعددة لدعم مسارات البيانات وتمكين عمليات إضافية عليها"
+     ],
+     "en": [
+      "developing and enforcing data governance policies to ensure data quality, compliance and ethical usage",
+      "developing plans, policies and practices related to areas including, but not limited to, classification, storage, security, quality, sharing, availability, retrieval, retention and publishing",
+      "managing data in all its forms, ensuring alignment with business objectives and regulatory requirements",
+      "analysing information structures, including logical analysis of taxonomies, ontologies, data, metadata and industry reference data",
+      "ensuring data is appropriately stored and archived, in line with relevant legislation",
+      "implementing data management practices for cloud-based services",
+      "applying ethical principles when handling data.",
+      "developing innovative ways to manage data assets",
+      "integrating data from multiple sources to support data pipelines and enable additional operations on the data."
+     ],
+     "kt": [
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM",
+      "SFIA DATM"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يصمم عمليات حوكمة البيانات وإدارة البيانات الرئيسة لمجموعات محددة منها ويطبقها، ويقيّم سلامة البيانات من مصادر متعددة، وينصح في تحويلها بين الصيغ والوسائط، ويطبق إجراءات التعامل معها، ويمكّن إتاحتها وسلامتها وقابليتها للبحث بهياكل البيانات الوصفية وتدابير الحماية.",
+      "(المستوى 5) يصمم عمليات حوكمة البيانات وإدارة البيانات الرئيسة ويطبقها على مستوى المنظمة، ويشتق هياكل الإدارة والبيانات الوصفية الداعمة للاسترجاع والتكامل والتحليل، ويتحقق باستقلال من المعلومات الخارجية، ويخطط ممارسات التخزين والمشاركة والنشر، ويعالج عوائق الاستخدام الأمثل للأصول المعلوماتية، ويقدم المشورة الخبيرة لتعظيم قيمتها مع ضمان الجودة والامتثال.",
+      "(المستوى 6) يقود التوجه الاستراتيجي لإدارة البيانات وحوكمتها ويضع سياساتها وأطرها بما يتوافق مع متطلبات الأعمال والتنظيم، ويشتق استراتيجية شاملة لإدارة البيانات الرئيسة، ويضع سياسات المنظمة ومعاييرها وإرشاداتها لإدارة البيانات مع تطبيق المبادئ الأخلاقية، ويدير عمليات الوصول المنتظم إلى مصادر البيانات الخارجية والتحقق منها وتكاملها."
+     ],
+     "tag": "مهارة SFIA",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ],
+     "n_en": "Data Management",
+     "s_en": "Data Management",
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, code DATM, defined at levels 4, 5 and 6.",
+     "l_en": [
+      "(Level 4) Designs and applies data governance and master data management processes for specific data sets; assesses the integrity of data from multiple sources; advises on transforming data between formats and media; applies data handling procedures; and enables data availability, integrity and searchability through metadata structures and protective measures.",
+      "(Level 5) Designs and applies data governance and master data management processes across the organisation; derives management and metadata structures that support retrieval, integration and analysis; independently validates external information; plans storage, sharing and publication practices; addresses obstacles to the optimal use of information assets; and gives expert advice to maximise their value while ensuring quality and compliance.",
+      "(Level 6) Leads the strategic direction of data management and governance and sets its policies and frameworks in line with business and regulatory requirements; derives a comprehensive master data management strategy; sets organisational data management policies, standards and guidelines while applying ethical principles; and manages processes for regular access to, validation and integration of external data sources."
+     ]
+    },
+    {
+     "n": "تصميم البنية التحتية",
+     "s": "تصميم البنية التحتية",
+     "def": "مهارة من إطار SFIA في إصداره التاسع، رمزها IFDN، معرّفة في المستويات 4، 5، 6.",
+     "q": "تصميم البنية التحتية التقنية لتلبية متطلبات الأعمال، مع ضمان قابليتها للتوسع وموثوقيتها وأمنها ومواءمتها للأهداف الاستراتيجية.",
+     "qen": "Designing technology infrastructure to meet business requirements, ensuring scalability, reliability, security and alignment with strategic objectives.",
+     "k": [
+      "تطوير مواصفات تصميم البنية التحتية ومخططاتها التفصيلية",
+      "ضمان التوافق والتكامل بين مكونات البنية التحتية المختلفة",
+      "تصميم البنية التحتية لقابلية التوسع والأداء والموثوقية والأمن منذ البداية",
+      "ضمان التزام التصاميم بمعايير القطاع والمتطلبات التنظيمية وبروتوكولات الأمن",
+      "التعاون مع أصحاب المصلحة لمواءمة تصميم البنية التحتية مع أهداف الأعمال",
+      "الاحتفاظ بتوثيق شامل لعملية التصميم وقراراتها",
+      "دمج الخدمات السحابية في تصميم البنية التحتية"
+     ],
+     "en": [
+      "developing detailed infrastructure design specifications and diagrams",
+      "ensuring compatibility and integration between different infrastructure components",
+      "designing infrastructure for scalability, performance, reliability and security from the outset",
+      "ensuring designs adhere to industry standards, regulatory requirements and security protocols",
+      "collaborating with stakeholders to align infrastructure design with business objectives",
+      "maintaining comprehensive documentation of the design process and decisions",
+      "integrating cloud services into the infrastructure design."
+     ],
+     "kt": [
+      "SFIA IFDN",
+      "SFIA IFDN",
+      "SFIA IFDN",
+      "SFIA IFDN",
+      "SFIA IFDN",
+      "SFIA IFDN",
+      "SFIA IFDN"
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "l": [
+      "(المستوى 4) يقود تصميم نظم البنية التحتية المعقدة، ويطور أطرًا معمارية تفصيلية تضمن تكامل مكوناتها ومنها الخدمات السحابية، ويقدم التوجيه في الممارسات ومعايير التصميم، ويراجع مواصفات التصميم ويتحقق من قابليتها للتوسع وموثوقيتها وأمنها ومواءمتها للمتطلبات.",
+      "(المستوى 5) يدير تصميم البنية التحتية بمراحله: التحليل والتنفيذ والتقييم، ويُسأل عن تحقيق أهداف التصميم ومواءمته لأهداف المنظمة، ويقدم التوجيه المرجعي في ممارسات التصميم ومنهجياته، ويقيّم التقنيات الجديدة وملاءمتها، ويضع معايير التصميم وممارساته وينفذها.",
+      "(المستوى 6) يطور سياسات المنظمة ومعاييرها وإرشاداتها وأساليبها لتصميم البنية التحتية ويدفع إلى تبنيها والالتزام بها، ويتعاون مع كبار أصحاب المصلحة لمواءمة مشاريع التصميم، ويقدم الإشراف الاستراتيجي الذي يجعل التصاميم مستشرفة للمستقبل قابلة للتوسع آمنة، ويُسأل عن النجاح الكلي لمبادراتها."
+     ],
+     "tag": "مهارة SFIA",
+     "ty": [
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني",
+      "نشاط مهني"
+     ],
+     "n_en": "Infrastructure Design",
+     "s_en": "Infrastructure Design",
+     "tag_en": "SFIA skill",
+     "def_en": "A skill in SFIA 9, code IFDN, defined at levels 4, 5 and 6.",
+     "l_en": [
+      "(Level 4) Leads the design of complex infrastructure systems; develops detailed architectural frameworks that ensure the integration of their components, including cloud services; provides guidance on design practices and standards; and reviews design specifications to verify scalability, reliability, security and alignment with requirements.",
+      "(Level 5) Manages infrastructure design through its stages of analysis, implementation and evaluation; is accountable for achieving design objectives and aligning them with organisational goals; provides authoritative guidance on design practices and methodologies; evaluates new technologies and their suitability; and sets and implements design standards and practices.",
+      "(Level 6) Develops organisational policies, standards, guidelines and methods for infrastructure design and drives their adoption and compliance; collaborates with senior stakeholders to align design projects; provides strategic oversight that makes designs future-oriented, scalable and secure; and is accountable for the overall success of its initiatives."
+     ]
+    }
+   ],
+   "s": "البنية المؤسسية",
+   "n_en": "Enterprise Architecture",
+   "s_en": "Enterprise Architecture",
+   "def_en": "This domain covers enterprise architecture in its layers: aligning technology strategy with the business, solution architecture, data management and infrastructure design, as defined by SFIA."
+  }
+ ],
+ "src": [
+  "ASQ (2026). Certified Manager of Quality/Organizational Excellence (CMQ/OE) Body of Knowledge",
+  "SFIA Foundation (2024). SFIA 9: The global skills and competency framework for a digital world، المهارات STPL وARCH وDATM وIFDN",
+  "EFQM (2024). The EFQM Model 2025، مرجع لنماذج التميز ضمن «نماذج الجودة ونظرياتها»",
+  "هيئة الحكومة الرقمية، المنهجية الوطنية للبنية المؤسسية NORA، مرجع للسياق الوطني"
+ ],
+ "studies": [
+  {
+   "ref": "Fonseca, L., Amaral, A., & Oliveira, J. (2021). Quality 4.0: The EFQM 2020 model and Industry 4.0 relationships and implications. Sustainability, 13(6), 3107. https://doi.org/10.3390/su13063107",
+   "use": "حلّل صلات نموذج EFQM بالتحول الرقمي على مستوى المعايير وإرشاداتها، ودعم إبراز فرعي الابتكار والتقنية والبيانات والمعرفة في المعيار الخامس.",
+   "use_en": "Analysed the links between the EFQM Model and digital transformation at the level of criteria and guidance, and supported highlighting the innovation and technology, and data and knowledge criterion parts in Criterion 5."
+  },
+  {
+   "ref": "Ylinen, M., & Pekkola, S. (2020). Jack-of-all-trades torn apart: Skills and competences of an enterprise architect. Proceedings of the 28th European Conference on Information Systems (ECIS), Research Papers, 13. https://aisel.aisnet.org/ecis2020_rp/13",
+   "use": "دراسة دلفي في مهارات معماري المؤسسة، خلصت إلى أنه يعمل عند تقاطع المجتمعين الاجتماعي والتقني. لذلك تضمنت فروع البنية المؤسسية كفايات تواصلية وحوكمية إلى جانب الكفايات التقنية.",
+   "use_en": "A Delphi study of enterprise architects’ skills, concluding that the architect works at the intersection of the social and technical communities. The enterprise architecture branches therefore include communication and governance items alongside technical ones."
+  }
+ ],
+ "coverage": "full",
+ "coverageNote": "كاملة: 116 كفاية منقولة بنصها؛ موضوعات جسم المعرفة CMQ/OE كلها بمستوياتها المعرفية، والأنشطة المنصوص عليها لأربع مهارات من SFIA 9. وتعريفات فروع المجالات الستة الأولى تلخيص.",
+ "tab_en": "Excellence and Enterprise Architecture",
+ "t_en": "Organisational Excellence and Enterprise Architecture Competency Framework",
+ "c_en": "Excellence|and Enterprise|Architecture",
+ "about_en": "This framework brings together two fields needed by those who lead excellence and transformation. The first is organisational excellence and quality management: leadership, strategic planning and deployment, management elements, quality tools, customer focus, supply chain and training. The second is enterprise architecture: aligning technology strategy with the organisation’s mission and operations, solution architecture, data management and infrastructure design. Strategic leadership competencies have a separate wheel.",
+ "method_en": "The first six domains are taken from the Body of Knowledge for the Certified Manager of Quality/Organizational Excellence (CMQ/OE) issued by ASQ, 2026 edition: its seven sections, their subsections and their topics by name, with the English text and the highest cognitive level at which each topic is tested according to the revised Bloom’s taxonomy (2001). Sections six and seven are combined in one domain because their topics are not subdivided. Organisational excellence models such as EFQM sit in this Body of Knowledge under “Quality models and theories”. The seventh domain is taken from SFIA 9, the Skills Framework for the Information Age: four skills, whose items are the activities stated in their guidance verbatim, and whose proficiency levels are the three highest levels of responsibility defined for the skill, in abridged translation. The definitions of the branches in the first six domains summarise the content of their topics, because the detailed text of the Body of Knowledge was not reproduced.",
+ "coverageNote_en": "Full: 116 items reproduced verbatim: all topics of the CMQ/OE Body of Knowledge with their cognitive levels, and the activities stated for four SFIA 9 skills. The branch definitions in the first six domains are summaries.",
+ "src_en": [
+  "ASQ (2026). Certified Manager of Quality/Organizational Excellence (CMQ/OE) Body of Knowledge",
+  "SFIA Foundation (2024). SFIA 9: The global skills and competency framework for a digital world, skills STPL, ARCH, DATM and IFDN",
+  "EFQM (2024). The EFQM Model 2025, a reference for excellence models under “Quality models and theories”",
+  "Digital Government Authority. National Enterprise Architecture Methodology (NORA), a reference for the national context"
+ ]
+}

@@ -1,0 +1,1237 @@
+{
+ "id": "ld",
+ "tab": "القيادة الاستراتيجية والتنفيذية",
+ "t": "إطار كفايات القيادة الاستراتيجية والتنفيذية",
+ "c": "القيادة|الاستراتيجية|والتنفيذية",
+ "about": "يصف هذا الإطار كفايات القائد في المستويات العليا والوسطى: القيادة الاستراتيجية التي تحدد وجهة المنظمة وتتخذ القرارات ذات الأثر الممتد، والقيادة التنفيذية التي تحوّل الاستراتيجية إلى نتائج عبر قيادة الأفراد وإدارة الموارد والعمليات. يعرّف Samimi وزملاؤه القيادة الاستراتيجية بأنها الوظائف التي يؤديها الأفراد في قمة المنظمة بقصد إحداث آثار استراتيجية فيها.",
+ "method": "بُني الإطار من ثلاثة مصادر. الأول: الوظائف الثماني للقائد الاستراتيجي في المراجعة المحكّمة لـ Samimi وزملائه (2022) في مجلة The Leadership Quarterly، وقد وُزعت على المجالات الثلاثة الأولى والخامس. الثاني: القدرات الثلاث التي عدّها Boal وHooijberg (2000) جوهر القيادة الاستراتيجية، وهي مجال مستقل. الثالث: المؤهلات التنفيذية الأساسية للخدمة التنفيذية العليا في الحكومة الأمريكية (OPM، 2025) بكفاياتها الفرعية، وكفايات كل فرع منها هي جمل الوصف الرسمي بنصها مع الترجمة، واستُبعد منها المؤهل الأول لارتباطه بالسياق الدستوري الأمريكي. وبُنيت المستويات الثلاثة على نتيجة Mumford وزملائه (2007) بأن متطلبات المهارات القيادية تختلف باختلاف المستوى التنظيمي، وعلى الجدارة القيادية في الأدلة السعودية. والوظائف المأخوذة من مراجعة Samimi وزملائه يظهر تحت كل منها النص الذي عرّفها به الباحثون، وكفاياتها هي الجمل التي وصفوا بها ما يفعله القائد الاستراتيجي في تلك الوظيفة، منقولة بنصها الإنجليزي مع ترجمة أمينة. واثنا عشر بندًا من جمل المراجعة تصف ما يفعله القادة وصفًا بحثيًا، وبعضها يصف سلوكًا غير مرغوب، فاشتُقت منها كفايات بصياغة المبادرة تراعي النزاهة والمسؤولية والامتثال، وتُعرض الجملة الأصلية تحت كل منها بوصفها «الشاهد من المصدر».",
+ "levels": [
+  {
+   "n": "قائد فريق",
+   "d": "المستوى الإشرافي الأول: يوجّه فريقًا ويتابع التنفيذ ضمن خطة معتمدة، وتغلب عليه المهارات المعرفية والتفاعلية.",
+   "n_en": "Team Leader",
+   "d_en": "The first supervisory level: directs a team and follows up execution within an approved plan; cognitive and interpersonal skills predominate."
+  },
+  {
+   "n": "قائد إدارة",
+   "d": "المستوى التنفيذي الأوسط: يدير وحدة أو إدارة باستقلال، ويحوّل الأهداف إلى خطط تشغيلية، وتزداد فيه مهارات الأعمال.",
+   "n_en": "Department Leader",
+   "d_en": "The middle executive level: manages a unit or department independently and turns objectives into operational plans; business skills increase."
+  },
+  {
+   "n": "قائد مؤسسة",
+   "d": "المستوى الاستراتيجي الأعلى: يحدد وجهة المنظمة ويتخذ قراراتها الكبرى ويمثلها خارجيًا، وتبلغ فيه المهارات الاستراتيجية ذروة أهميتها.",
+   "n_en": "Organisational Leader",
+   "d_en": "The highest strategic level: sets the organisation’s direction, takes its major decisions and represents it externally; strategic skills reach their peak importance."
+  }
+ ],
+ "studies": [
+  {
+   "ref": "Samimi, M., Cortes, A. F., Anderson, M. H., & Herrmann, P. (2022). What is strategic leadership? Developing a framework for future research. The Leadership Quarterly, 33(3), 101353. https://doi.org/10.1016/j.leaqua.2019.101353",
+   "use": "مراجعة شاملة نظّمت أدبيات القيادة الاستراتيجية حول ثماني وظائف يؤديها القائد: اتخاذ القرارات الاستراتيجية، والتعامل مع أصحاب العلاقة الخارجيين، وإدارة الموارد البشرية، والتحفيز والتأثير، وإدارة المعلومات، والإشراف على العمليات والإدارة، وإدارة القضايا الاجتماعية والأخلاقية، وإدارة المطالب المتعارضة. كل وظيفة منها فرع في الدائرة.",
+   "use_en": "A comprehensive review that organised the strategic leadership literature around eight functions performed by the leader: making strategic decisions, managing external stakeholders, managing human capital, motivating and influencing, managing information, overseeing operations and administration, managing social and ethical issues, and managing conflicting demands. Each function is a branch of the wheel."
+  },
+  {
+   "ref": "Boal, K. B., & Hooijberg, R. (2000). Strategic leadership research: Moving on. The Leadership Quarterly, 11(4), 515–549.",
+   "use": "حدّد جوهر القيادة الاستراتيجية في ثلاث قدرات: القدرة على التعلم (الاستيعابية)، والقدرة على التغيير (التكيفية)، والحكمة الإدارية. بُني منها مجال «القدرات الجوهرية للقائد الاستراتيجي».",
+   "use_en": "Identified the essence of strategic leadership in three capacities: the capacity to learn (absorptive), the capacity to change (adaptive) and managerial wisdom. The “Core capacities of the strategic leader” domain is built on them."
+  },
+  {
+   "ref": "Mumford, T. V., Campion, M. A., & Morgeson, F. P. (2007). The leadership skills strataplex: Leadership skill requirements across organizational levels. The Leadership Quarterly, 18(2), 154–166.",
+   "use": "صنّف متطلبات المهارات القيادية في أربع فئات: معرفية، وتفاعلية، وأعمال، واستراتيجية، تظهر بدرجات متفاوتة عبر المستويات التنظيمية. بُنيت عليه المستويات الثلاثة: قائد فريق، فقائد إدارة، فقائد مؤسسة.",
+   "use_en": "Classified leadership skill requirements into four categories (cognitive, interpersonal, business and strategic) that appear to differing degrees across organisational levels. The three levels are built on it: team leader, department leader, organisational leader."
+  }
+ ],
+ "src": [
+  "U.S. Office of Personnel Management (2025). Guide to Senior Executive Service Qualifications and the Qualifications Review Board: المؤهلات التنفيذية الأساسية وكفاياتها الفرعية",
+  "Samimi, M., Cortes, A. F., Anderson, M. H., & Herrmann, P. (2022). What is strategic leadership? Developing a framework for future research. The Leadership Quarterly, 33(3), 101353: قسم وظائف القائد الاستراتيجي الثماني",
+  "جامعة الملك خالد، دليل الجدارات الوظيفية الموحد (2026): جدارة القيادة للأدوار الإشرافية بمستوياتها الخمسة",
+  "Boal, K. B., & Hooijberg, R. (2000). Strategic leadership research: Moving on. The Leadership Quarterly, 11(4), 515–549: أساس مجال القدرات الجوهرية (صياغة موسومة)",
+  "Mumford, T. V., Campion, M. A., & Morgeson, F. P. (2007). The leadership skills strataplex. The Leadership Quarterly, 18(2), 154–166: أساس مستويات الإتقان"
+ ],
+ "d": [
+  {
+   "n": "صناعة التوجه الاستراتيجي",
+   "s": "التوجه|الاستراتيجي",
+   "def": "يجمع الوظائف المعرفية للقائد الاستراتيجي: التفكير في المدى البعيد، واتخاذ القرارات التي تلتزم بموارد كبيرة وتمتد آثارها، وإدارة المعلومات التي تُبنى عليها القرارات، والتوفيق بين الأهداف المتعارضة. ثلاثة من فروعه وظائف في إطار Samimi وزملائه، والرابع كفاية «التفكير الاستراتيجي» في المؤهلات التنفيذية.",
+   "sub": [
+    {
+     "n": "التفكير الاستراتيجي",
+     "s": "التفكير الاستراتيجي",
+     "tag": "OPM",
+     "def": "تحديد الأهداف والأولويات وتنفيذ الخطط التي تخدم مصالح المنظمة بعيدة المدى، بتقييم الظروف والموارد والقدرات والقيود والقيم.",
+     "k": [
+      "يضع الأهداف والأولويات وينفذ الخطط المتسقة مع مصالح المنظمة بعيدة المدى، بتقييم الظروف والموارد والقدرات والقيود وأهداف المنظمة وقيمها."
+     ],
+     "l": [
+      "يربط مهام فريقه بالأهداف الاستراتيجية المعلنة.",
+      "يترجم الاستراتيجية إلى أولويات لإدارته ويستشرف ما يؤثر فيها.",
+      "يصوغ استراتيجية المنظمة ويحدد خياراتها الكبرى."
+     ],
+     "ko": [
+      1
+     ],
+     "kt": [
+      "OPM 2025"
+     ],
+     "en": [
+      "Formulates objectives and priorities and implements plans consistent with the long-term interests of the organization by evaluating conditions, resources, capabilities, constraints, and organizational goals and values."
+     ],
+     "ty": [
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Strategic Thinking",
+     "s_en": "Strategic Thinking",
+     "tag_en": "OPM",
+     "def_en": "Setting objectives and priorities and implementing plans that serve the organisation’s long-term interests, by assessing conditions, resources, capabilities, constraints and values.",
+     "l_en": [
+      "Links the team’s tasks to the declared strategic objectives.",
+      "Translates the strategy into priorities for the department and anticipates what affects them.",
+      "Formulates the organisation’s strategy and sets its major options."
+     ]
+    },
+    {
+     "n": "اتخاذ القرارات الاستراتيجية",
+     "s": "القرارات الاستراتيجية",
+     "tag": "وظيفة 1",
+     "def": "اختيار مسارات عمل تلتزم بموارد كبيرة ولها آثار ممتدة في المنظمة، مثل الابتكار والاستحواذ والتنويع.",
+     "k": [
+      "اتخاذ قرارات المستويات العليا التي تتضمن تخصيصًا كبيرًا للموارد والتزامات قد تمتد آثارها في المنظمة",
+      "اتخاذ قرارات استراتيجية متنوعة، منها ما يتعلق بالابتكار والاستحواذ والتغيير الاستراتيجي والتنويع",
+      "تأجيل بعض القرارات الاستراتيجية أو تفويضها بسبب الصعوبات المحتملة أو النتائج السلبية الممكنة",
+      "إحداث تغييرات تدريجية في استراتيجية المنظمة لتغيير مسارها"
+     ],
+     "l": [
+      "يرفع للقيادة بدائل مدروسة ومعلومات دقيقة.",
+      "يتخذ قرارات ذات أثر على إدارته ويقدر عواقبها.",
+      "يتخذ القرارات الكبرى للمنظمة ويتحمل مسؤوليتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Strategic leaders influence organizations through the decisions they make. Unlike decisions made at lower organizational levels, upper echelons' decisions imply major allocations of resources and commitments that can have lasting implications for firms.",
+     "q": "يؤثر القادة الاستراتيجيون في المنظمات بالقرارات التي يتخذونها. وتختلف قرارات المستويات العليا عن قرارات المستويات الأدنى بأنها تتضمن تخصيصًا كبيرًا للموارد والتزامات قد تمتد آثارها في المنظمة.",
+     "en": [
+      "upper echelons' decisions imply major allocations of resources and commitments that can have lasting implications for firms",
+      "making a variety of strategic decisions (e.g., with regard to innovation, acquisitions, strategic change, or diversification)",
+      "Strategic leaders sometimes delay or delegate certain strategic decisions because of potential difficulties or possible negative outcomes",
+      "gradual changes in a firm's strategy could reflect significant efforts from leaders to change the course of an organization"
+     ],
+     "ty": [
+      "كفاية مشتقة",
+      "كفاية مشتقة",
+      "كفاية مشتقة",
+      "كفاية مشتقة"
+     ],
+     "dk": [
+      "اتخاذ القرارات الاستراتيجية وفق تقدير آثارها طويلة المدى ومتطلباتها من الموارد والالتزامات المؤسسية",
+      "تحليل البدائل الاستراتيجية واختيار المسارات الملائمة للابتكار والنمو والتنويع والتغيير المؤسسي",
+      "تقدير التوقيت الملائم لاتخاذ القرارات الاستراتيجية، وتحديد ما يستلزم تأجيله أو تفويضه وفق الصلاحيات والمخاطر والمسؤوليات",
+      "قيادة التغييرات الاستراتيجية التدريجية أو الجوهرية وفق احتياجات المؤسسة ومتغيرات البيئة"
+     ],
+     "dk_en": [
+      "Make strategic decisions based on their long-term implications, resource requirements, and organisational commitments",
+      "Evaluate strategic alternatives and select appropriate pathways for innovation, growth, diversification, and organisational change",
+      "Determine the appropriate timing and delegation of strategic decisions in accordance with authority, risks, and accountability",
+      "Lead incremental or fundamental strategic change in response to organisational needs and environmental developments"
+     ],
+     "n_en": "Making Strategic Decisions",
+     "s_en": "Strategic Decisions",
+     "tag_en": "Function 1",
+     "def_en": "Choosing courses of action that commit major resources and have lasting effects on the organisation, such as innovation, acquisition and diversification.",
+     "l_en": [
+      "Brings considered alternatives and accurate information to leadership.",
+      "Takes decisions with effects on the department and weighs their consequences.",
+      "Takes the organisation’s major decisions and bears responsibility for them."
+     ]
+    },
+    {
+     "n": "إدارة المعلومات",
+     "s": "إدارة المعلومات",
+     "tag": "وظيفة 5",
+     "def": "جمع المعلومات الداخلية والخارجية ومعالجتها وتوظيفها، وتقرير ما يُتاح منها وما يُشارك وما يُحجب.",
+     "k": [
+      "جمع المعلومات المتاحة في البيئتين الداخلية والخارجية ومعالجتها واستخدامها",
+      "التأثير في وصول المنظمة إلى المعلومات وفي تكاملها وتوزيعها داخلها",
+      "تأطير المعلومات وتوزيعها وحجبها، بحكم الوصول المميز إليها",
+      "توزيع الانتباه على مثيرات متنوعة في بيئات يغلب عليها عدم اليقين"
+     ],
+     "l": [
+      "يجمع المعلومات اللازمة لعمل فريقه وينقلها بدقة.",
+      "يبني نظام معلومات لإدارته يدعم القرار.",
+      "يحدد سياسات تدفق المعلومات في المنظمة وإفصاحها."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Strategic leaders gather, process, and use the information available in both internal and external environments. Besides using that information to make decisions, strategic leaders can influence the firm's access to information as well as its integration and distribution throughout the firm.",
+     "q": "يجمع القادة الاستراتيجيون المعلومات المتاحة في البيئتين الداخلية والخارجية ويعالجونها ويستخدمونها. ويؤثرون، إلى جانب استخدامها في القرار، في وصول المنظمة إلى المعلومات وفي تكاملها وتوزيعها داخلها.",
+     "en": [
+      "Strategic leaders gather, process, and use the information available in both internal and external environments",
+      "strategic leaders can influence the firm's access to information as well as its integration and distribution throughout the firm",
+      "Strategic leaders have privileged access to information and can choose to frame, distribute, and withhold it on the basis of various interests",
+      "Gathering, processing, and distributing information can shape the organization in several ways and represents a challenging effort for strategic leaders that confront a wide variety of stimuli in typically uncertain environments"
+     ],
+     "ty": [
+      "وصف بحثي",
+      "وصف بحثي",
+      "كفاية مشتقة",
+      "كفاية مشتقة"
+     ],
+     "dk": [
+      "",
+      "",
+      "إدارة إتاحة المعلومات وتوزيعها والإفصاح عنها وحمايتها وفق مبادئ النزاهة والحوكمة والسرية",
+      "توجيه الانتباه نحو المعلومات والإشارات ذات الأولوية في البيئات المعقدة وغير اليقينية"
+     ],
+     "dk_en": [
+      "",
+      "",
+      "Govern information access, distribution, disclosure, and protection in accordance with integrity, governance, and confidentiality principles",
+      "Direct attention toward priority information and environmental signals in complex and uncertain conditions"
+     ],
+     "n_en": "Managing Information",
+     "s_en": "Managing Information",
+     "tag_en": "Function 5",
+     "def_en": "Collecting, processing and using internal and external information, and deciding what is made available, what is shared and what is withheld.",
+     "l_en": [
+      "Gathers the information the team needs and conveys it accurately.",
+      "Builds an information system for the department that supports decisions.",
+      "Sets the organisation’s policies on information flow and disclosure."
+     ]
+    },
+    {
+     "n": "إدارة المطالب المتعارضة",
+     "s": "المطالب المتعارضة",
+     "tag": "وظيفة 8",
+     "def": "التوفيق بين الأهداف المتنافسة، مثل الاستكشاف والاستثمار، والمدى القصير والبعيد، وحل الخلافات داخل الفريق القيادي.",
+     "k": [
+      "التوفيق بين أهداف المنظمة واتجاهاتها المتعارضة والسعي إليها معًا، كالاستكشاف والاستثمار، والمدى البعيد والقريب",
+      "إدارة النزاعات والخلافات المؤثرة في اتجاهات القرار الجماعي",
+      "تفسير المعلومات المتعارضة والتوفيق بينها لاتخاذ قرارات ذات أثر في المنظمة"
+     ],
+     "l": [
+      "يدير التعارض بين أولويات فريقه اليومية.",
+      "يوازن بين أهداف إدارته وأهداف الإدارات الأخرى.",
+      "يحسم التعارضات الكبرى في المنظمة ويوحد الفريق القيادي."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "A prominent line of research centers on how strategic leaders reconcile and pursue conflicting goals and directions for the firm, such as exploration and exploitation or long- and short-time horizons. Their role extends to managing conflicts and disagreements.",
+     "q": "يتناول خط بحثي بارز كيف يوفّق القادة الاستراتيجيون بين أهداف المنظمة واتجاهاتها المتعارضة ويسعون إليها معًا، كالاستكشاف والاستثمار، والمدى البعيد والقريب. ويمتد دورهم إلى إدارة النزاعات والخلافات.",
+     "en": [
+      "reconcile and pursue conflicting goals and directions for the firm, such as exploration and exploitation or long- and short-time horizons",
+      "Their role extends to managing conflicts and disagreements, which can lead to significant group decision-making tendencies that influence firm performance",
+      "how strategic leaders interpret and reconcile conflicting information to make decisions with firm-level impact"
+     ],
+     "ty": [
+      "وصف بحثي",
+      "وصف بحثي",
+      "وصف بحثي"
+     ],
+     "n_en": "Managing Competing Demands",
+     "s_en": "Competing Demands",
+     "tag_en": "Function 8",
+     "def_en": "Reconciling competing goals, such as exploration and exploitation, the short and long term, and resolving disagreements within the leadership team.",
+     "l_en": [
+      "Manages conflicts between the team’s daily priorities.",
+      "Balances the department’s goals with those of other departments.",
+      "Resolves major conflicts in the organisation and unifies the leadership team."
+     ]
+    }
+   ],
+   "n_en": "Shaping Strategic Direction",
+   "s_en": "Strategic|Direction",
+   "def_en": "Brings together the cognitive functions of the strategic leader: long-term thinking, taking decisions that commit major resources and have lasting effects, managing the information on which decisions are built, and reconciling competing goals. Three of its branches are functions in the framework of Samimi and colleagues, and the fourth is the “Strategic thinking” competency in the Executive Core Qualifications."
+  },
+  {
+   "n": "التأثير وأصحاب العلاقة",
+   "s": "التأثير|وأصحاب العلاقة",
+   "def": "يجمع الوظائف التفاعلية للقائد الاستراتيجي: تحفيز الأفراد نحو الرؤية وتشكيل الثقافة، وبناء العلاقات خارج المنظمة وتمثيلها، وإدارة القضايا الاجتماعية والأخلاقية التي تمس سمعتها.",
+   "sub": [
+    {
+     "n": "التحفيز والتأثير وتشكيل الثقافة",
+     "s": "التحفيز والتأثير",
+     "tag": "وظيفة 4",
+     "def": "إلهام الأتباع نحو رؤية استراتيجية وتشكيل الثقافة التنظيمية، وهو أثر ينتقل متتابعًا عبر مستويات الهرم التنظيمي.",
+     "k": [
+      "توحيد الأتباع وتحفيزهم وتشجيعهم على السعي إلى رؤية استراتيجية",
+      "تشكيل الثقافة التنظيمية",
+      "التأثير في الأتباع في المستويات الإدارية الأدنى، ممن يقل التفاعل معهم، بأثر متتابع",
+      "صياغة الرؤى صياغة أوسع وأكثر تجريدًا مما يصوغه مديرو المستويات الأدنى"
+     ],
+     "l": [
+      "يحفز فريقه ويربط عمله بالرؤية.",
+      "يشكّل ثقافة إدارته ويؤثر في نظرائه.",
+      "يقود ثقافة المنظمة وينقل أثرها عبر مستوياتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Behaviors displayed by strategic leaders can unify, motivate, and encourage followers to pursue a strategic vision as well as shape organizational culture. ... strategic leaders influence followers at lower levels of management, with whom there is little interaction, through a cascading influence.",
+     "q": "يمكن لسلوك القادة الاستراتيجيين أن يوحّد الأتباع ويحفزهم ويشجعهم على السعي إلى رؤية استراتيجية، وأن يشكّل الثقافة التنظيمية. ويؤثرون في أتباعهم في المستويات الإدارية الأدنى، ممن يقل تفاعلهم معهم، بأثر متتابع ينتقل عبر المستويات.",
+     "en": [
+      "Behaviors displayed by strategic leaders can unify, motivate, and encourage followers to pursue a strategic vision",
+      "shape organizational culture",
+      "strategic leaders influence followers at lower levels of management, with whom there is little interaction, through a cascading influence",
+      "strategic leaders should construct visions more broadly and abstractly compared to lower-level managers"
+     ],
+     "ty": [
+      "وصف بحثي",
+      "وصف بحثي",
+      "وصف بحثي",
+      "كفاية مشتقة"
+     ],
+     "n_en": "Motivating, Influencing and Shaping Culture",
+     "s_en": "Motivating and Influencing",
+     "tag_en": "Function 4",
+     "def_en": "Inspiring followers towards a strategic vision and shaping organisational culture, an effect that cascades through the levels of the organisational hierarchy.",
+     "l_en": [
+      "Motivates the team and links its work to the vision.",
+      "Shapes the department’s culture and influences peers.",
+      "Leads the organisation’s culture and carries its effect through its levels."
+     ],
+     "dk": [
+      "",
+      "",
+      "",
+      "صياغة رؤية استراتيجية واضحة وواسعة النطاق قابلة للترجمة إلى أهداف وتوجهات مؤسسية"
+     ],
+     "dk_en": [
+      "",
+      "",
+      "",
+      "Formulate a clear, broad strategic vision that can be translated into organisational objectives and directions"
+     ]
+    },
+    {
+     "n": "التعامل مع أصحاب العلاقة الخارجيين",
+     "s": "أصحاب العلاقة الخارجيون",
+     "tag": "وظيفة 2",
+     "def": "بناء العلاقات خارج المنظمة، وتمثيل صورتها، وتأمين الموارد والدعم، استباقيًا وعند الأزمات.",
+     "k": [
+      "بناء العلاقات خارج المنظمة وإدارتها",
+      "تمثيل صورة المنظمة أمام الأطراف الخارجية",
+      "التفاعل مع الأطراف الخارجية القادرة على التأثير في المنظمة",
+      "تحقيق مزايا استراتيجية بالقيادة الخارجية، كإتاحة الوصول إلى موارد مهمة أو تعزيز سمعة المنظمة",
+      "توظيف العلاقات الخارجية في تجاوز الأزمات",
+      "ممارسة القيادة الخارجية استباقيًا واستجابيًا"
+     ],
+     "l": [
+      "يتواصل مهنيًا مع الجهات الخارجية في نطاق عمله.",
+      "يبني شراكات لإدارته ويمثلها خارجيًا.",
+      "يمثل المنظمة أمام الجهات العليا ويبني تحالفاتها الاستراتيجية."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Strategic leaders build and manage relationships outside the firm and represent the image of the firm to external parties. ... These external leadership behaviors can deliver strategic advantages, such as providing access to important resources or enhancing the firm's reputation.",
+     "q": "يبني القادة الاستراتيجيون العلاقات خارج المنظمة ويديرونها، ويمثلون صورتها أمام الأطراف الخارجية. ويمكن لهذا السلوك القيادي الخارجي أن يحقق مزايا استراتيجية، كإتاحة الوصول إلى موارد مهمة أو تعزيز سمعة المنظمة.",
+     "en": [
+      "Strategic leaders build and manage relationships outside the firm",
+      "represent the image of the firm to external parties",
+      "The external leadership function encompasses leaders' interactions with external parties that have the potential to influence the firm",
+      "These external leadership behaviors can deliver strategic advantages, such as providing access to important resources or enhancing the firm's reputation",
+      "External relationships can also help strategic leaders to navigate crises",
+      "strategic leaders engage in external leadership both proactively and reactively"
+     ],
+     "ty": [
+      "وصف بحثي",
+      "وصف بحثي",
+      "وصف بحثي",
+      "كفاية مشتقة",
+      "وصف بحثي",
+      "وصف بحثي"
+     ],
+     "n_en": "Managing External Stakeholders",
+     "s_en": "External Stakeholders",
+     "tag_en": "Function 2",
+     "def_en": "Building relationships outside the organisation, representing its image, and securing resources and support, proactively and in crises.",
+     "l_en": [
+      "Communicates professionally with external parties within the scope of their work.",
+      "Builds partnerships for the department and represents it externally.",
+      "Represents the organisation before senior authorities and builds its strategic alliances."
+     ],
+     "dk": [
+      "",
+      "",
+      "",
+      "توظيف العلاقات الخارجية لتحقيق قيمة استراتيجية للمؤسسة، وتعزيز الوصول المشروع إلى الموارد، وبناء السمعة",
+      "",
+      ""
+     ],
+     "dk_en": [
+      "",
+      "",
+      "",
+      "Leverage external relationships to create strategic value, facilitate legitimate access to resources, and strengthen organisational reputation",
+      "",
+      ""
+     ]
+    },
+    {
+     "n": "إدارة القضايا الاجتماعية والأخلاقية",
+     "s": "القضايا الأخلاقية",
+     "tag": "وظيفة 7",
+     "def": "التعامل مع قضايا مثل الاحتيال والمسؤولية الاجتماعية والفضائح الأخلاقية، بما يحفظ نزاهة المنظمة وثقة المجتمع.",
+     "k": [
+      "ممارسة السلطة التقديرية في قرارات التجنب الضريبي وتخصيص الموارد للمسؤولية الاجتماعية",
+      "تحمّل المساءلة عن الفضائح الأخلاقية الكبرى ولو لم يعلم بها",
+      "تقدير العواقب السلبية للمبادرات",
+      "إيجاد السبل لردع السلوك غير اللائق وغير النظامي"
+     ],
+     "l": [
+      "يلتزم بالمعايير الأخلاقية ويبلغ عن المخالفات.",
+      "يعالج القضايا الأخلاقية في إدارته ويقود مبادرات المسؤولية.",
+      "يضع منظومة النزاهة والمسؤولية الاجتماعية للمنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Research has linked strategic leaders to a variety of outcomes related to social or ethical issues, ranging from engagement in fraud or tax avoidance to corporate social responsibility (CSR).",
+     "q": "ربطت البحوث القادة الاستراتيجيين بنتائج متنوعة تتصل بالقضايا الاجتماعية والأخلاقية، تشمل التورط في الاحتيال أو التجنب الضريبي، والمسؤولية الاجتماعية للشركات.",
+     "en": [
+      "Strategic leaders, especially CEOs, have considerable discretion regarding decisions about tax avoidance or resource allocation for CSR",
+      "strategic leaders are usually accountable for major ethical scandals, even if they are unaware of them",
+      "estimating the negative consequences of particular initiatives",
+      "finding ways to disincentivize inappropriate and illegal behavior"
+     ],
+     "ty": [
+      "كفاية مشتقة",
+      "كفاية مشتقة",
+      "كفاية مشتقة",
+      "كفاية مشتقة"
+     ],
+     "dk": [
+      "الإشراف على القرارات الضريبية بما يضمن الامتثال والنزاهة، وتوجيه الموارد نحو المسؤولية الاجتماعية وفق أولويات المؤسسة",
+      "تحمّل المسؤولية القيادية عن منظومة النزاهة والإشراف، وضمان التحقيق والمعالجة والمساءلة عند وقوع المخالفات الأخلاقية",
+      "تقييم الآثار والمخاطر الأخلاقية والاجتماعية المحتملة للمبادرات والقرارات المؤسسية",
+      "تطوير الضوابط والحوافز والممارسات التي تعزز السلوك المهني المسؤول وتحد من المخالفات الأخلاقية والنظامية"
+     ],
+     "dk_en": [
+      "Oversee tax-related decisions to ensure compliance and integrity, and allocate resources for corporate social responsibility in alignment with organisational priorities",
+      "Exercise leadership accountability for organisational integrity and oversight, ensuring appropriate investigation and corrective action when ethical violations occur",
+      "Assess the potential ethical and social implications and risks of organisational initiatives and decisions",
+      "Develop controls, incentives, and practices that promote responsible professional conduct and mitigate ethical and regulatory violations"
+     ],
+     "n_en": "Managing Social and Ethical Issues",
+     "s_en": "Ethical Issues",
+     "tag_en": "Function 7",
+     "def_en": "Handling issues such as fraud, social responsibility and ethical scandals in a way that preserves the organisation’s integrity and society’s trust.",
+     "l_en": [
+      "Observes ethical standards and reports violations.",
+      "Addresses ethical issues in the department and leads responsibility initiatives.",
+      "Establishes the organisation’s integrity and social responsibility system."
+     ]
+    }
+   ],
+   "n_en": "Influence and Stakeholders",
+   "s_en": "Influence|and Stakeholders",
+   "def_en": "Brings together the interactive functions of the strategic leader: motivating people towards the vision and shaping culture, building relationships outside the organisation and representing it, and managing the social and ethical issues that affect its reputation."
+  },
+  {
+   "n": "القدرات الجوهرية للقائد الاستراتيجي",
+   "s": "القدرات|الجوهرية",
+   "def": "القدرات الثلاث التي عدّها Boal وHooijberg (2000) جوهر القيادة الاستراتيجية، وهي قدرات ذاتية تسبق الوظائف وتُمكّن منها: أن يتعلم القائد من بيئته، وأن يغيّر منظمته، وأن يحكم بحكمة في المواقف الملتبسة.",
+   "sub": [
+    {
+     "n": "القدرة الاستيعابية",
+     "s": "القدرة الاستيعابية",
+     "tag": "التعلم",
+     "def": "القدرة على إدراك المعرفة الجديدة في البيئة واستيعابها وتطبيقها لأغراض المنظمة.",
+     "k": [
+      "رصد المعرفة الجديدة في القطاع وخارجه",
+      "استيعاب الدروس من النجاحات والإخفاقات",
+      "تحويل المعرفة المكتسبة إلى ممارسات مؤسسية",
+      "بناء ثقافة تعلم في الفريق القيادي"
+     ],
+     "l": [
+      "يتعلم من التجارب ويطبق الدروس في عمله.",
+      "يبني آليات تعلم في إدارته وينقل المعرفة بين الفرق.",
+      "يجعل التعلم التنظيمي قدرة استراتيجية للمنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)"
+     ],
+     "ty": [
+      "صياغة",
+      "صياغة",
+      "صياغة",
+      "صياغة"
+     ],
+     "n_en": "Absorptive Capacity",
+     "s_en": "Absorptive Capacity",
+     "tag_en": "Learning",
+     "def_en": "The capacity to recognise new knowledge in the environment, assimilate it and apply it to the organisation’s purposes.",
+     "l_en": [
+      "Learns from experience and applies the lessons in their work.",
+      "Builds learning mechanisms in the department and transfers knowledge between teams.",
+      "Makes organisational learning a strategic capability of the organisation."
+     ],
+     "en": [
+      "Detecting new knowledge within the sector and beyond it",
+      "Absorbing lessons from successes and failures",
+      "Turning acquired knowledge into institutional practice",
+      "Building a learning culture in the leadership team"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "القدرة التكيفية",
+     "s": "القدرة التكيفية",
+     "tag": "التغيير",
+     "def": "القدرة على تغيير المنظمة استجابة لتغير البيئة، والاستعداد المعرفي والسلوكي لذلك.",
+     "k": [
+      "استشعار الحاجة إلى التغيير مبكرًا",
+      "إعادة توجيه الموارد استجابة للمتغيرات",
+      "قيادة التحول ومعالجة مقاومته",
+      "المحافظة على الاستقرار في أثناء التغيير"
+     ],
+     "l": [
+      "يتكيف مع التغيير ويساعد فريقه على تقبله.",
+      "يقود تغييرات إدارته ويعالج مقاومتها.",
+      "يقود تحولات المنظمة الكبرى في توقيتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)"
+     ],
+     "ty": [
+      "صياغة",
+      "صياغة",
+      "صياغة",
+      "صياغة"
+     ],
+     "n_en": "Adaptive Capacity",
+     "s_en": "Adaptive Capacity",
+     "tag_en": "Change",
+     "def_en": "The capacity to change the organisation in response to changes in the environment, and the cognitive and behavioural readiness to do so.",
+     "l_en": [
+      "Adapts to change and helps the team accept it.",
+      "Leads the department’s changes and addresses resistance to them.",
+      "Leads the organisation’s major transformations at the right time."
+     ],
+     "en": [
+      "Sensing the need for change early",
+      "Redirecting resources in response to change",
+      "Leading transformation and addressing resistance to it",
+      "Maintaining stability during change"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n": "الحكمة الإدارية",
+     "s": "الحكمة الإدارية",
+     "tag": "الحكمة",
+     "def": "القدرة على تمييز التغيرات في البيئة، وقراءة العلاقات الاجتماعية، واتخاذ الإجراء الملائم في الوقت الملائم.",
+     "k": [
+      "قراءة السياق والعلاقات قبل القرارات الحرجة",
+      "اختيار التوقيت المناسب للفعل",
+      "الموازنة بين الاعتبارات المتعارضة بحكمة",
+      "الاعتراف بحدود المعرفة وطلب المشورة"
+     ],
+     "l": [
+      "يستشير قبل القرارات المهمة ويقرأ أثرها على الناس.",
+      "يحسن التصرف في المواقف الملتبسة داخل إدارته.",
+      "يقود المنظمة بحكمة في الأزمات والمواقف غير المسبوقة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)",
+      "صياغة مبنية على Boal وHooijberg (2000)"
+     ],
+     "ty": [
+      "صياغة",
+      "صياغة",
+      "صياغة",
+      "صياغة"
+     ],
+     "n_en": "Managerial Wisdom",
+     "s_en": "Managerial Wisdom",
+     "tag_en": "Wisdom",
+     "def_en": "The capacity to perceive changes in the environment, read social relationships and take the right action at the right time.",
+     "l_en": [
+      "Consults before important decisions and reads their effect on people.",
+      "Acts well in ambiguous situations within the department.",
+      "Leads the organisation wisely in crises and unprecedented situations."
+     ],
+     "en": [
+      "Reading context and relationships before critical decisions",
+      "Choosing the right timing for action",
+      "Balancing competing considerations wisely",
+      "Acknowledging the limits of knowledge and seeking advice"
+     ],
+     "tre": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "n_en": "Core Capacities of the Strategic Leader",
+   "s_en": "Core|Capacities",
+   "def_en": "The three capacities that Boal and Hooijberg (2000) regarded as the essence of strategic leadership: personal capacities that precede and enable the functions, namely that the leader learns from the environment, changes the organisation and judges wisely in ambiguous situations."
+  },
+  {
+   "n": "قيادة الأفراد",
+   "s": "قيادة|الأفراد",
+   "def": "المؤهل التنفيذي الرابع في إطار OPM: قيادة مجموعة وإلهامها نحو رؤية المنظمة ورسالتها وأهدافها، وبناء ثقافة أداء عالٍ ومساءلة عالية. ويقابله في إطار Samimi وظيفة «إدارة الموارد البشرية».",
+   "sub": [
+    {
+     "n": "المساءلة وإدارة المواهب",
+     "s": "المساءلة والمواهب",
+     "tag": "وظيفة 3 · OPM",
+     "def": "ضمان استقطاب الموظفين واختيارهم وتقييمهم وتدريبهم والاحتفاظ بهم، ومعالجة قصور الأداء أو السلوك سريعًا، ومحاسبة الذات والآخرين على النتائج.",
+     "k": [
+      "يضمن استقطاب الموظفين واختيارهم وتقييمهم وتدريبهم والاحتفاظ بهم على النحو الملائم.",
+      "يتخذ إجراءً سريعًا لمعالجة قصور الأداء أو السلوك لدى الموظفين الذين يشرف عليهم.",
+      "يحاسب نفسه والآخرين على نتائج قابلة للقياس، عالية الجودة، في وقتها، وفعالة التكلفة.",
+      "التأثير في أداء المنظمة بالتركيز على نظم الإدارة الاستراتيجية للموارد البشرية"
+     ],
+     "l": [
+      "يتابع أداء فريقه ويعالج القصور مبكرًا.",
+      "يدير منظومة الأداء والمساءلة في إدارته.",
+      "يبني ثقافة أداء ومساءلة على مستوى المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025",
+      "OPM 2025",
+      "Samimi et al. 2022"
+     ],
+     "en": [
+      "Ensures that employees are appropriately recruited, selected, appraised, trained, and retained.",
+      "Takes swift action to address performance – or conduct-based deficiencies in employees supervised.",
+      "Holds self and others accountable for measurable high-quality, timely, and cost-effective results.",
+      "CEOs influence firm performance through their emphasis on strategic human resource management systems"
+     ],
+     "qen": "Strategic leaders make decisions regarding the selection, evaluation, compensation, and development of other organization members.",
+     "q": "يتخذ القادة الاستراتيجيون القرارات المتعلقة باختيار أعضاء المنظمة الآخرين وتقييمهم وتعويضهم وتطويرهم.",
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "وصف بحثي"
+     ],
+     "n_en": "Accountability and Talent Management",
+     "s_en": "Accountability and Talent",
+     "tag_en": "Function 3 · OPM",
+     "def_en": "Ensuring that employees are recruited, selected, appraised, trained and retained, addressing performance or conduct problems promptly, and holding oneself and others accountable for results.",
+     "l_en": [
+      "Follows up the team’s performance and addresses shortcomings early.",
+      "Manages the department’s performance and accountability system.",
+      "Builds a culture of performance and accountability across the organisation."
+     ]
+    },
+    {
+     "n": "تطوير الآخرين",
+     "s": "تطوير الآخرين",
+     "tag": "OPM",
+     "def": "تقدير الإنجاز المتميز ومكافأته، وبناء قدرات الآخرين بالتعلم الرسمي وغير الرسمي، وتهيئة بيئة آمنة للتجربة والخطأ.",
+     "k": [
+      "يقدّر الإنجاز المتميز لدى الآخرين ويكافئه.",
+      "ينمّي قدرة الآخرين على الأداء والإسهام في المنظمة بإتاحة فرص التعلم بالأساليب الرسمية وغير الرسمية.",
+      "يهيئ بيئة حيوية لا يخشى فيها الموظفون الوقوع في الخطأ."
+     ],
+     "l": [
+      "يوجه أفراد فريقه ويقدر إنجازاتهم.",
+      "يبني خطط تطوير ويعد قادة المستقبل في إدارته.",
+      "يبني منظومة تعاقب قيادي للمنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Recognizes and rewards outstanding achievement in others.",
+      "Develops the ability of others to perform and contribute to the organization by providing opportunities to learn through formal and informal methods.",
+      "Cultivates a dynamic environment in which employees are not afraid to make mistakes."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Developing Others",
+     "s_en": "Developing Others",
+     "tag_en": "OPM",
+     "def_en": "Recognising and rewarding outstanding achievement, building others’ capabilities through formal and informal learning, and creating a safe environment for trial and error.",
+     "l_en": [
+      "Guides team members and recognises their achievements.",
+      "Builds development plans and prepares future leaders in the department.",
+      "Builds a leadership succession system for the organisation."
+     ]
+    },
+    {
+     "n": "الحكم التنفيذي",
+     "s": "الحكم التنفيذي",
+     "tag": "OPM",
+     "def": "اتخاذ قرارات مدروسة وفاعلة في وقتها تراعي الآثار القريبة والبعيدة، والتواصل الفعال مع أصحاب العلاقة في كل المستويات مع مشاركة المعلومات أو حمايتها حسب الاقتضاء.",
+     "k": [
+      "يتخذ قرارات مدروسة وفعالة في وقتها، ويراعي آثارها القريبة والبعيدة.",
+      "يتواصل بفاعلية مع أصحاب العلاقة في جميع المستويات التنظيمية، فيشارك المعلومات أو يحفظها بحسب ما يقتضيه الموقف."
+     ],
+     "l": [
+      "يتخذ قرارات تشغيلية سليمة ويوضحها لفريقه.",
+      "يتخذ قرارات إدارته المهمة ويتواصل بها مع كل المستويات.",
+      "يمارس الحكم التنفيذي في القرارات المؤسسية الحساسة."
+     ],
+     "ko": [
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Makes well-reasoned, timely, and effective decisions and considers short-and long-term implications.",
+      "Communicates effectively with stakeholders across all organizational levels, sharing and guarding information where appropriate."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Executive Judgement",
+     "s_en": "Executive Judgement",
+     "tag_en": "OPM",
+     "def_en": "Making considered, effective and timely decisions that take account of short- and long-term effects, and communicating effectively with stakeholders at all levels, sharing or protecting information as appropriate.",
+     "l_en": [
+      "Makes sound operational decisions and explains them to the team.",
+      "Makes the department’s important decisions and communicates them at all levels.",
+      "Exercises executive judgement in sensitive organisational decisions."
+     ]
+    }
+   ],
+   "n_en": "Leading People",
+   "s_en": "Leading|People",
+   "def_en": "The fourth Executive Core Qualification in the OPM framework: leading and inspiring a group towards the organisation’s vision, mission and goals, and building a culture of high performance and high accountability. Its counterpart in the Samimi framework is the “Managing human capital” function."
+  },
+  {
+   "n": "تحقيق النتائج",
+   "s": "تحقيق|النتائج",
+   "def": "المؤهل التنفيذي الخامس في إطار OPM: تحقيق النتائج الفردية والمؤسسية ومواءمتها مع الأهداف. ويقابله في إطار Samimi وظيفة «الإشراف على العمليات والإدارة»: تصميم الهيكل والإجراءات والضوابط التي تدعم التنفيذ.",
+   "sub": [
+    {
+     "n": "العقلية التشغيلية",
+     "s": "العقلية التشغيلية",
+     "tag": "OPM",
+     "def": "تحويل الاستراتيجيات إلى خطوات وعمليات قابلة للتنفيذ، والعمل مع أصحاب العلاقة لضمان تبنيها وإزالة عوائق التنفيذ.",
+     "k": [
+      "يحوّل الاستراتيجيات بفاعلية إلى خطوات وعمليات قابلة للتنفيذ.",
+      "يشارك أصحاب العلاقة بفاعلية لدفع التبني، ويعالج العوائق لضمان نجاح التنفيذ."
+     ],
+     "l": [
+      "ينفذ الخطط ويتابع مؤشراتها في فريقه.",
+      "يحول أهداف المنظمة إلى خطط إدارته ويضمن تنفيذها.",
+      "يبني منظومة تنفيذ الاستراتيجية في المنظمة كلها."
+     ],
+     "ko": [
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Effectively translates strategies into actionable steps and processes.",
+      "Partners effectively with stakeholders to drive adoption and addresses blockers to ensure successful implementation."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Operational Mindset",
+     "s_en": "Operational Mindset",
+     "tag_en": "OPM",
+     "def_en": "Turning strategies into executable steps and processes, and working with stakeholders to ensure their adoption and remove obstacles to execution.",
+     "l_en": [
+      "Executes plans and tracks their indicators in the team.",
+      "Turns the organisation’s objectives into departmental plans and ensures their execution.",
+      "Builds the strategy execution system across the whole organisation."
+     ]
+    },
+    {
+     "n": "الإشراف على العمليات والإدارة",
+     "s": "العمليات والإدارة",
+     "tag": "وظيفة 6",
+     "def": "تصميم الهيكل التنظيمي والإجراءات والضوابط، وتهيئة الظروف التي تدعم التعلم وتنفيذ الاستراتيجية.",
+     "k": [
+      "هندسة الهيكل التنظيمي",
+      "تهيئة الظروف الداعمة لعمليات التعلم",
+      "وضع الإجراءات اللازمة لمتابعة أعضاء المنظمة",
+      "تشكيل علاقات رفع التقارير والإجراءات والضوابط بما يدعم تنفيذ الاستراتيجيات والتكيف مع البيئة المتغيرة وأداء المنظمة"
+     ],
+     "l": [
+      "يطبق الإجراءات ويقترح تحسينها.",
+      "يصمم عمليات إدارته وضوابطها.",
+      "يصمم الهيكل والضوابط المؤسسية."
+     ],
+     "ko": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022",
+      "Samimi et al. 2022"
+     ],
+     "qen": "Strategic leaders can be the architects of the organizational structure, set conditions to support learning processes, and put procedures in place to monitor other organizational members.",
+     "q": "يمكن أن يكون القادة الاستراتيجيون مهندسي الهيكل التنظيمي، وأن يهيئوا الظروف الداعمة لعمليات التعلم، وأن يضعوا الإجراءات اللازمة لمتابعة أعضاء المنظمة الآخرين.",
+     "en": [
+      "Strategic leaders can be the architects of the organizational structure",
+      "set conditions to support learning processes",
+      "put procedures in place to monitor other organizational members",
+      "The ability of these initiatives to shape reporting relationships, procedures, and controls can have significant implications for the implementation of strategies, adaptation to changing environments, and firm performance"
+     ],
+     "ty": [
+      "وصف بحثي",
+      "وصف بحثي",
+      "وصف بحثي",
+      "وصف بحثي"
+     ],
+     "n_en": "Overseeing Operations and Administration",
+     "s_en": "Operations and Administration",
+     "tag_en": "Function 6",
+     "def_en": "Designing the organisational structure, procedures and controls, and creating the conditions that support learning and strategy execution.",
+     "l_en": [
+      "Applies procedures and proposes improvements.",
+      "Designs the department’s processes and controls.",
+      "Designs the organisation’s structure and controls."
+     ]
+    },
+    {
+     "n": "الابتكار",
+     "s": "الابتكار",
+     "tag": "OPM",
+     "def": "توظيف الإبداع في تحسين المنتجات والعمليات، وتحدي المألوف، والمخاطرة المحسوبة، وتبسيط المتطلبات وإزالة غير الضروري منها.",
+     "k": [
+      "يوظف الإبداع في تحسين المنتجات والعمليات، ويتحدى المألوف، ويخاطر مخاطرة محسوبة، ويبحث في طرق تبسيط المتطلبات وإزالة غير الضروري منها."
+     ],
+     "l": [
+      "يقترح أفكارًا لتحسين عمل فريقه.",
+      "يقود مبادرات ابتكار وتبسيط في إدارته.",
+      "يبني منظومة ابتكار ويتبنى المخاطرة المحسوبة مؤسسيًا."
+     ],
+     "ko": [
+      1
+     ],
+     "kt": [
+      "OPM 2025"
+     ],
+     "en": [
+      "Applies creativity to improving products and processes, challenges convention, takes measured risks, and considers ways to simplify and remove unnecessary requirements."
+     ],
+     "ty": [
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Innovation",
+     "s_en": "Innovation",
+     "tag_en": "OPM",
+     "def_en": "Using creativity to improve products and processes, challenging convention, taking calculated risks, and simplifying requirements by removing what is unnecessary.",
+     "l_en": [
+      "Proposes ideas to improve the team’s work.",
+      "Leads innovation and simplification initiatives in the department.",
+      "Builds an innovation system and adopts calculated risk-taking institutionally."
+     ]
+    }
+   ],
+   "n_en": "Achieving Results",
+   "s_en": "Achieving|Results",
+   "def_en": "The fifth Executive Core Qualification in the OPM framework: achieving individual and organisational results and aligning them with goals. Its counterpart in the Samimi framework is the “Overseeing operations and administration” function: designing the structure, procedures and controls that support execution."
+  },
+  {
+   "n": "الكفاءة وإدارة الموارد",
+   "s": "الكفاءة|والموارد",
+   "def": "المؤهل التنفيذي الثاني في إطار OPM: إدارة الموارد استراتيجيًا وبكفاءة، والإنفاق الرشيد، وخفض الهدر، ورفع الكفاءة بتحسين العمليات وتوظيف التقنية.",
+   "sub": [
+    {
+     "n": "المسؤولية المالية",
+     "s": "المسؤولية المالية",
+     "tag": "OPM",
+     "def": "إدارة الموارد المالية وتخصيصها ومتابعتها، وربط الأولويات بطلبات الميزانية، وإزالة التكاليف غير الضرورية، واستخدام تحليل التكلفة والعائد.",
+     "k": [
+      "يدير الموارد المالية ويخصصها ويتابعها إدارة استراتيجية.",
+      "يوائم الأولويات والمبادرات لتسويغ مقترحات الميزانية.",
+      "يتابع الإنفاق، ويخفض التكاليف غير الضرورية، ويستخدم تحليل التكلفة والعائد في تحديد الأولويات."
+     ],
+     "l": [
+      "يلتزم بالميزانية المخصصة لفريقه.",
+      "يعد ميزانية إدارته ويضبط إنفاقها.",
+      "يوجه الموارد المالية للمنظمة وفق أولوياتها."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Strategically manages, allocates and monitors financial resources.",
+      "Aligns priorities and initiatives to justify budget proposals.",
+      "Monitors expenditures, cutes unnecessary costs, and uses cost-benefit analysis to set priorities."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Financial Stewardship",
+     "s_en": "Financial Stewardship",
+     "tag_en": "OPM",
+     "def_en": "Managing, allocating and monitoring financial resources, linking priorities to budget requests, removing unnecessary costs and using cost–benefit analysis.",
+     "l_en": [
+      "Keeps within the budget allocated to the team.",
+      "Prepares the department’s budget and controls its spending.",
+      "Directs the organisation’s financial resources according to its priorities."
+     ]
+    },
+    {
+     "n": "إدارة الموارد",
+     "s": "إدارة الموارد",
+     "tag": "OPM",
+     "def": "استخدام الموارد بكفاءة وفاعلية بناء على الأهداف الحالية والمستقبلية والمهارات وقيود الميزانية والاحتياج من القوى العاملة.",
+     "k": [
+      "يدير الموارد بكفاءة وفاعلية بناءً على أهداف المنظمة الحالية والمتوقعة، والمهارات، واعتبارات الميزانية، واحتياجات التوظيف."
+     ],
+     "l": [
+      "يستخدم موارد فريقه بانضباط.",
+      "يخطط موارد إدارته ويوزعها بكفاءة.",
+      "يخطط موارد المنظمة للمدى البعيد."
+     ],
+     "ko": [
+      1
+     ],
+     "kt": [
+      "OPM 2025"
+     ],
+     "en": [
+      "Manages resources efficiently and effectively based on current and projected organizations goals, skills, budget considerations, and staffing needs."
+     ],
+     "ty": [
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Resource Management",
+     "s_en": "Resource Management",
+     "tag_en": "OPM",
+     "def_en": "Using resources efficiently and effectively based on current and future objectives, skills, budget constraints and workforce needs.",
+     "l_en": [
+      "Uses the team’s resources with discipline.",
+      "Plans the department’s resources and allocates them efficiently.",
+      "Plans the organisation’s resources for the long term."
+     ]
+    },
+    {
+     "n": "توظيف التقنية",
+     "s": "توظيف التقنية",
+     "tag": "OPM",
+     "def": "استكشاف التقنيات الناشئة وإمكاناتها، وتطبيقها لتحسين الكفاءة والنتائج، وحماية الأنظمة التقنية وأمنها.",
+     "k": [
+      "يستكشف التقنيات الناشئة وتطبيقاتها المحتملة.",
+      "يدمج التقنية لرفع الكفاءة وتحقيق النتائج.",
+      "يضمن إتاحة الأنظمة التقنية وأمنها."
+     ],
+     "l": [
+      "يستخدم الأدوات الرقمية في عمل فريقه.",
+      "يقود مشاريع رقمنة في إدارته.",
+      "يقود التحول الرقمي على مستوى المنظمة."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Explores emerging technology and potential applications.",
+      "Incorporates technology to enhance efficiency and achieve results.",
+      "Ensures access to and security of technology systems."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Leveraging Technology",
+     "s_en": "Leveraging Technology",
+     "tag_en": "OPM",
+     "def_en": "Exploring emerging technologies and their potential, applying them to improve efficiency and results, and protecting technical systems and their security.",
+     "l_en": [
+      "Uses digital tools in the team’s work.",
+      "Leads digitisation projects in the department.",
+      "Leads digital transformation across the organisation."
+     ]
+    }
+   ],
+   "n_en": "Efficiency and Resource Management",
+   "s_en": "Efficiency|and Resources",
+   "def_en": "The second Executive Core Qualification in the OPM framework: managing resources strategically and efficiently, spending prudently, reducing waste and raising efficiency through process improvement and the use of technology."
+  },
+  {
+   "n": "الجدارة والكفاءة المهنية",
+   "s": "الجدارة|المهنية",
+   "def": "المؤهل التنفيذي الثالث في إطار OPM: توظيف المعرفة والقدرة والمهارة التخصصية لإنتاج عمل عالي الجودة باستمرار، مع حل المشكلات بتفكير قائم على البيانات، والرشاقة والصمود تحت الضغط.",
+   "sub": [
+    {
+     "n": "المهارة التخصصية",
+     "s": "المهارة التخصصية",
+     "tag": "OPM",
+     "def": "امتلاك المعرفة التقنية والخبرة الموضوعية اللازمة لتقديم عمل عالي الجودة في وقته، بما يجعل القائد مرجعًا في مجاله.",
+     "k": [
+      "يمتلك المعرفة التقنية والخبرة الموضوعية اللازمتين لتقديم عمل عالي الجودة في وقته باستمرار.",
+      "يُعد مسهمًا قويًا في مجاله."
+     ],
+     "l": [
+      "يتقن تخصصه ويقدم عملًا عالي الجودة.",
+      "يُعد مرجعًا تخصصيًا لإدارته.",
+      "يُعد مرجعًا في مجاله على مستوى القطاع."
+     ],
+     "ko": [
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Possesses the requisite technical knowledge and subject matter expertise to consistently produce timely, high-quality work.",
+      "Is considered a strong contributor in his or her domain."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Technical Skill",
+     "s_en": "Technical Skill",
+     "tag_en": "OPM",
+     "def_en": "Having the technical knowledge and subject-matter expertise needed to deliver high-quality work on time, making the leader a reference in their field.",
+     "l_en": [
+      "Masters their specialism and delivers high-quality work.",
+      "Serves as a specialist reference for the department.",
+      "Serves as a reference in their field across the sector."
+     ]
+    },
+    {
+     "n": "حل المشكلات",
+     "s": "حل المشكلات",
+     "tag": "OPM",
+     "def": "استخدام التفكير النقدي القائم على البيانات للوصول إلى الأسباب الجذرية وتقييم الخيارات، ومعالجة المشكلات الأعلى أولوية بسرعة.",
+     "k": [
+      "يمارس التفكير الناقد المستند إلى البيانات عند تشخيص الأسباب الجذرية وتقييم الخيارات.",
+      "يحدد المشكلات الأشد إلحاحًا والأعلى أولوية ويعالجها دون إبطاء."
+     ],
+     "l": [
+      "يحل مشكلات فريقه التشغيلية بمنهجية.",
+      "يحل المشكلات المعقدة متعددة الأطراف في إدارته.",
+      "يعالج المشكلات المؤسسية الكبرى ذات الأثر الاستراتيجي."
+     ],
+     "ko": [
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Engages in critical and data-driven thinking when diagnosing root causes and evaluating options.",
+      "Identifies and promptly addresses the most pressing, high-priority problems."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Problem Solving",
+     "s_en": "Problem Solving",
+     "tag_en": "OPM",
+     "def_en": "Using data-based critical thinking to reach root causes and evaluate options, and addressing the highest-priority problems quickly.",
+     "l_en": [
+      "Solves the team’s operational problems methodically.",
+      "Solves complex multi-party problems in the department.",
+      "Addresses major organisational problems with strategic impact."
+     ]
+    },
+    {
+     "n": "الرشاقة والصمود",
+     "s": "الرشاقة والصمود",
+     "tag": "OPM",
+     "def": "توقع التغيير والتكيف مع الأفكار والمعلومات والظروف الجديدة، والسعي إلى التحسين المستمر، والتفاؤل والمثابرة تحت الضغط والشدائد.",
+     "k": [
+      "يتوقع التغيير والأفكار والمعلومات والظروف الجديدة ويتكيف معها.",
+      "ملتزم بالتحسين المستمر.",
+      "يتعامل مع الضغط بفاعلية، ويبقى متفائلًا مثابرًا حتى في الشدائد."
+     ],
+     "l": [
+      "يتكيف مع التغيير ويحافظ على أدائه.",
+      "يقود إدارته بثبات في الظروف الضاغطة.",
+      "يحافظ على تماسك المنظمة في الأزمات الكبرى."
+     ],
+     "ko": [
+      1,
+      1,
+      1
+     ],
+     "kt": [
+      "OPM 2025",
+      "OPM 2025",
+      "OPM 2025"
+     ],
+     "en": [
+      "Anticipates and adapts to change, new ideas, new information, and new conditions.",
+      "Is committed to continuous improvement.",
+      "Deals effectively with pressure and remains optimistic and persistent, even under adversity."
+     ],
+     "ty": [
+      "مؤشر سلوكي",
+      "مؤشر سلوكي",
+      "مؤشر سلوكي"
+     ],
+     "n_en": "Agility and Resilience",
+     "s_en": "Agility and Resilience",
+     "tag_en": "OPM",
+     "def_en": "Anticipating change and adapting to new ideas, information and conditions, seeking continuous improvement, and remaining optimistic and persistent under pressure and adversity.",
+     "l_en": [
+      "Adapts to change and maintains performance.",
+      "Leads the department steadily in pressing conditions.",
+      "Keeps the organisation cohesive in major crises."
+     ]
+    }
+   ],
+   "n_en": "Professional Competence and Proficiency",
+   "s_en": "Professional|Competence",
+   "def_en": "The third Executive Core Qualification in the OPM framework: applying specialised knowledge, ability and skill to produce consistently high-quality work, solving problems with data-based thinking, and agility and resilience under pressure."
+  }
+ ],
+ "coverage": "mixed",
+ "coverageNote": "كفايات فروع OPM هي جمل الوصف الرسمي لكل كفاية فرعية بنصها (دليل أغسطس 2025)، مع ترجمتها. وفروع Samimi كفاياتها جمل المراجعة بنصها، مع ترجمتها. وفروع القدرات الجوهرية الثلاث كفاياتها صياغة مبنية على Boal وHooijberg (2000)، لأن النص الكامل للدراسة لم يتح.",
+ "tab_en": "Strategic and Executive Leadership",
+ "t_en": "Strategic and Executive Leadership Competency Framework",
+ "c_en": "Strategic|and Executive|Leadership",
+ "about_en": "This framework describes the competencies of leaders at senior and middle levels: strategic leadership, which sets the organisation’s direction and takes decisions with lasting effects, and executive leadership, which turns strategy into results by leading people and managing resources and operations. Samimi and colleagues define strategic leadership as the functions performed by individuals at the top of the organisation with the intention of producing strategic effects on it.",
+ "method_en": "The framework draws on three sources. The first is the eight functions of the strategic leader in the peer-reviewed review by Samimi and colleagues (2022) in The Leadership Quarterly, distributed across the first three domains and the fifth. The second is the three capacities that Boal and Hooijberg (2000) regarded as the essence of strategic leadership, forming a separate domain. The third is the Executive Core Qualifications of the US Senior Executive Service (OPM, 2025) with their sub-competencies; each branch’s items are the sentences of the official description verbatim with translation, and the first qualification was excluded because it is tied to the US constitutional context. The three levels build on the finding by Mumford and colleagues (2007) that leadership skill requirements differ across organisational levels, and on the leadership competency in Saudi guides. Under each function taken from Samimi and colleagues’ review appears the text by which the researchers defined it, and its items are the sentences in which they described what the strategic leader does in that function, reproduced in English with a faithful Arabic translation. Twelve of the review’s sentences describe what leaders do in research terms, and some describe undesirable behaviour; competencies were therefore derived from them in the initiative’s own wording, observing integrity, responsibility and compliance, and the original sentence is shown under each as “Source evidence”.",
+ "coverageNote_en": "Items in the OPM branches are the sentences of the official description of each sub-competency verbatim (August 2025 guide) with their translation. Items in the Samimi branches are the review’s sentences verbatim with their translation. Items in the three core-capacity branches are editorial wording based on Boal and Hooijberg (2000), because the full text of the study was not available.",
+ "src_en": [
+  "U.S. Office of Personnel Management (2025). Guide to Senior Executive Service Qualifications and the Qualifications Review Board: the Executive Core Qualifications and their sub-competencies",
+  "Samimi, M., Cortes, A. F., Anderson, M. H., & Herrmann, P. (2022). What is strategic leadership? Developing a framework for future research. The Leadership Quarterly, 33(3), 101353: the section on the eight functions of the strategic leader",
+  "King Khalid University (2026). Unified Job Competency Guide: the leadership competency for supervisory roles with its five levels",
+  "Boal, K. B., & Hooijberg, R. (2000). Strategic leadership research: Moving on. The Leadership Quarterly, 11(4), 515–549: basis of the core capacities domain (labelled editorial wording)",
+  "Mumford, T. V., Campion, M. A., & Morgeson, F. P. (2007). The leadership skills strataplex. The Leadership Quarterly, 18(2), 154–166: basis of the proficiency levels"
+ ]
+}
